@@ -2,8 +2,8 @@
 
 ## Now
 
-- **Current Priority:** PRE-0 repo gate (this session)
-- **Next Action:** PRE-1a intake — mode already locked (redesign), need `discovery-notes.md` and `ANTI-REFERENCE.md` before PRE-1b structure/copy
+- **Current Priority:** PRE-1a intake gate — mode already locked (redesign)
+- **Next Action:** Get discovery-call notes into `intake/discovery-notes.md` and write `ANTI-REFERENCE.md` (old site is inventory, not style authority), then move to PRE-1b structure/copy
 
 ## Recent
 
