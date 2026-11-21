@@ -2,10 +2,14 @@
 
 ## Now
 
-- **Current Priority:** Review the full-screen mobile homepage hero locally.
-- **Next Action:** Incorporate site feedback. Hold pushes and deployment.
+- **Current Priority:** Review the subtle site animations locally.
+- **Next Action:** Incorporate review feedback. Hold pushes and deployment.
 
 ## Recent
+
+### [Sat Nov 21, 2026 · 2:08 PM] — Code
+- **Did:** Added a gentle lake opening and brief menu, button and arrow feedback, with reduced-motion support. Verified desktop, mobile and build (WORK).
+- **Files:** `src/styles/home.css` animates the lake. `src/styles/global.css` supplies interaction feedback. `plan.md` records review.
 
 ### [Sat Nov 21, 2026 · 2:06 PM] — Code
 - **Did:** Expanded the homepage hero to fill the mobile viewport beneath navigation and verified three phone sizes and the build (WORK).
@@ -28,11 +32,3 @@
   - `src/styles/global.css` sizes the control and contact row.
   - `DESIGN.md` records the updated mobile header direction.
   - `plan.md` records the review checkpoint.
-
-### [Sat Nov 21, 2026 · 1:53 PM] — Code
-- **Did:** Added real photos to the two visit-planning menus and verified desktop panels, mobile thumbnails, keyboard navigation and destination links at four viewport widths (WORK).
-- **Decided:** Booked Groups and About keep their compact link lists. The photo menu is a local review version.
-- **Files:** `src/components/SiteHeader.astro` renders and operates the menus.
-  - `src/data/navigation.ts` maps the six destinations to their photos.
-  - `src/styles/global.css` styles desktop panels and mobile rows.
-  - `plan.md` records the local review checkpoint.

@@ -270,3 +270,14 @@
     grid-column: span 2;
   }
 }
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero picture img {
+    animation: lake-settle 1200ms cubic-bezier(.16, 1, .3, 1) both;
+  }
+
+  @keyframes lake-settle {
+    from { transform: scale(1.025); }
+    to { transform: scale(1); }
+  }
+}
