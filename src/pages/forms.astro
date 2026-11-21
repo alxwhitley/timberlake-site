@@ -1,0 +1,23 @@
+---
+import FixedPage from "../layouts/FixedPage.astro";
+import { frontmatter as copy } from "../../pages/forms-copy.md";
+import ActionLink from "../components/ActionLink.astro";
+import type { Link } from "../components/InteriorHero.astro";
+interface Row {title:string; text:string; links:Link[]}
+interface Directory {title:string; id:string; rows:Row[]}
+---
+<FixedPage copy={copy}>
+  <div slot="feature">{copy.directories.map((group:Directory) =>
+    <section class="wrap slab split" id={group.id}>
+      <h2>{group.title}</h2>
+      <div>{group.rows.map(row => <article>
+        <h3>{row.title}</h3><p>{row.text}</p>
+        <div class="actions">{row.links.map(link => <ActionLink href={link.href} variant="arrow">{link.label}</ActionLink>)}</div>
+      </article>)}</div>
+    </section>
+  )}</div>
+</FixedPage>
+<style>
+  article + article {margin-top:1rem; padding-top:1.25rem; border-top:1px solid var(--line);}
+  h3 {font-size:1.5rem;} article p {margin-top:.4rem;} article .actions {margin-top:.25rem;}
+</style>

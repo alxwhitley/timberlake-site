@@ -1,0 +1,18 @@
+---
+import Layout from './Layout.astro';
+import InteriorHero from '../components/InteriorHero.astro';
+import PhotoBand from '../components/PhotoBand.astro';
+import type { ComponentProps } from 'astro/types';
+import '../styles/interior.css';
+interface Props {
+  copy: ComponentProps<typeof InteriorHero> & { title: string; description: string; bands?: ComponentProps<typeof PhotoBand>[] };
+}
+const { copy } = Astro.props;
+---
+<Layout title={copy.title} description={copy.description}>
+  <InteriorHero {...copy} />
+  {copy.bands?.map(band => <PhotoBand {...band} />)}
+  <slot name="feature" />
+  {Astro.slots.has('default') && <div class="wrap slab reading"><slot /></div>}
+  <slot name="end" />
+</Layout>

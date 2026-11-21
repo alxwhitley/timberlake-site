@@ -1,0 +1,9 @@
+---
+import FixedPage from "../layouts/FixedPage.astro";
+import { frontmatter as copy, Content } from "../../pages/contact-copy.md";
+import OfficeInquiry from "../components/OfficeInquiry.astro";
+---
+<FixedPage copy={copy}>
+  <Content />
+  <OfficeInquiry slot="end" {...copy.inquiry} />
+</FixedPage>

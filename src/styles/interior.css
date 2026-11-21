@@ -1,0 +1,18 @@
+.reading {display: flow-root;}
+.reading > * {max-width: 65ch;}
+.reading > h2 {max-width: 28ch;}
+.reading > h2:not(:first-child) {margin-top: 2.25rem;}
+.reading > p {margin-top: .85rem;}
+.writing {display: grid; grid-template-columns: minmax(13rem, .85fr) minmax(0,1.15fr); gap: clamp(2rem,6vw,6rem);}
+.writing h2 {max-width: 17ch; margin-bottom: .85rem;}
+.fields {display: grid; gap: 1rem; align-content: start;}
+.fields label {display: grid; gap: .35rem; font-weight: 600;}
+.fields input, .fields select, .fields textarea {
+  display: block; width: 100%; min-height: 44px; padding: .62rem .75rem;
+  font: 400 1rem/1.35 var(--body-font); color: var(--navy);
+  background: white; border: 1px solid #7e897e; border-radius: var(--radius-control);
+}
+.fields textarea {resize: vertical;}
+.fields .button {justify-self: start; border: 0;}
+.fields [hidden] {display:none;}
+@media (max-width:46rem) {.writing {grid-template-columns: 1fr; gap: 1.4rem;}}

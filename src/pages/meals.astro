@@ -1,0 +1,18 @@
+---
+import FixedPage from "../layouts/FixedPage.astro";
+import { frontmatter as copy, Content } from "../../pages/meals-copy.md";
+interface Meal { meal: string; time: string }
+---
+<FixedPage copy={copy}>
+  <section slot="feature" class="wrap slab">
+    <h2>{copy.scheduleHeading}</h2>
+    <dl>{copy.timetable.map((entry: Meal) => <div><dt>{entry.meal}</dt><dd>{entry.time}</dd></div>)}</dl>
+  </section>
+  <Content />
+</FixedPage>
+<style>
+  dl {display:grid; grid-template-columns:repeat(3,1fr); gap:1rem; margin:1.5rem 0 0;}
+  dl div {border-top:2px solid var(--green); padding-top:.6rem;}
+  dt {font-weight:600;}
+  dd {margin:0; font:700 clamp(1.8rem,4vw,3.6rem) var(--heading-font); color:var(--green);}
+</style>

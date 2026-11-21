@@ -1,0 +1,37 @@
+---
+import ActionLink from './ActionLink.astro';
+import { campusPhoto } from '../data/campus-photos';
+export interface Link { label: string; href: string; variant?: 'primary' | 'outline' | 'arrow' }
+interface Props { name: string; heading: string; intro: string; photo?: string; treatment?: 'panorama'; actions?: Link[] }
+const { name, heading, intro, photo, treatment, actions = [] } = Astro.props;
+---
+<section class:list={['interior-hero', { 'with-photo': photo, panorama: treatment === 'panorama' }]}>
+  {photo && <div class="photo-frame"><img class="hero-scene" data-photo={photo} {...campusPhoto(photo)} fetchpriority="high" /></div>}
+  <div class="hero-text">
+    <p class="eyebrow">{name}</p>
+    <h1>{heading}</h1>
+    <p class="lead">{intro}</p>
+    {actions.length > 0 && <div class="actions">
+      {actions.map((link, i) => <ActionLink href={link.href} variant={link.variant ?? (i === 0 ? 'primary' : 'outline')}>{link.label}</ActionLink>)}
+    </div>}
+  </div>
+</section>
+<style>
+  .interior-hero {color: white; background: var(--green);}
+  .hero-text {width: min(calc(100% - 2 * var(--gutter)),78rem); margin: auto; padding-block: clamp(2.4rem,4.4vw,4.75rem);}
+  .lead {margin-top: 1rem; max-width: 60ch;}
+  .actions {margin-top: 1.35rem; gap: .75rem;}
+  .with-photo {display: grid; grid-template-columns: 44% 56%;}
+  .with-photo .hero-text {grid-area: 1/1; width: auto; margin: auto 0; padding-inline: max(var(--gutter),calc((100vw - 78rem)/2)) clamp(1.7rem,3vw,3.5rem);}
+  .photo-frame {grid-area: 1/2; position: relative;}
+  .hero-scene {height: 100%; width: 100%;}
+  .hero-scene[data-photo="climbing-wall"] {object-position: 50% 32%;}
+  @media (min-width: 48rem) {.with-photo {min-height: clamp(22rem,36vw,34rem);} .hero-scene {position: absolute; inset: 0;}}
+  @media (min-width: 48rem) {
+    .panorama {display: grid; grid-template-columns: 1fr; min-height: clamp(26rem,39vw,39rem);}
+    .panorama .photo-frame, .panorama .hero-text {grid-area: 1/1;}
+    .panorama .photo-frame::after {content:""; position:absolute; inset:0; background:linear-gradient(90deg,rgba(8,27,19,.91),rgba(8,27,19,.76) 34%,rgba(8,27,19,.05) 78%);}
+    .panorama .hero-text {position:relative; margin-block:auto 0; max-width:min(48rem,60vw);}
+  }
+  @media (max-width: 47.99rem) {.with-photo {display: block;} .hero-scene {height: auto; aspect-ratio: 1.8;} .with-photo .hero-text {padding: 1.8rem var(--gutter) 2.2rem;}}
+</style>

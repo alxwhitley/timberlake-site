@@ -1,0 +1,18 @@
+---
+import FixedPage from "../layouts/FixedPage.astro";
+import { frontmatter as copy, Content } from "../../pages/faq-copy.md";
+interface Question {question:string; answer:string}
+---
+<FixedPage copy={copy}>
+  <div slot="feature" class="wrap slab questions">{copy.questions.map((item:Question) =>
+    <details><summary>{item.question}</summary><p>{item.answer}</p></details>
+  )}</div>
+  <Content />
+</FixedPage>
+<style>
+  .questions {max-width:56rem;}
+  details {border-bottom:1px solid var(--line);}
+  summary {justify-content:space-between; gap:1.5rem; padding:1rem .15rem; font-size:clamp(1.12rem,1.8vw,1.4rem);}
+  summary::after {flex:none; margin-right:.55rem;}
+  details p {padding:.15rem 1.5rem 1.4rem .15rem;}
+</style>

@@ -1,0 +1,77 @@
+---
+import ActionLink from './ActionLink.astro';
+interface Choice { value: string; label: string; note: string; source: string }
+interface Props {
+  heading: string; visitLabel: string; guestLabel: string; nightLabel: string; courseLabel: string;
+  noneLabel: string; resultLabel: string; invalid: string; dayResult: string; request: string;
+  sourceLabel: string; footnote: string; choices: Choice[]; coursePrices: number[];
+  overnightMinimum: number; overnightPrice: number; schoolPrice: number;
+}
+const c = Astro.props;
+---
+<section class="wrap slab writing" id="estimate">
+  <div><h2>{c.heading}</h2>
+    {c.choices.map(choice => <div class="terms" data-visit={choice.value}>
+      <h3>{choice.label}</h3><p>{choice.note}</p>
+      <a href={choice.source}>{c.sourceLabel}</a>
+    </div>)}
+  </div>
+  <noscript><p><a href="/contact?topic=quote#inquiry">{c.request}</a></p></noscript>
+  <div class="estimate-box fields" hidden data-config={JSON.stringify(c)}>
+    <label>{c.visitLabel}<select id="visit-type">{c.choices.map(choice => <option value={choice.value}>{choice.label}</option>)}</select></label>
+    <label>{c.guestLabel}<input id="party-size" type="number" min="1" step="1" value="25" /></label>
+    <label id="nights-field">{c.nightLabel}<input id="night-count" type="number" min="1" step="1" value="1" /></label>
+    <label id="course-field">{c.courseLabel}<select id="elements">
+      {c.coursePrices.map((price, i) => <option value={i}>{i === 0 ? c.noneLabel : i + ' (+$' + price + ' per person)'}</option>)}
+    </select></label>
+    <div class="result"><strong>{c.resultLabel}</strong><output id="subtotal" aria-live="polite"></output></div>
+    <p>{c.footnote}</p>
+    <ActionLink href="/contact?topic=quote#inquiry" class="quote-request">{c.request}</ActionLink>
+  </div>
+</section>
+<script>
+  const box = document.querySelector<HTMLElement>('.estimate-box')!;
+  const config = JSON.parse(box.dataset.config!);
+  const visit = box.querySelector<HTMLSelectElement>('#visit-type')!;
+  const guests = box.querySelector<HTMLInputElement>('#party-size')!;
+  const nights = box.querySelector<HTMLInputElement>('#night-count')!;
+  const course = box.querySelector<HTMLSelectElement>('#elements')!;
+  const result = box.querySelector<HTMLOutputElement>('#subtotal')!;
+  const request = box.querySelector<HTMLAnchorElement>('.quote-request')!;
+  const requested = new URLSearchParams(location.search).get('visit');
+  if (Array.from(visit.options).some(option => option.value === requested)) visit.value = requested!;
+  const money = new Intl.NumberFormat('en-US', {style:'currency', currency:'USD', maximumFractionDigits:0});
+  function update() {
+    const overnight = visit.value === 'retreats';
+    const custom = visit.value === 'day-events';
+    document.querySelectorAll<HTMLElement>('[data-visit]').forEach(node => node.hidden = node.dataset.visit !== visit.value);
+    document.querySelector<HTMLElement>('#nights-field')!.hidden = !overnight;
+    document.querySelector<HTMLElement>('#course-field')!.hidden = custom;
+    const count = guests.valueAsNumber;
+    const stay = overnight ? nights.valueAsNumber : 1;
+    const valid = Number.isSafeInteger(count) && count > 0 && Number.isSafeInteger(stay) && stay > 0;
+    const base = overnight ? Math.max(count, config.overnightMinimum) * config.overnightPrice * stay : count * config.schoolPrice;
+    const total = base + count * config.coursePrices[course.selectedIndex];
+    const calculable = valid && (custom || Number.isSafeInteger(total));
+    result.value = !calculable ? config.invalid : custom ? config.dayResult : money.format(total);
+    const params = new URLSearchParams({topic:'quote', visit:visit.value});
+    if (calculable) {
+      params.set('guests', String(count));
+      if (overnight) params.set('nights', String(stay));
+      if (!custom) params.set('elements', course.value);
+    }
+    request.href = '/contact?' + params.toString() + '#inquiry';
+  }
+  box.hidden = false;
+  box.addEventListener('input', update);
+  update();
+</script>
+<style>
+  .estimate-box[hidden] {display:none;}
+  .terms {margin:1.25rem 0;} .terms h3 {font-size:1.5rem;}
+  .terms p {margin:.5rem 0;} .terms a {font-size:1rem;}
+  .estimate-box {border:1px solid var(--line);padding:clamp(1.25rem,3vw,2.5rem);border-radius:var(--radius-photo);}
+  .result {padding-top:1rem;border-top:1px solid var(--line);}
+  output {display:block;font:700 clamp(1.8rem,3vw,2.7rem) var(--heading-font);color:var(--green);}
+  .estimate-box p {font-size:.98rem;}
+</style>

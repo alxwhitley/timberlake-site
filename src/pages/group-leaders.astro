@@ -1,0 +1,29 @@
+---
+import FixedPage from "../layouts/FixedPage.astro";
+import { frontmatter as copy, Content } from "../../pages/group-leaders-copy.md";
+
+---
+<FixedPage copy={copy}>
+  <Content />
+  <section slot="end" id="handout"><div class="wrap slab">
+    <h2>{copy.handout.heading}</h2><p>{copy.handout.intro}</p>
+    <ul>{copy.handout.rules.map((rule:string) => <li>{rule}</li>)}</ul>
+    <button class="button" id="print-handout">{copy.handout.button}</button>
+  </div></section>
+</FixedPage>
+<script>
+  document.querySelector('#print-handout')?.addEventListener('click', () => window.print());
+</script>
+<style>
+  #handout {background:var(--green); color:white;}
+  #handout p, #handout ul {margin:1rem 0;}
+  #handout ul {padding-left:1.35rem; max-width:68ch;}
+  #handout li + li {margin-top:.6rem;}
+  button {border:0;}
+  @media print {
+    :global(header), :global(footer), :global(.skip), :global(main > :not(#handout)), button {display:none !important;}
+    #handout {background:white; color:black;}
+    #handout .slab {width:100%; border:0; padding:0;}
+    #handout li {break-inside:avoid;}
+  }
+</style>

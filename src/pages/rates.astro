@@ -1,0 +1,9 @@
+---
+import FixedPage from "../layouts/FixedPage.astro";
+import { frontmatter as copy, Content } from "../../pages/rates-copy.md";
+import Estimate from "../components/Estimate.astro";
+---
+<FixedPage copy={copy}>
+  <Estimate slot="feature" {...copy.calculator} />
+  <Content />
+</FixedPage>

@@ -157,3 +157,16 @@ No verified photo match for Zipline, Vomit comet or Laser tag. Keep these rows t
 ### Retreats & Camps
 
 The local overnight page reuses the logged wooded cabin walk for the opening, the bunk room, dining hall and lake canoes for the included amenities, and the ropes course for the program section.
+
+### Secondary pages
+
+The Lodging gallery adds six identified photographs from the ministry’s [facilities inventory](https://www.timberlakeministries.org/facilities). Their optimized local copies live in `src/assets/lodging/`.
+
+- `cedar-hill.webp` · [Facilities gallery photograph](https://res.cloudinary.com/caboose/image/upload/c_scale,f_auto,q_auto:best,w_1800/v1/caboose/media/5412573_img_0026_huge.JPG)
+- `retreat-center.webp` · [Facilities gallery photograph](https://res.cloudinary.com/caboose/image/upload/c_scale,f_auto,q_auto:best,w_1800/v1/caboose/media/8004855_img_0312_huge.JPG?_a=BACAGSBn)
+- `tree-house.webp` · [Facilities gallery photograph](https://res.cloudinary.com/caboose/image/upload/c_scale,f_auto,q_auto:best,w_1800/v1/caboose/media/6703255_aef0496d-e101-4f11-9656-f1e179fd6b56_huge.jpeg)
+- `speaker-cabins.webp` · [Facilities gallery photograph](https://res.cloudinary.com/caboose/image/upload/c_scale,f_auto,q_auto:best,w_1800/v1/caboose/media/8004858_img_0306_huge.JPG?_a=BACCg+Bn)
+- `elliots-ridge.webp` · [Facilities gallery photograph](https://res.cloudinary.com/caboose/image/upload/c_scale,f_auto,q_auto:best,w_1800/v1/caboose/media/15401699_img_2157_huge.jpeg?_a=BACCg+Bn)
+- `craft-barn.webp` · [Facilities gallery photograph](https://res.cloudinary.com/caboose/image/upload/c_scale,f_auto,q_auto:best,w_1800/v1/caboose/media/4996896_img_9495_huge.JPG?_a=BACCg+Bn)
+
+Day Events uses the group gathering, hall and group games. School Field Trips uses the rock wall, field games, course, lake and Timber Treats. Meals uses the dining hall. Activities and Work With Us reuse the corresponding campus activity images. Our Story uses the lake panorama, Give uses the dusk cabin and Contact uses the cabin walk.

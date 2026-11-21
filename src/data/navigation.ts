@@ -1,23 +1,21 @@
-// Keep existing ministry destinations available until the replacement pages ship.
-const ministry = 'https://www.timberlakeministries.org';
 export const call = { title: 'Call (205) 662-8798', href: 'tel:+12056628798' };
 export const quote = { title: 'Get a Quote', href: '/rates' };
 
 export const pages = {
   retreats: { title: 'Retreats & Camps', href: '/retreats' },
-  dayEvents: { title: 'Day Events', href: ministry + '/day-use-rental' },
-  fieldTrips: { title: 'School Field Trips', href: ministry + '/field-trips' },
-  lodging: { title: 'Lodging & Meeting Spaces', href: ministry + '/facilities' },
-  activities: { title: 'Activities', href: ministry + '/activities' },
-  meals: { title: 'Meals', href: '/#meals' },
+  dayEvents: { title: 'Day Events', href: '/day-events' },
+  fieldTrips: { title: 'School Field Trips', href: '/field-trips' },
+  lodging: { title: 'Lodging & Meeting Spaces', href: '/lodging' },
+  activities: { title: 'Activities', href: '/activities' },
+  meals: { title: 'Meals', href: '/meals' },
   rates: { title: 'Rates', href: quote.href },
-  guide: { title: 'Group Leader Guide', href: ministry + '/rental-agreement' },
-  forms: { title: 'Forms', href: ministry + '/forms' },
-  faq: { title: 'FAQ', href: ministry + '/learn/faqs-' },
-  story: { title: 'Our Story', href: ministry + '/learn/history' },
-  contact: { title: 'Contact & Tours', href: ministry + '/contact' },
-  work: { title: 'Work With Us', href: ministry + '/learn/work-with-us' },
-  give: { title: 'Give', href: 'https://www.cognitoforms.com/Timberlake1/OnlineDonations' },
+  guide: { title: 'Group Leader Guide', href: '/group-leaders' },
+  forms: { title: 'Forms', href: '/forms' },
+  faq: { title: 'FAQ', href: '/faq' },
+  story: { title: 'Our Story', href: '/about' },
+  contact: { title: 'Contact & Tours', href: '/contact' },
+  work: { title: 'Work With Us', href: '/work-with-us' },
+  give: { title: 'Give', href: '/give' },
 };
 
 const bringYourGroup = { title: 'Bring Your Group', links: [pages.retreats, pages.dayEvents, pages.fieldTrips] };

@@ -1,0 +1,30 @@
+---
+import Layout from '../layouts/Layout.astro';
+import InteriorHero from '../components/InteriorHero.astro';
+import ActionLink from '../components/ActionLink.astro';
+import PhotoBand from '../components/PhotoBand.astro';
+import { frontmatter as copy } from '../../pages/day-events-copy.md';
+import { pages, call, quote } from '../data/navigation';
+const quoteHref = quote.href + "?visit=day-events#estimate";
+const choices = [
+  { ...copy.choices.space, photo: 'dining-hall', href: pages.lodging.href },
+  { ...copy.choices.activities, photo: 'group-games', href: pages.activities.href },
+];
+---
+<Layout title={copy.title} description={copy.description}>
+  <InteriorHero name={copy.welcome.eyebrow} heading={copy.welcome.heading} intro={copy.welcome.body}
+    photo="group-gathering" actions={[{ label: copy.quoteLabel, href: quoteHref }, { label: copy.callLabel, href: call.href }]} />
+  <PhotoBand title={copy.choices.heading} items={choices.map(choice => ({
+    title: choice.heading, text: choice.body, photo: choice.photo, link: { label: choice.linkLabel, href: choice.href }
+  }))} />
+  <section class="invitation"><div class="wrap slab split">
+    <h2>{copy.invitation.heading}</h2><div><p>{copy.invitation.body}</p>
+      <div class="actions">
+        <ActionLink href={quoteHref}>{copy.quoteLabel}</ActionLink>
+        <ActionLink variant="outline" href={call.href}>{copy.callLabel}</ActionLink>
+        <ActionLink variant="arrow" href={pages.contact.href}>{copy.invitation.tourLabel}</ActionLink>
+      </div>
+    </div>
+  </div></section>
+</Layout>
+<style>.invitation {background:var(--green);color:white;} .invitation .slab {border:0;}</style>

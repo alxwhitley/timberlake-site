@@ -2,10 +2,19 @@
 
 ## Now
 
-- **Current Priority:** Retreats & Camps is built and verified locally. Day Events is next in the secondary-page sequence.
-- **Next Action:** Draft the Day Events copy from verified sources, then prepare its layout for confirmation. Hold all pushes.
+- **Current Priority:** Alex’s local review of all 15 approved routes. Preview at http://127.0.0.1:4338/.
+- **Next Action:** Incorporate Alex’s review. Reconcile overnight pricing and bookable capacity before release. Keep pushes and deployment on hold.
 
 ## Recent
+
+### [Sat Nov 21, 2026 · 1:45 PM] — Code
+- **Did:** Built the 13 remaining pages with editable copy, six matched facilities photos, working navigation, live estimates, office inquiries, hosted forms and a one-page printable handout. Verified the production build at 1440, 390 and 320 pixels (WORK).
+- **Decided:** Alex delegated all remaining copy and layout decisions for consolidated local review. The estimate uses online agreement terms, with office pricing for Day Events. Contact prepares a visitor-sent email and also links to the existing ministry web form during preview.
+- **Blocked:** Release requires separate authorization. The online overnight agreement lists $75 per person per night and its PDF lists $65. Both agreements list 336 sleeping spaces versus 400+ in discovery Q14. Confirm current rates, capacity, and the permanent web contact form before launch.
+
+### [Sat Nov 21, 2026 · 1:32 PM] — Code
+- **Did:** Drafted Day Events copy from the ministry’s day-use page and discovery answers. Prepared desktop and mobile studies using the gathering, dining hall and group games photos (WORK).
+- **Blocked:** Local Day Events build awaits layout confirmation.
 
 ### [Sat Nov 21, 2026 · 1:21 PM] — Code
 - **Did:** Built the approved Retreats & Camps layout from editable copy, connected it to the homepage and navigation, and verified the production build and desktop and mobile renders (WORK).
@@ -19,13 +28,3 @@
 ### [Sat Nov 21, 2026 · 1:11 PM] — Code
 - **Did:** Committed the locked homepage at 184e89b and extracted its shared layout, navigation, actions and CSS. Verified the build and compared desktop and mobile renders (WORK).
 - **Decided:** Commit Gate B locally, then extract the shared layout and styles. Hold all pushes.
-
-### [Sat Nov 21, 2026 · 1:03 PM] — Code
-- **Did:** Built and verified the activity photo explorer and the local #testimonies placement preview on desktop and mobile (WORK).
-- **Decided:** Call uses an outline, Get a Quote uses orange, and tours and visit cards use arrow links. Nine activities use matching Timberlake photos. Zipline, Vomit comet, and Laser tag stay text-only. Approved, attributed testimonies belong in pages/home-copy.md.
-- **Blocked:** Gate B awaits homepage lock.
-
-### [Sat Nov 21, 2026 · 12:48 PM] — Code
-- **Did:** Built and inspected the nine homepage sections on desktop and mobile. Restored the lockfile, retired the starter component, and promoted eight campus photos and the four approved fonts (WORK).
-- **Decided:** Keep the three hand-drawn accents restrained. Preview links use existing ministry pages until the approved local routes ship. The /rates entry temporarily redirects to the office contact form, and the leader guide links to the current rental agreement.
-- **Blocked:** Gate B awaits Alex’s review. Keep price lines and testimonials omitted. Confirm the Instagram profile before linking it. The four pre-existing graphic deletions remain outside the build changes to commit.

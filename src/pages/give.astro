@@ -1,0 +1,15 @@
+---
+import FixedPage from "../layouts/FixedPage.astro";
+import { frontmatter as copy, Content } from "../../pages/give-copy.md";
+
+---
+<FixedPage copy={copy}>
+  <section slot="feature" id="donate" class="wrap slab writing">
+    <div><h2>{copy.donation.heading}</h2><a href={copy.donation.hostedUrl}>{copy.donation.linkLabel}</a></div>
+    <iframe title={copy.donation.heading} src={copy.donation.url} loading="lazy"></iframe>
+  </section>
+  <Content />
+</FixedPage>
+<style>
+  iframe {border:1px solid var(--line); border-radius:var(--radius-photo); background:white; width:100%; height:min(52rem,85vh);}
+</style>

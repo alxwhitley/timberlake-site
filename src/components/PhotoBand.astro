@@ -1,0 +1,31 @@
+---
+import { campusPhoto } from '../data/campus-photos';
+import ActionLink from './ActionLink.astro';
+import type { Link } from './InteriorHero.astro';
+interface Item { title: string; text: string; photo?: string; link?: Link }
+interface Props { title: string; id?: string; items: Item[] }
+const { title, id, items } = Astro.props;
+---
+<section class="wrap slab" id={id}>
+  <h2>{title}</h2>
+  <div class:list={['cards', { pair: items.length === 2 || (items.length === 4 && items.every(item => item.photo)), single: items.length === 1 }]}>
+    {items.map(item => <article class:list={[{ note: !item.photo }]}>
+      {item.photo && <img {...campusPhoto(item.photo)} loading="lazy" />}
+      <div><h3>{item.title}</h3><p>{item.text}</p>
+        {item.link && <ActionLink variant="arrow" href={item.link.href}>{item.link.label}</ActionLink>}
+      </div>
+    </article>)}
+  </div>
+</section>
+<style>
+  .cards {display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(1.4rem,2.4vw,2.5rem); margin-top:1.75rem;}
+  .pair {grid-template-columns:repeat(2,minmax(0,1fr));}
+  img {width:100%; height:auto; aspect-ratio:1.9; border-radius:var(--radius-photo); margin-bottom:1rem;}
+  h3 {margin-bottom:.6rem;}
+  p {margin-bottom:.5rem;}
+  .note {grid-column:1/-1; border-top:1px solid var(--line); padding-top:1rem;}
+  .note h3 {font-size:1.45rem;}
+  .single {display:block;}
+  .single article {display:grid; grid-template-columns:1fr 1fr; gap:3rem; align-items:center;}
+  @media(max-width:44rem) {.cards,.single article {display:grid; grid-template-columns:1fr;} .single article {gap:0;}}
+</style>
