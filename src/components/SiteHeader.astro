@@ -1,19 +1,38 @@
 ---
 import ActionLink from './ActionLink.astro';
+import { campusPhoto } from '../data/campus-photos';
 import { menu, call, quote } from '../data/navigation';
 ---
 <header class="site-header">
   <div class="wrap head-row">
     <a class="wordmark" href="/" aria-label="Timberlake home">Timberlake</a>
-    <button class="mobile-menu" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    <button class="mobile-menu" aria-expanded="false" aria-controls="main-nav" aria-label="Menu">
+      <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+        <path class="bars" d="M3 5h18M3 12h18M3 19h18" />
+        <path class="cross" d="m5 5 14 14M19 5 5 19" />
+      </svg>
+    </button>
     <nav id="main-nav" aria-label="Primary">
-      {menu.map(group => 'links' in group ? <details name="primary-group">
+      {menu.map(group => 'links' in group ? <details name="primary-group" class:list={[{ 'photo-group': 'photoMenu' in group }]}>
         <summary>{group.title}</summary>
-        <div class="dropdown">{group.links.map(item => <a href={item.href}>{item.title}</a>)}</div>
+        <div class:list={['dropdown', { 'photo-menu': 'photoMenu' in group }]}>
+          {group.links.map(item => <a href={item.href}
+            aria-labelledby={'menu-title' + item.href.replace('/', '-')}
+            aria-describedby={'menuDescription' in item ? 'menu-description' + item.href.replace('/', '-') : undefined}
+            aria-current={Astro.url.pathname.replace(/\/$/, '') === item.href ? 'page' : undefined}>
+            {'photo' in item && <img {...{ ...campusPhoto(item.photo), alt: '' }} data-photo={item.photo} loading="lazy" decoding="async" />}
+            <span class="menu-caption">
+              <span id={'menu-title' + item.href.replace('/', '-')}>{item.title}</span>
+              {'menuDescription' in item && <small class="menu-description" id={'menu-description' + item.href.replace('/', '-')}>{item.menuDescription}</small>}
+            </span>
+          </a>)}
+        </div>
       </details> : <a href={group.href}>{group.title}</a>)}
+      <div class="menu-contact">
+        <ActionLink variant="outline" href={call.href}>{call.title}</ActionLink>
+      </div>
     </nav>
     <ActionLink class="head-quote" href={quote.href}>{quote.title}</ActionLink>
-    <ActionLink variant="outline" class="head-call" href={call.href}>{call.title}</ActionLink>
   </div>
 </header>
 
@@ -31,6 +50,13 @@ import { menu, call, quote } from '../data/navigation';
   document.addEventListener('click', e => {
     if (e.target instanceof Element && ((!nav.contains(e.target) && !toggle.contains(e.target)) || e.target.closest('a'))) closeNav();
   });
+  document.addEventListener('focusin', event => {
+    if (!(event.target instanceof Element)) return;
+    const open = nav.querySelector('details[open]');
+    if (open && event.target.matches(':focus-visible') && !open.contains(event.target)) open.removeAttribute('open');
+    if (!nav.contains(event.target) && event.target !== toggle) closeNav();
+  });
+  matchMedia('(max-width: 64rem)').addEventListener('change', closeNav);
   document.addEventListener('keydown', e => {
     if (e.key !== 'Escape') return;
     const open = nav.querySelector('details[open]');

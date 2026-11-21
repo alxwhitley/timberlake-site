@@ -40,7 +40,7 @@ Alex chose [Forest Home](https://www.foresthome.org/) for its uncluttered openin
 
 Give one real campus scene the most space in the opening view on desktop and mobile. Look for an image that shows a group in its surroundings: canoes on Timberlake’s lake, for example, with enough shoreline in the frame to see where the outing takes place. Cabins under the pines could work equally well if that is the stronger photograph. Choose the final scene and crop from the material that arrives.
 
-Keep the approved headline, location and “Get a Quote” easy to find in the same hero. Use Windsor for a quieter headline and reserve the strongest orange action treatment for the quote. Keep the phone link visible on mobile. At shape review, check that the reader can take in the scene and find the welcome without scrolling past a full screen of photography.
+Keep the approved headline, location and “Get a Quote” easy to find in the same hero. Use Windsor for a quieter headline and reserve the strongest orange action treatment for the quote. On mobile, keep the phone link in the expanded navigation and in the homepage hero actions. The closed header shows the wordmark, Get a Quote and the menu icon. At shape review, check that the reader can take in the scene and find the welcome without scrolling past a full screen of photography.
 
 At “What are you planning?”, make the three approved visit names easy to compare at a glance. Use spacing, shared alignment and fine rules to group the cards. Keep their descriptions and links visible. A teacher should be able to spot School Field Trips immediately after the overnight-focused welcome.
 
