@@ -2,11 +2,20 @@
 
 ## Now
 
-- **Current Priority:** `/impeccable init` (redesign) → Gate A. Gate S closed 2026-11-21.
-- **Owner from here:** **Codex** does the design direction and the build (Alex, 2026-11-21). Claude's part ended at Gate S.
-- **Next Action (Codex):** Run `/impeccable init` reading `ANTI-REFERENCE.md`, `structure.md`, `pages/home-copy.md`, `intake/` and `assets.md` (brand decisions). Bring 2–4 reference sites for visual direction. Don't craft until PRODUCT.md and the seeded DESIGN.md are approved. Rates are still needed from the client's rental agreements.
+- **Current Priority:** Gate A closed. Homepage shape is the next review.
+- **Next Action:** Confirm the desktop and mobile layout before building the homepage from its approved copy.
 
 ## Recent
+
+### [Sat Nov 21, 2026 · 12:22 PM] — Code
+- **Did:** Recorded Alex’s Gate A approval of PRODUCT.md and the DESIGN.md seed (WORK).
+- **Decided:** Lead with a real view of the venue and keep the welcome and quote action close by.
+- **Blocked:** Build awaits homepage shape confirmation. Restore the lockfile and resolve starter asset references before building.
+
+### [Sat Nov 21, 2026 · 12:06 PM] — Code
+- **Did:** Drafted PRODUCT.md and seeded DESIGN.md with locked brand decisions and a proposed direction after reviewing Alex’s Forest Home reference (WORK).
+- **Decided:** Alex wants the place to lead. Real campus scenes should convey what a group visit feels like, with the approved welcome and quote action easy to find.
+- **Blocked:** Gate A awaits Alex’s approval. Before building, restore the lockfile and resolve starter references to the deleted graphics.
 
 ### [Sat Nov 21, 2026] — Code (WORK)
 - **Did (structure):** Redrafted `structure.md` twice. v3 is approved: Bring Your
