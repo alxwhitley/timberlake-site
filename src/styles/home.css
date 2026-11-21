@@ -213,7 +213,7 @@
 
 @media (max-width:44rem) {
   .hero {
-    min-height: clamp(22rem,48svh,28rem);
+    min-height: max(22rem, calc(100svh - 4.05rem));
   }
 
   .hero picture img {
