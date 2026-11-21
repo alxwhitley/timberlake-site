@@ -2,10 +2,19 @@
 
 ## Now
 
-- **Current Priority:** Gate C complete. The locked homepage now uses the shared layout and styles.
-- **Next Action:** Obtain an approved copy file for the first secondary page before crafting it. Only homepage copy exists.
+- **Current Priority:** Retreats & Camps is built and verified locally. Day Events is next in the secondary-page sequence.
+- **Next Action:** Draft the Day Events copy from verified sources, then prepare its layout for confirmation. Hold all pushes.
 
 ## Recent
+
+### [Sat Nov 21, 2026 · 1:21 PM] — Code
+- **Did:** Built the approved Retreats & Camps layout from editable copy, connected it to the homepage and navigation, and verified the production build and desktop and mobile renders (WORK).
+- **Decided:** Reuse five logged Timberlake photos. Keep the existing contact destination for quote requests while the rates page is pending.
+
+### [Sat Nov 21, 2026 · 1:16 PM] — Code
+- **Did:** Wrote the Retreats & Camps copy and prepared a photo-led layout study (WORK).
+- **Decided:** Alex delegates drafting secondary-page copy from verified sources and can edit it afterward.
+- **Blocked:** Retreats & Camps layout confirmation before its build.
 
 ### [Sat Nov 21, 2026 · 1:11 PM] — Code
 - **Did:** Committed the locked homepage at 184e89b and extracted its shared layout, navigation, actions and CSS. Verified the build and compared desktop and mobile renders (WORK).
@@ -20,13 +29,3 @@
 - **Did:** Built and inspected the nine homepage sections on desktop and mobile. Restored the lockfile, retired the starter component, and promoted eight campus photos and the four approved fonts (WORK).
 - **Decided:** Keep the three hand-drawn accents restrained. Preview links use existing ministry pages until the approved local routes ship. The /rates entry temporarily redirects to the office contact form, and the leader guide links to the current rental agreement.
 - **Blocked:** Gate B awaits Alex’s review. Keep price lines and testimonials omitted. Confirm the Instagram profile before linking it. The four pre-existing graphic deletions remain outside the build changes to commit.
-
-### [Sat Nov 21, 2026 · 12:22 PM] — Code
-- **Did:** Recorded Gate A approval, committed the briefs locally, and revised the desktop and mobile layout drawings using actual campus photos logged in assets.md (WORK).
-- **Decided:** Give each visit type its own photo and explore Army Green across the introduction and visit choices.
-- **Blocked:** Build awaits homepage shape confirmation. Restore the lockfile and resolve starter asset references before building.
-
-### [Sat Nov 21, 2026 · 12:06 PM] — Code
-- **Did:** Drafted PRODUCT.md and seeded DESIGN.md with locked brand decisions and a proposed direction after reviewing Alex’s Forest Home reference (WORK).
-- **Decided:** Alex wants the place to lead. Real campus scenes should convey what a group visit feels like, with the approved welcome and quote action easy to find.
-- **Blocked:** Gate A awaits Alex’s approval. Before building, restore the lockfile and resolve starter references to the deleted graphics.

@@ -4,7 +4,7 @@ export const call = { title: 'Call (205) 662-8798', href: 'tel:+12056628798' };
 export const quote = { title: 'Get a Quote', href: '/rates' };
 
 export const pages = {
-  retreats: { title: 'Retreats & Camps', href: ministry + '/dates-and-rates' },
+  retreats: { title: 'Retreats & Camps', href: '/retreats' },
   dayEvents: { title: 'Day Events', href: ministry + '/day-use-rental' },
   fieldTrips: { title: 'School Field Trips', href: ministry + '/field-trips' },
   lodging: { title: 'Lodging & Meeting Spaces', href: ministry + '/facilities' },

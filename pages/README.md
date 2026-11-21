@@ -1,16 +1,5 @@
-# pages/
+# Fixed-page copy
 
-Copy contracts for every fixed route, one file per page: `[slug]-copy.md`.
-Section order, headings, body, CTAs, and open items. This is Claude chat's
-output from PRE-1b, not Impeccable's.
+Keep one editable `<slug>-copy.md` per fixed route. Start with the page job in [the approved structure](../structure.md), then use the client’s [discovery answers](../intake/discovery-notes.md), existing approved copy and relevant ministry sources to write the page.
 
-Nothing written yet. `structure.md` and `pages/home-copy.md` do not exist —
-PRE-1a intake (discovery notes, ANTI-REFERENCE) comes first, then PRE-1b
-builds the sitemap and per-page copy contracts here.
-
-Every route in `structure.md`'s eventual sitemap needs its own
-`[slug]-copy.md` here before `/impeccable craft` can run against it. No copy
-file, no craft.
-
-If PRE-1b decides the sitemap has repeatable content, those records live in
-`src/content/<type>/<slug>/index.md` instead of here, per that decision.
+Alex delegated drafting and can edit the files afterward. Write each copy contract before its route, with section order, headings, body, actions, sources and open items. Record missing facts in editorial notes. The site’s approved structure, separate layout confirmation and release gates still apply.

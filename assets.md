@@ -153,3 +153,7 @@ The ropes course photo comes from the ministry homepage. Timberlake’s activiti
 - `timber-treats.webp` · [Ministry photograph](https://res.cloudinary.com/caboose/image/upload/c_scale,f_auto,q_auto:best,w_1800/v1/caboose/media/15042653_img_0339_huge.JPG)
 
 No verified photo match for Zipline, Vomit comet or Laser tag. Keep these rows text-only until identified photos arrive.
+
+### Retreats & Camps
+
+The local overnight page reuses the logged wooded cabin walk for the opening, the bunk room, dining hall and lake canoes for the included amenities, and the ropes course for the program section.

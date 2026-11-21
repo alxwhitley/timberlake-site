@@ -1,0 +1,153 @@
+---
+import Layout from '../layouts/Layout.astro';
+import ActionLink from '../components/ActionLink.astro';
+import { call, pages, quote } from '../data/navigation';
+import { frontmatter as copy } from '../../pages/retreats-copy.md';
+import walk from '../assets/home/cabin-walk.webp';
+import bunks from '../assets/home/bunk-room.webp';
+import hall from '../assets/home/dining-hall.webp';
+import lake from '../assets/home/lake-canoes.webp';
+import course from '../assets/home/activities/ropes-course.webp';
+
+const photos = {
+  lodging: { image: bunks, alt: 'Wooden bunk beds line both walls of a cabin.' },
+  meals: { image: hall, alt: 'Tables and chairs set up in the timber-framed dining hall.' },
+  campus: { image: lake, alt: 'Groups paddle canoes across the lake.' },
+};
+interface Inclusion { photo: keyof typeof photos; title: string; body: string }
+---
+<Layout title={copy.title} description={copy.description}>
+  <section class="welcome" aria-labelledby="welcome-title">
+    <img class="walk" src={walk.src} width={walk.width} height={walk.height} alt="A paved path winds between Timberlake cabins under the pines." fetchpriority="high" />
+    <div class="welcome-copy">
+      <p class="eyebrow">{copy.welcome.eyebrow}</p>
+      <h1 id="welcome-title">{copy.welcome.heading}</h1>
+      <p>{copy.welcome.body}</p>
+      <div class="actions">
+        <ActionLink href={quote.href}>{copy.quoteLabel}</ActionLink>
+        <ActionLink variant="outline" href={call.href}>{copy.callLabel}</ActionLink>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap slab" aria-labelledby="stay-title">
+    <h2 id="stay-title">{copy.stay.heading}</h2>
+    <div class="inclusions">
+      {copy.stay.inclusions.map(({ photo, title, body }: Inclusion) => {
+        const { image, alt } = photos[photo];
+        return <article>
+          <img src={image.src} width={image.width} height={image.height} alt={alt} loading="lazy" />
+          <h3>{title}</h3>
+          <p>{body}</p>
+        </article>;
+      })}
+    </div>
+    <ActionLink variant="arrow" href={pages.lodging.href}>{copy.stay.linkLabel}</ActionLink>
+  </section>
+
+  <section class="wrap slab program" aria-labelledby="program-title">
+    <img src={course.src} width={course.width} height={course.height} alt="The ropes course among the trees at Timberlake." loading="lazy" />
+    <div>
+      <h2 id="program-title">{copy.program.heading}</h2>
+      <p>{copy.program.body}</p>
+      <div class="actions">
+        <ActionLink variant="arrow" href={pages.activities.href}>{copy.program.activitiesLabel}</ActionLink>
+        <ActionLink variant="arrow" href={pages.guide.href}>{copy.program.guideLabel}</ActionLink>
+      </div>
+    </div>
+  </section>
+
+  <section class="invitation" aria-labelledby="dates-title">
+    <div class="wrap slab split">
+      <h2 id="dates-title">{copy.invitation.heading}</h2>
+      <div>
+        <p>{copy.invitation.body}</p>
+        <div class="actions">
+          <ActionLink href={quote.href}>{copy.quoteLabel}</ActionLink>
+          <ActionLink variant="outline" href={call.href}>{copy.callLabel}</ActionLink>
+          <ActionLink variant="arrow" href={pages.contact.href}>{copy.invitation.tourLabel}</ActionLink>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .welcome, .invitation {
+    background: var(--green);
+    color: white;
+  }
+  .welcome {
+    display: grid;
+    grid-template-columns: 59fr 41fr;
+  }
+  .walk {
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+  }
+  .welcome-copy {
+    align-self: center;
+    padding: clamp(2rem, 3.2vw, 4rem);
+    max-width: 43rem;
+  }
+  .welcome h1 + p, .program h2 + p {
+    margin-top: 1.25rem;
+  }
+  .welcome .actions {
+    margin-top: 1.4rem;
+    gap: .75rem;
+  }
+  .inclusions {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(1.5rem, 2.3vw, 2.25rem);
+    margin: 2rem 0 1rem;
+  }
+  .inclusions img, .program img {
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius-photo);
+  }
+  .inclusions img {
+    aspect-ratio: 2.2;
+    margin-bottom: 1rem;
+  }
+  .inclusions h3 {
+    margin-bottom: .55rem;
+  }
+  .program {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: clamp(2rem, 5vw, 5rem);
+    align-items: center;
+    border: 0;
+  }
+  .program img {
+    aspect-ratio: 3 / 2;
+  }
+  .invitation .slab {
+    border: 0;
+  }
+  @media (max-width: 62rem) {
+    .welcome {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+  @media (max-width: 47rem) {
+    .welcome, .inclusions, .program {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .walk {
+      aspect-ratio: 1.8;
+      height: auto;
+    }
+    .welcome-copy {
+      padding: 2rem var(--gutter);
+    }
+    .inclusions {
+      margin-top: 1.5rem;
+      row-gap: 2rem;
+    }
+  }
+</style>
