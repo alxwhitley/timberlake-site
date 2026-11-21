@@ -1,0 +1,169 @@
+{
+  "redirects": [
+    {
+      "source": "/dates-and-rates",
+      "destination": "/retreats",
+      "permanent": true
+    },
+    {
+      "source": "/day-use-rental",
+      "destination": "/day-events",
+      "permanent": true
+    },
+    {
+      "source": "/facilities",
+      "destination": "/lodging",
+      "permanent": true
+    },
+    {
+      "source": "/learn/faqs-",
+      "destination": "/faq",
+      "permanent": true
+    },
+    {
+      "source": "/learn/history",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/learn/who-we-are",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/learn/dairy-bar-and-snack-shop",
+      "destination": "/activities",
+      "permanent": true
+    },
+    {
+      "source": "/learn/media",
+      "destination": "/lodging",
+      "permanent": true
+    },
+    {
+      "source": "/learn/work-with-us",
+      "destination": "/work-with-us",
+      "permanent": true
+    },
+    {
+      "source": "/news",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/old-home-7556",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/learn",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/upcoming-events",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/upcoming-events/kids-fish",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/upcoming-events/kids-fish/registration",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/learn/events",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/missions",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/missions/play",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/learn/proud-sponsers-of",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/learn/media/color-war-pictures",
+      "destination": "/lodging",
+      "permanent": true
+    },
+    {
+      "source": "/learn/media/timbers-1-and-adventure-1-pictures",
+      "destination": "/lodging",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2016/10/17/el-salvador-mission-trip",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2016/09/24/2017-summer-camp-registration-opens",
+      "destination": "/retreats",
+      "permanent": true
+    },
+    {
+      "source": "/dates-and-rates/overnight-group-rental-agreement",
+      "destination": "https://www.cognitoforms.com/f/O910QmHhHE6B1wbgo8SlfA/43",
+      "permanent": true
+    },
+    {
+      "source": "/field-trips/field-trip-rental-agreement",
+      "destination": "https://www.cognitoforms.com/Timberlake1/SchoolFieldTripRentalAgreement",
+      "permanent": true
+    },
+    {
+      "source": "/day-use-rental/day-use-rental-form-",
+      "destination": "https://www.cognitoforms.com/f/O910QmHhHE6B1wbgo8SlfA/44",
+      "permanent": true
+    },
+    {
+      "source": "/forms/group-rental-balance-payment",
+      "destination": "https://www.cognitoforms.com/f/O910QmHhHE6B1wbgo8SlfA/6",
+      "permanent": true
+    },
+    {
+      "source": "/forms/ropes-course-release-packet",
+      "destination": "https://www.cognitoforms.com/f/O910QmHhHE6B1wbgo8SlfA/8",
+      "permanent": true
+    },
+    {
+      "source": "/forms/overnight-group-rental-agreement-form",
+      "destination": "https://www.cognitoforms.com/f/O910QmHhHE6B1wbgo8SlfA/43",
+      "permanent": true
+    },
+    {
+      "source": "/forms/summer-camp-balance-payment-form",
+      "destination": "/forms",
+      "permanent": true
+    },
+    {
+      "source": "/forms/dairy-bar-and-camp-purchases",
+      "destination": "/forms",
+      "permanent": true
+    },
+    {
+      "source": "/forms/add-a-camper-spending-account",
+      "destination": "/forms",
+      "permanent": true
+    },
+    {
+      "source": "/apply",
+      "destination": "https://www.cognitoforms.com/Timberlake1/TimberlakeStaffApplication",
+      "permanent": true
+    }
+  ]
+}

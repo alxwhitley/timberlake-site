@@ -2,10 +2,15 @@
 
 ## Now
 
-- **Current Priority:** Review the audited local site.
-- **Next Action:** Resolve overnight rate and capacity discrepancies and decide permanent contact delivery before release. Hold pushes and deployment.
+- **Current Priority:** Review the local launch preparation and resolve the pricing, capacity and contact delivery decisions.
+- **Next Action:** Confirm the production domain and verify redirects, indexing, Decap access and forms in the authorized release environment. Hold pushes and deployment.
 
 ## Recent
+
+### [Sat Nov 21, 2026 · 2:45 PM] — Code
+- **Did:** Prepared canonical, social and Organization metadata, sitemap, preview indexing protection and redirects covering 38 old sitemap URLs. Verified production and preview builds locally (WORK).
+- **Decided:** Used the existing www domain as the provisional production origin. Legacy event and archive URLs lead to the closest remaining sections.
+- **Files:** `astro.config.mjs`, `vercel.json`, `src/layouts/Layout.astro`, `src/pages/sitemap.xml.ts`, `src/pages/robots.txt.ts`, `public/admin/index.html`, `seo.md` and `plan.md`.
 
 ### [Sat Nov 21, 2026 · 2:10 PM] — Code
 - **Did:** Audited 15 routes at five widths and fixed homepage animation overflow, mobile footer targets and invalid quote handoff. Build and navigation checks passed (WORK).
@@ -23,10 +28,3 @@
 ### [Sat Nov 21, 2026 · 2:04 PM] — Code
 - **Did:** Recorded Alex’s approval of the photo navigation for the local review build (WORK).
 - **Files:** `plan.md` records the navigation approval.
-
-### [Sat Nov 21, 2026 · 1:58 PM] — Code
-- **Did:** Built and checked the mobile photo rows, Campus descriptions and exclusive accordion on phones and tablet. The 15-page build passed (WORK).
-- **Files:** `src/data/navigation.ts` holds the three descriptions.
-  - `src/components/SiteHeader.astro` associates each caption and description with its destination.
-  - `src/styles/global.css` sets the row layout, dividers and disclosure alignment.
-  - `plan.md` records the local review checkpoint.

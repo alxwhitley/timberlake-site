@@ -1,9 +1,30 @@
 ---
 import '../styles/global.css';
 import SiteHeader from '../components/SiteHeader.astro';
+import lake from '../assets/home/lake-pavilion.webp';
 import SiteFooter from '../components/SiteFooter.astro';
 interface Props { title: string; description: string }
 const { title, description } = Astro.props;
+const canonicalPath = Astro.url.pathname.replace(/\/+$/, '') || '/';
+const canonical = new URL(canonicalPath, Astro.site);
+const socialImage = new URL(lake.src, Astro.site);
+const allowIndexing = import.meta.env.SITE_INDEXABLE;
+const organization = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  name: 'Timberlake Ministries',
+  url: Astro.site?.href,
+  telephone: '+1-205-662-8798',
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: '596 Leonard Road',
+    addressLocality: 'Millport',
+    addressRegion: 'AL',
+    postalCode: '35576',
+    addressCountry: 'US',
+  },
+};
+const structuredData = JSON.stringify(organization).replace(/</g, '\\u003c');
 ---
 <!doctype html>
 <html lang="en">
@@ -11,6 +32,17 @@ const { title, description } = Astro.props;
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={description} />
+    {!allowIndexing && <meta name="robots" content="noindex, nofollow" />}
+    <link rel="canonical" href={canonical} />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Timberlake Ministries" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={socialImage} />
+    <meta property="og:image:alt" content="Timberlake’s lake, pavilion and wooded shore." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json" set:html={structuredData} />
     <link rel="preload" href="/fonts/windsor-bold.ttf" as="font" type="font/ttf" crossorigin />
     <title>{title}</title>
   </head>
