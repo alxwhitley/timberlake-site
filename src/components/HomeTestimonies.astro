@@ -35,10 +35,10 @@ const preview = import.meta.env.DEV && complete.length === 0;
   section { padding-block: clamp(2.5rem, 6vw, 5rem); border-bottom: 1px solid var(--line); }
   .preview:not(:target) { display: none; }
   .reading { position: relative; max-width: 51rem; margin-inline: auto; padding-left: clamp(2.2rem, 5vw, 4rem); }
-  .quote-mark { position: absolute; top: -.12em; left: 0; font: 700 clamp(3.4rem, 6vw, 5.5rem)/1 Windsor, Georgia, serif; color: var(--green); }
+  .quote-mark { position: absolute; top: -.12em; left: 0; font: 700 clamp(3.4rem, 6vw, 5.5rem)/1 var(--heading-font); color: var(--green); }
   figure { margin: 0; }
   figure + figure { margin-top: 2rem; padding-top: 2rem; border-top: 1px solid var(--line); }
-  blockquote, .sample p { margin: 0; font: 700 clamp(1.5rem, 2.8vw, 2.45rem)/1.2 Windsor, Georgia, serif; }
+  blockquote, .sample p { margin: 0; font: 700 clamp(1.5rem, 2.8vw, 2.45rem)/1.2 var(--heading-font); }
   figcaption, .sample small { display: block; margin-top: 1rem; font-size: 1rem; }
   .sample > strong { display: block; margin-bottom: .65rem; font-size: .9rem; color: var(--green); }
 </style>

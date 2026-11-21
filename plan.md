@@ -2,13 +2,13 @@
 
 ## Now
 
-- **Current Priority:** Gate B closed. Alex locked the homepage.
-- **Next Action:** Extract shared layout and styles and check the locked homepage for visual parity.
+- **Current Priority:** Gate C complete. The locked homepage now uses the shared layout and styles.
+- **Next Action:** Obtain an approved copy file for the first secondary page before crafting it. Only homepage copy exists.
 
 ## Recent
 
 ### [Sat Nov 21, 2026 · 1:11 PM] — Code
-- **Did:** Recorded Alex’s homepage lock (WORK).
+- **Did:** Committed the locked homepage at 184e89b and extracted its shared layout, navigation, actions and CSS. Verified the build and compared desktop and mobile renders (WORK).
 - **Decided:** Commit Gate B locally, then extract the shared layout and styles. Hold all pushes.
 
 ### [Sat Nov 21, 2026 · 1:03 PM] — Code

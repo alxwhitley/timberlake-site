@@ -68,7 +68,7 @@ const photos = groups.flatMap(group => group.items).filter(item => item.image);
   .pick, .stage { display: none; }
   summary { justify-content: space-between; color: var(--green); }
   details[open] summary { color: var(--navy); }
-  details img { width: 100%; height: auto; max-height: 24rem; border-radius: 16px; margin: .25rem 0 .85rem; }
+  details img { width: 100%; height: auto; max-height: 24rem; border-radius: var(--radius-photo); margin: .25rem 0 .85rem; }
   @media(min-width:48rem) {
     .explorer[data-ready] { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.2fr); gap: clamp(2rem, 5vw, 5rem); align-items: start; }
     [data-ready] details { display: none; }
@@ -77,7 +77,7 @@ const photos = groups.flatMap(group => group.items).filter(item => item.image);
     [data-ready] .pick.is-preview { background: var(--green); color: white; border-radius: 6px; }
     [data-ready] .stage { display: block; position: sticky; top: 1rem; }
     figure { margin: 0; }
-    figure img { width: 100%; height: clamp(17rem, min(35vw, 66vh), 34rem); border-radius: 16px; }
+    figure img { width: 100%; height: clamp(17rem, min(35vw, 66vh), 34rem); border-radius: var(--radius-photo); }
     figcaption { margin-top: .65rem; font-weight: 600; }
   }
 </style>

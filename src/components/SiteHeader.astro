@@ -1,0 +1,40 @@
+---
+import ActionLink from './ActionLink.astro';
+import { menu, call, quote } from '../data/navigation';
+---
+<header class="site-header">
+  <div class="wrap head-row">
+    <a class="wordmark" href="/" aria-label="Timberlake home">Timberlake</a>
+    <button class="mobile-menu" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    <nav id="main-nav" aria-label="Primary">
+      {menu.map(group => 'links' in group ? <details name="primary-group">
+        <summary>{group.title}</summary>
+        <div class="dropdown">{group.links.map(item => <a href={item.href}>{item.title}</a>)}</div>
+      </details> : <a href={group.href}>{group.title}</a>)}
+    </nav>
+    <ActionLink class="head-quote" href={quote.href}>{quote.title}</ActionLink>
+    <ActionLink variant="outline" class="head-call" href={call.href}>{call.title}</ActionLink>
+  </div>
+</header>
+
+<script>
+  const toggle = document.querySelector<HTMLButtonElement>('.mobile-menu')!;
+  const nav = document.querySelector<HTMLElement>('#main-nav')!;
+  function closeNav() {
+    nav.querySelectorAll('details[open]').forEach(group => group.removeAttribute('open'));
+    toggle.setAttribute('aria-expanded', 'false');
+  }
+  toggle.addEventListener('click', () => {
+    if (toggle.getAttribute('aria-expanded') === 'true') closeNav();
+    else toggle.setAttribute('aria-expanded', 'true');
+  });
+  document.addEventListener('click', e => {
+    if (e.target instanceof Element && ((!nav.contains(e.target) && !toggle.contains(e.target)) || e.target.closest('a'))) closeNav();
+  });
+  document.addEventListener('keydown', e => {
+    if (e.key !== 'Escape') return;
+    const open = nav.querySelector('details[open]');
+    if (open) { open.removeAttribute('open'); open.querySelector('summary')?.focus(); }
+    else if (toggle.getAttribute('aria-expanded') === 'true') { closeNav(); toggle.focus(); }
+  });
+</script>

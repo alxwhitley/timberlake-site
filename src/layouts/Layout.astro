@@ -1,5 +1,7 @@
 ---
-import "../styles/global.css";
+import '../styles/global.css';
+import SiteHeader from '../components/SiteHeader.astro';
+import SiteFooter from '../components/SiteFooter.astro';
 interface Props { title: string; description: string }
 const { title, description } = Astro.props;
 ---
@@ -12,5 +14,10 @@ const { title, description } = Astro.props;
     <link rel="preload" href="/fonts/windsor-bold.ttf" as="font" type="font/ttf" crossorigin />
     <title>{title}</title>
   </head>
-  <body><slot /></body>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <SiteHeader />
+    <main id="main"><slot /></main>
+    <SiteFooter />
+  </body>
 </html>

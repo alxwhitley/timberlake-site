@@ -1,0 +1,272 @@
+.hero-call {
+  display: none;
+}
+
+.arrival, .visits, .story {
+  background: var(--green);
+  color: white;
+}
+
+.hero {
+  position: relative;
+  isolation: isolate;
+  min-height: clamp(30rem,43vw,41rem);
+  display: flex;
+  align-items: flex-end;
+}
+
+.hero picture, .hero picture img, .hero::after {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.hero picture {
+  z-index: -2;
+}
+
+.hero picture img {
+  object-position: 50% 52%;
+}
+
+.hero::after {
+  content: '';
+  background: linear-gradient(0deg,rgba(7,19,15,.82),rgba(7,19,15,.40) 28%,transparent 67%);
+  z-index: -1;
+}
+
+.hero-copy {
+  padding-block: 2.7rem;
+}
+
+.intro {
+  padding-block: 2rem;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.intro p {
+  font-size: clamp(1.12rem,1.55vw,1.35rem);
+  max-width: 74ch;
+}
+
+.visits {
+  padding: 1.1rem 0 clamp(3rem,5vw,5rem);
+}
+
+.visit-grid {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: clamp(1rem,1.6vw,2rem);
+  margin-top: 1.7rem;
+}
+
+.visit-grid article {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.visit-grid img, .gallery img {
+  border-radius: var(--radius-photo);
+}
+
+.visit-grid img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1.65;
+}
+
+.visit-grid h3 {
+  margin-top: 1rem;
+}
+
+.visit-grid p {
+  margin: .4rem 0 .75rem;
+}
+
+.visit-grid a {
+  margin-top: auto;
+}
+
+.pen {
+  position: relative;
+  white-space: nowrap;
+}
+
+.pen::after {
+  content: '';
+  position: absolute;
+  pointer-events: none;
+  left: 6%;
+  right: 2%;
+  bottom: -.07em;
+  height: .1em;
+  border-top: 2px solid var(--gold);
+  border-radius: 50%;
+  transform: rotate(-1deg);
+}
+
+.included, .steps, .stats {
+  padding: 0;
+}
+
+.included li {
+  list-style: none;
+  margin-bottom: .6rem;
+}
+
+.swipe {
+  background: linear-gradient(178deg,transparent 52%,rgba(255,212,131,.63) 54% 86%,transparent 89%);
+}
+
+.steps {
+  list-style: decimal;
+  padding-left: 1.5rem;
+  margin-bottom: 1.3rem;
+}
+
+.steps li {
+  padding-left: .25rem;
+  margin-bottom: 1rem;
+}
+
+.steps li::marker {
+  font-weight: 600;
+  color: var(--green);
+}
+
+.steps strong {
+  font-size: 1.2rem;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: 1.45fr 1fr;
+  grid-template-rows: repeat(2,clamp(7rem,13vw,13rem));
+  gap: .75rem;
+  margin-block: 1.5rem;
+}
+
+.gallery img {
+  width: 100%;
+  height: 100%;
+}
+
+.gallery img:first-child {
+  grid-row: span 2;
+}
+
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem 0;
+  font-size: clamp(1.05rem,1.8vw,1.4rem);
+  font-weight: 600;
+  margin-bottom: 1rem;
+  list-style: none;
+}
+
+.stats li:not(:last-child)::after {
+  content: '·';
+  margin-inline: .65rem;
+}
+
+.campus, .last {
+  border: 0;
+}
+
+.story {
+  padding-block: clamp(3rem,6vw,6rem);
+}
+
+.story-inner {
+  max-width: 51rem;
+}
+
+.story p, .last p {
+  margin-top: 1rem;
+}
+
+.final-actions {
+  gap: .65rem 1rem;
+}
+
+.quote-end {
+  display: flex;
+  align-items: center;
+  gap: .45rem;
+}
+
+.quote-end svg {
+  width: 3.1rem;
+  fill: none;
+  stroke: var(--green);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  pointer-events: none;
+}
+
+@media (max-width:44rem) {
+  .hero {
+    min-height: clamp(22rem,48svh,28rem);
+  }
+
+  .hero picture img {
+    object-position: 33% center;
+  }
+
+  .hero-copy {
+    padding-block: 1.65rem;
+  }
+
+  .intro {
+    display: block;
+  }
+
+  .intro {
+    padding-block: 1.45rem;
+  }
+
+  .intro .actions {
+    margin-top: 1rem;
+    gap: .65rem;
+  }
+
+  .hero-call {
+    display: inline-flex;
+  }
+
+  .final-actions .quote-end svg {
+    display: none;
+  }
+
+  .visits {
+    padding-top: .85rem;
+  }
+
+  .visit-grid {
+    grid-template-columns: 1fr;
+    gap: 2.1rem;
+    margin-top: 1.4rem;
+  }
+
+  .visit-grid img {
+    aspect-ratio: 1.84;
+  }
+
+  .gallery {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    grid-template-rows: 12rem 7rem;
+    gap: .5rem;
+  }
+
+  .gallery img:first-child {
+    grid-row: 1;
+    grid-column: span 2;
+  }
+}

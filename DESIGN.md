@@ -1,7 +1,6 @@
-<!-- SEED -->
 # Timberlake Ministries design
 
-Redesign. Gate A approved by Alex on 2026-11-21. The palette, type and campus-first direction are locked.
+Alex locked the homepage on 2026-11-21 (Gate B). The shared layout and styles extracted at Gate C carry its palette, type, navigation and action hierarchy into subsequent approved pages.
 
 ## Color
 
@@ -47,7 +46,7 @@ At “What are you planning?”, make the three approved visit names easy to com
 
 Use simple lists and consistent alignment for inclusions, meal times and supervision. Use the campus preview to show where the group sleeps, eats and spends time together through the approved set of cabin, lake, Retreat Center and dining hall photos, then slow the pace for the founders' account of the youth group of fifteen. Army green can give that passage a quieter setting. Let the contrast between practical detail, place and story supply the variety across the approved section order.
 
-Homepage shape will settle composition, crops, spacing and responsive behavior against the real copy. Only placeholders recorded in the asset log may appear in a preview.
+Use the locked homepage as the reference for composition, crops and responsive spacing. Only placeholders recorded in the asset log may appear in a preview.
 
 ## Hand-drawn emphasis
 
@@ -59,12 +58,20 @@ Use the occasional pen or brush mark as a host might mark up a retreat schedule 
 
 Anchor each mark to the words or action as the layout wraps. Keep decorative strokes out of the accessibility tree and pointer interactions. The approved text and labels carry the full meaning.
 
-## Homepage shape approved for build
+## Locked homepage
 
-Alex wants each visit choice to have its own photograph and more of the page to use Army Green. The second layout places the approved headline over the lake photograph and carries a continuous Army Green surface through the introduction and three visit choices. On mobile, each photo stays with its heading, description and link. The activities section uses a canoe photograph, and the practical lists return to white. Alex approved this shape for the local homepage build.
+Alex wants each visit choice to have its own photograph and more of the page to use Army Green. The second layout places the approved headline over the lake photograph and carries a continuous Army Green surface through the introduction and three visit choices. On mobile, each photo stays with its heading, description and link. The activities section pairs nine verified photos with the activity list. On phones, each matching image opens beneath its label. Practical lists return to white. Alex approved this shape for the local homepage build.
 
 The homepage uses a 16 px corner radius on inset photography and 8 px on buttons at both screen sizes. The lake hero runs to the edges.
 
 Keep the three homepage marks small and separate. The photographs, headings and calls to action take visual priority.
 
 Use the solid burnt-orange button for “Get a Quote.” The Call action uses the same 8 px corners and a transparent fill, outlined in white on green and navy on white. Tour links and the three visit-card links end in a small directional arrow.
+
+## Building another approved page
+
+Wrap the route content in `src/layouts/Layout.astro` and provide its approved title and description. The layout supplies the document head, skip link, header, main landmark and footer. The header owns the mobile menu and dropdown interactions. Shared destinations and navigation order live in `src/data/navigation.ts`. Replace each temporary destination there when its local route ships.
+
+Use `src/components/ActionLink.astro` with an `href` and a label in its slot. The default variant is the orange primary action. Use `variant="outline"` for a secondary call and `variant="arrow"` for a directional link.
+
+`src/styles/global.css` owns the font declarations, color and radius tokens, shared page width (`.wrap`), section spacing (`.slab`), split sections (`.split`), action groups (`.actions`) and navigation styles. The homepage imports `src/styles/home.css` for its hero, photo grids and story treatment. Each secondary page needs its approved copy in `pages/` before layout work begins.

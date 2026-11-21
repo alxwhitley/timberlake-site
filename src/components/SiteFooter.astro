@@ -1,0 +1,7 @@
+---
+import { footer, call } from '../data/navigation';
+---
+<footer><div class="wrap"><nav class="foot-grid" aria-label="Footer">{footer.map(group => <div><h3>{group.title}</h3>{group.links.map(item => <a href={item.href}>{item.title}</a>)}</div>)}</nav>
+  <address><strong>Timberlake Ministries</strong><span>596 Leonard Road, Millport, AL 35576</span><span>Mailing: P.O. Box 466, Millport, AL 35576</span><a href={call.href}>{call.title}</a><a href="mailto:officetimberlake@gmail.com">officetimberlake@gmail.com</a></address>
+  <small>© {new Date().getFullYear()} Timberlake Ministries · 501(c)(3) nonprofit</small>
+</div></footer>
