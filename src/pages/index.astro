@@ -1,11 +1,149 @@
 ---
-import Welcome from '../components/Welcome.astro';
 import Layout from '../layouts/Layout.astro';
+import lake from '../assets/home/lake-pavilion.webp';
+import lakeSmall from '../assets/home/lake-pavilion-mobile.webp';
+import path from '../assets/home/cabin-walk.webp';
+import gathering from '../assets/home/group-gathering.webp';
+import climbing from '../assets/home/climbing-wall.webp';
+import HomeTestimonies from '../components/HomeTestimonies.astro';
+import { frontmatter as homeCopy } from '../../pages/home-copy.md';
+import ActivityExplorer from '../components/ActivityExplorer.astro';
+import cabin from '../assets/home/cabin-at-dusk.webp';
+import bunks from '../assets/home/bunk-room.webp';
+import hall from '../assets/home/dining-hall.webp';
 
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+// During the homepage review, use existing ministry destinations for unbuilt pages.
+const legacy = 'https://www.timberlakeministries.org';
+const contact = legacy + '/contact';
+const phone = 'tel:+12056628798';
+const visits = [
+  { title: 'Retreats & Camps', photo: path, alt: 'A paved path leads between cabins under the pines.', text: "One night or a full week. Church retreats, D-Now, camp weeks, sports camps, and adult, men's, women's, and couples' retreats.", link: 'Plan a retreat or camp', href: legacy + '/dates-and-rates' },
+  { title: 'Day Events', photo: gathering, alt: 'Guests gathered around tables in the meeting hall.', text: 'Banquets, church family days, Sunday school trips, business meetings, and team-building days.', link: 'Plan a day event', href: legacy + '/day-use-rental' },
+  { title: 'School Field Trips', photo: climbing, alt: 'A helmeted climber working up the climbing wall.', text: 'A day out for your class: the ropes course, staff-led games, the pool, and the lake. Lunch available.', link: 'Plan a field trip', href: legacy + '/field-trips' },
+];
+const campus = [
+  { title: 'Lodging & Meeting Spaces', href: legacy + '/facilities' },
+  { title: 'Activities', href: legacy + '/activities' },
+  { title: 'Meals', href: '#meals' },
+];
+const booked = [
+  { title: 'Group Leader Guide', href: legacy + '/rental-agreement' }, { title: 'Forms', href: legacy + '/forms' }, { title: 'FAQ', href: legacy + '/learn/faqs-' },
+];
+const about = [{ title: 'Our Story', href: legacy + '/learn/history' }, { title: 'Contact & Tours', href: contact }];
+const rates = { title: 'Rates', href: '/rates' };
+const menu = [
+  { title: 'Bring Your Group', links: visits }, { title: 'The Campus', links: campus }, rates,
+  { title: 'Booked Groups', links: booked }, { title: 'About', links: about }
+];
+const footer = [
+  { title: 'Bring Your Group', links: [...visits, rates] }, { title: 'Booked Groups', links: booked },
+  { title: 'Timberlake', links: [about[0], ...campus, about[1], { title: 'Work With Us', href: legacy + '/learn/work-with-us' }, { title: 'Give', href: 'https://www.cognitoforms.com/Timberlake1/OnlineDonations' }] },
+];
+const steps = [
+  ['You bring your people and your program.', 'Your speaker, your worship, your schedule. Your leaders supervise your group.'],
+  ['We feed you and keep the place clean.', "Breakfast at 8, lunch at noon, supper at 6, every day. Those times don't move, so build your schedule around them."],
+  ['Our staff run the high-risk activities.', 'A lifeguard at the pool, trained staff on the ropes course and zipline, and staff-led team building and laser tag when you schedule them.'],
+];
 ---
-
-<Layout>
-	<Welcome />
+<Layout title="Timberlake | Christian Camp & Retreat Center in Millport, Alabama" description="Retreats, camps, day events, and school field trips on 420 wooded acres in Millport, AL. Lodging for 400+, three meals a day, and a staff-run ropes course and zipline. Get a quote.">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap head-row">
+      <a class="wordmark" href="/" aria-label="Timberlake home">Timberlake</a>
+      <button class="mobile-menu" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      <nav id="main-nav" aria-label="Primary">
+        {menu.map(group => 'links' in group ? <details name="primary-group">
+          <summary>{group.title}</summary>
+          <div class="dropdown">{group.links.map(item => <a href={item.href}>{item.title}</a>)}</div>
+        </details> : <a href={group.href}>{group.title}</a>)}
+      </nav>
+      <a class="button head-quote" href="/rates">Get a Quote</a>
+      <a class="button button-outline head-call" href={phone}>Call (205) 662-8798</a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="arrival" aria-labelledby="welcome">
+      <div class="hero">
+        <picture><source media="(max-width: 700px)" srcset={lakeSmall.src} /><img src={lake.src} alt="Trees reflected in Timberlake’s lake beside the pavilion and dock." width={lake.width} height={lake.height} fetchpriority="high" /></picture>
+        <div class="wrap hero-copy">
+          <p class="eyebrow">Christian camp &amp; retreat center · Millport, Alabama</p>
+          <h1 id="welcome">Plan the weekend. Leave the meals and the ropes course to us.</h1>
+        </div>
+      </div>
+      <div class="wrap intro">
+        <p>Timberlake is a Christian camp and retreat center on 420 wooded acres in west Alabama. Churches and schools bring their own leaders and program. We provide the beds, three meals a day, and the staff for the adventure course. Groups of 10 to 400+.</p>
+        <div class="actions"><a class="button" href="/rates">Get a Quote</a><a class="button button-outline hero-call" href={phone}>Call (205) 662-8798</a></div>
+      </div>
+    </section>
+    <section class="visits" aria-labelledby="visit-title">
+      <div class="wrap"><h2 id="visit-title">What are you <span class="pen">planning?</span></h2>
+        <div class="visit-grid">{visits.map(visit => <article>
+          <img src={visit.photo.src} alt={visit.alt} width={visit.photo.width} height={visit.photo.height} loading="lazy" />
+          <h3>{visit.title}</h3><p>{visit.text}</p><a class="arrow-link" href={visit.href}>{visit.link}</a>
+        </article>)}</div>
+      </div>
+    </section>
+    <section class="wrap slab split"><h2>What an overnight stay includes</h2>
+      <div><ul class="included">
+        <li><strong>A place to sleep.</strong> Cabins, Retreat Center wings, or hotel-style rooms.</li>
+        <li><strong>A meeting space</strong> for your sessions and worship.</li>
+        <li><strong class="swipe">Three meals a day,</strong> cooked here by our kitchen team.</li>
+        <li><strong>The run of the campus:</strong> gym, arcade, playground, and lake.</li>
+      </ul>
+      <p>Private rooms for leaders and speakers are available in Cedar Hill, each with two queen beds and its own bathroom.</p>
+      <p>Add the adventure course, team building, or laser tag. Our staff run them for you.</p>
+      <p>Your quote shows the full cost before you book.</p><a href="/rates">See rates</a></div>
+    </section>
+    <section class="wrap slab split" id="how"><h2>How a stay works</h2><div>
+      <ol class="steps">{steps.map(([title,text],i) => <li id={i === 1 ? 'meals' : undefined}><strong>{title}</strong><p>{text}</p></li>)}</ol>
+      <a href={booked[0].href}>Read the Group Leader Guide</a>
+    </div></section>
+    <ActivityExplorer href={campus[1].href} />
+    <section class="wrap slab split"><h2>Don't plan a weekend of free time.</h2>
+      <div><p>We've hosted a lot of groups. The retreats that stick aren't the ones with the most free time. They're the ones where the whole group does something together, adults included. Book a team-building session or a morning on the ropes course, put your leaders in the small groups, and give everyone something to talk about on the ride home.</p><a href={campus[1].href}>Add team building to your stay</a></div>
+    </section>
+    <section class="wrap slab campus"><h2>420 acres of pines and a 50-acre lake</h2>
+      <div class="gallery">{([[cabin,'A Timberlake cabin beneath the trees at dusk.'],[bunks,'Wooden bunks lining a cabin room.'],[hall,'The dining hall set with tables and chairs.']] as const).map(([img, alt]) => <img src={img.src} width={img.width} height={img.height} alt={alt} loading="lazy" />)}</div>
+      <ul class="stats">{['400+ beds','420 acres','50-acre lake','12 cabins'].map(item => <li>{item}</li>)}</ul>
+      <p>Cabins for the classic camp feel. A Retreat Center that sleeps 80 under one roof. Hotel-style rooms for your leaders and speaker. Meeting spaces from a small room up to the dining hall.</p>
+      <div class="actions"><a href={campus[0].href}>See lodging &amp; meeting spaces</a><a class="arrow-link" href={contact}>Want to see it first? Schedule a tour</a></div>
+    </section>
+    <section class="story"><div class="wrap story-inner"><h2>Started for the youth group of fifteen.</h2>
+      <p>Jeremy and Erin Burns were youth leaders before they bought this land in 2002. They wanted a place where a small church with 10 or 20 kids could plan a real retreat and feel welcome. Timberlake sleeps over 400 now, and it hosts big groups and several groups at once. The small church is still a group we're glad to see.</p>
+      <blockquote>“Now to him who is able to do far more abundantly than all that we ask or think…” <cite>— Ephesians 3:20</cite></blockquote><a href={about[0].href}>Our story</a>
+    </div></section>
+    <HomeTestimonies entries={homeCopy.testimonies} />
+    <section class="wrap slab last" id="contact-options"><h2>Tell us about your group.</h2><p>Pick your dates and group size and get a quote. Rather talk it through? Call the office at (205) 662-8798, or come walk the campus first.</p>
+      <div class="actions final-actions"><div class="quote-end"><a class="button" href="/rates">Get a Quote</a><svg viewBox="0 0 64 26" aria-hidden="true"><path d="M61 3Q39 29 5 14m10-4L4 14l8 7" /></svg></div>
+        <a class="button button-outline" href={phone}>Call (205) 662-8798</a>
+        <a class="arrow-link" href={contact}>Schedule a tour</a>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap"><nav class="foot-grid" aria-label="Footer">{footer.map(group => <div><h3>{group.title}</h3>{group.links.map(item => <a href={item.href}>{item.title}</a>)}</div>)}</nav>
+    <address><strong>Timberlake Ministries</strong><span>596 Leonard Road, Millport, AL 35576</span><span>Mailing: P.O. Box 466, Millport, AL 35576</span><a href={phone}>Call (205) 662-8798</a><a href="mailto:officetimberlake@gmail.com">officetimberlake@gmail.com</a></address>
+    <small>© {new Date().getFullYear()} Timberlake Ministries · 501(c)(3) nonprofit</small>
+  </div></footer>
 </Layout>
+
+<script>
+  const toggle = document.querySelector<HTMLButtonElement>('.mobile-menu')!;
+  const nav = document.querySelector<HTMLElement>('#main-nav')!;
+  function closeNav() {
+    nav.querySelectorAll('details[open]').forEach(group => group.removeAttribute('open'));
+    toggle.setAttribute('aria-expanded', 'false');
+  }
+  toggle.addEventListener('click', () => {
+    if (toggle.getAttribute('aria-expanded') === 'true') closeNav();
+    else toggle.setAttribute('aria-expanded', 'true');
+  });
+  document.addEventListener('click', e => {
+    if (e.target instanceof Element && ((!nav.contains(e.target) && !toggle.contains(e.target)) || e.target.closest('a'))) closeNav();
+  });
+  document.addEventListener('keydown', e => {
+    if (e.key !== 'Escape') return;
+    const open = nav.querySelector('details[open]');
+    if (open) { open.removeAttribute('open'); open.querySelector('summary')?.focus(); }
+    else if (toggle.getAttribute('aria-expanded') === 'true') { closeNav(); toggle.focus(); }
+  });
+</script>

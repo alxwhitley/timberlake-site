@@ -120,3 +120,36 @@ Examples of the pattern (not to be reused verbatim — client's own copyrighted 
   Old site is ANTI-REFERENCE per plan.md — do not let it leak back in as a
   style authority once that doc exists.
 - This doc will get refined as more material lands (brand deck, photos, etc. per Alex)
+
+## Homepage layout review placeholders (2026-11-21)
+
+The desktop and mobile shape drawings use labeled, ruled frames for the hero campus scene and three campus preview slots (cabins, Retreat Center and dining hall). These frames indicate size and crop only. Replace them with verified Timberlake media before publication. The hero subject and crops depend on the material received.
+
+### Revised shape with real campus photographs
+
+Local homepage preview selections from the [Timberlake homepage](https://www.timberlakeministries.org/). Eight optimized WebP photographs are in `src/assets/home/`, with a smaller lake image for phones. Final publication awaits the release review.
+
+| Placement | Photo source |
+| --- | --- |
+| Hero, lake and pavilion | [Original](https://res.cloudinary.com/caboose/image/upload/c_scale,f_auto,q_auto:best,w_1800/v1/caboose/media/18100_img_6832-copy_huge.jpg) |
+| Retreats & Camps, wooded cabin walk | [Original](https://res.cloudinary.com/caboose/image/upload/c_scale,f_auto,q_auto:best,w_1800/v1/caboose/media/8005208_img_0293_huge.JPG) |
+| Day Events, gathering in the hall | [Original](https://res.cloudinary.com/caboose/image/upload/c_scale,f_auto,q_auto:best/v1/caboose/media/17509_chf_2819_large.jpg?_a=BACAGSBn) |
+| School Field Trips, climbing wall | [Original](https://res.cloudinary.com/caboose/image/upload/c_scale,f_auto,q_auto:best/v1/caboose/media/17573_chf_3948_large.JPG?_a=BACAGSBn) |
+| Activities, canoes on the lake | [Original](https://res.cloudinary.com/caboose/image/upload/c_scale,f_auto,q_auto:best/v1/caboose/media/16104_13701108_1236066276418224_9154042296870953399_o_large.jpg?_a=BACAGSBn) |
+| Campus preview, cabin at dusk | [Original](https://res.cloudinary.com/caboose/image/upload/c_scale,f_auto,q_auto:best,w_1800/v1/caboose/media/15401690_img_4245_huge.JPEG?_a=BACCg+Bn) |
+| Campus preview, bunk room | [Original](https://res.cloudinary.com/caboose/image/upload/c_scale,f_auto,q_auto:best,w_1800/v1/caboose/media/17991_img_7075-copy_0_huge.jpg?_a=BACCg+Bn) |
+| Campus preview, dining hall | [Original](https://res.cloudinary.com/caboose/image/upload/c_scale,f_auto,q_auto:best,w_1800/v1/caboose/media/5805406_3f994c59-9a0e-45c2-aedc-12c4aabdbae0_huge.jpeg?_a=BACCg+Bn) |
+
+### Activity explorer
+
+The ropes course photo comes from the ministry homepage. Timberlake’s activities page identifies the other six new matches. The rock wall and canoe rows reuse the previously logged climbing and lake photos.
+
+- `ropes-course.webp` · [Ministry photograph](https://res.cloudinary.com/caboose/image/upload/c_scale,f_auto,q_auto:best,w_1800/v1/caboose/media/474801_ropes2_huge.jpg?_a=BACCg+Bn)
+- `group-games.webp` · [Ministry photograph](https://res.cloudinary.com/caboose/image/upload/c_scale,f_auto,q_auto:best,w_1800/v1/caboose/media/17539_chf_3325_huge.JPG)
+- `pool.webp` · [Ministry photograph](https://res.cloudinary.com/caboose/image/upload/c_scale,f_auto,q_auto:best,w_1800/v1/caboose/media/17548_chf_3459_huge.JPG)
+- `gym.webp` · [Ministry photograph](https://res.cloudinary.com/caboose/image/upload/c_scale,f_auto,q_auto:best,w_1800/v1/caboose/media/5412617_img_0004_huge.JPG)
+- `arcade.webp` · [Ministry photograph](https://res.cloudinary.com/caboose/image/upload/c_scale,f_auto,q_auto:best,w_1800/v1/caboose/media/15042698_img_0366_huge.JPG)
+- `playground.webp` · [Ministry photograph](https://res.cloudinary.com/caboose/image/upload/c_scale,f_auto,q_auto:best,w_1800/v1/caboose/media/4995926_img_9492-2_huge.JPG)
+- `timber-treats.webp` · [Ministry photograph](https://res.cloudinary.com/caboose/image/upload/c_scale,f_auto,q_auto:best,w_1800/v1/caboose/media/15042653_img_0339_huge.JPG)
+
+No verified photo match for Zipline, Vomit comet or Laser tag. Keep these rows text-only until identified photos arrive.

@@ -1,3 +1,8 @@
+---
+# Approved guest quotations for section 9. Each entry needs quote, name, role, and organization (church or school).
+testimonies: []
+---
+
 # Home copy
 
 > **STATUS: v1 APPROVED by Alex (2026-11-21). Gate S closed.** The H1 is provisional.
@@ -141,7 +146,7 @@ beds, meals, and staffed activities), and send them to a quote.
 
 ### 9. Testimonial
 - **Omitted** until a real quote with a name, role, and church or school is sourced.
-  Never invent one. If one arrives, place it here. Ideally it speaks to the food,
+  Never invent one. Add approved entries to the testimonies list at the top of this file. Ideally it speaks to the food,
   the staff, or how easy the stay was (Q3).
 
 ### 10. Final CTA

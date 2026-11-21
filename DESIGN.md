@@ -31,7 +31,7 @@ Use the four licensed files in the raw, gitignored font staging folders. Self-ho
 
 ## Media and legibility
 
-The hero and campus preview call for actual Timberlake footage or photography. Media is outstanding. A preview placeholder requires an entry in [the asset log](assets.md). Keep the approved headline and action understandable while imagery is pending.
+The hero, visit choices and campus preview call for actual Timberlake footage or photography. Candidate review images from the existing ministry site are logged in assets.md. Final production selections are open. A preview placeholder requires an entry in [the asset log](assets.md). Keep the approved headline and action understandable while imagery is pending.
 
 The [old-site review](ANTI-REFERENCE.md) identifies specific failures to avoid at shape review. Readers should be able to identify the venue and the primary action in the hero, read paragraphs in mixed case, and identify the phone link by its label. Exclude the old centered logo over a busy photo, equal-weight ghost buttons, generic services grid and oversized map screenshot.
 
@@ -48,3 +48,23 @@ At “What are you planning?”, make the three approved visit names easy to com
 Use simple lists and consistent alignment for inclusions, meal times and supervision. Use the campus preview to show where the group sleeps, eats and spends time together through the approved set of cabin, lake, Retreat Center and dining hall photos, then slow the pace for the founders' account of the youth group of fifteen. Army green can give that passage a quieter setting. Let the contrast between practical detail, place and story supply the variety across the approved section order.
 
 Homepage shape will settle composition, crops, spacing and responsive behavior against the real copy. Only placeholders recorded in the asset log may appear in a preview.
+
+## Hand-drawn emphasis
+
+Use the occasional pen or brush mark as a host might mark up a retreat schedule for a visiting leader. Choose the action or phrase that deserves attention first, then draw one mark for it. Leave the hero photography clear.
+
+- An arrow has one destination. Give it a loose bend, an open tip and a little air before the button or link. Use Army Green on white or Light Yellow on Army Green.
+- A Light Yellow brush highlight sits behind a short phrase in navy. Let the ends feather slightly and keep the letters readable across the swipe.
+- An underline follows a few words with a shallow rise and a tapered return stroke. On green, use Light Yellow below white lettering. Keep ordinary link underlines and keyboard focus indicators distinct.
+
+Anchor each mark to the words or action as the layout wraps. Keep decorative strokes out of the accessibility tree and pointer interactions. The approved text and labels carry the full meaning.
+
+## Homepage shape approved for build
+
+Alex wants each visit choice to have its own photograph and more of the page to use Army Green. The second layout places the approved headline over the lake photograph and carries a continuous Army Green surface through the introduction and three visit choices. On mobile, each photo stays with its heading, description and link. The activities section uses a canoe photograph, and the practical lists return to white. Alex approved this shape for the local homepage build.
+
+The homepage uses a 16 px corner radius on inset photography and 8 px on buttons at both screen sizes. The lake hero runs to the edges.
+
+Keep the three homepage marks small and separate. The photographs, headings and calls to action take visual priority.
+
+Use the solid burnt-orange button for “Get a Quote.” The Call action uses the same 8 px corners and a transparent fill, outlined in white on green and navy on white. Tour links and the three visit-card links end in a small directional arrow.
