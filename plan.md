@@ -3,7 +3,8 @@
 ## Now
 
 - **Current Priority:** `/impeccable init` (redesign) → Gate A. Gate S closed 2026-11-21.
-- **Next Action:** Switch to Fable, then run `/impeccable init` reading `ANTI-REFERENCE.md`, `structure.md`, `pages/home-copy.md`, `intake/` and `assets.md` (brand decisions). Bring 2–4 reference sites for visual direction. Don't craft until PRODUCT.md and the seeded DESIGN.md are approved. Rates are still needed from the client's rental agreements.
+- **Owner from here:** **Codex** does the design direction and the build (Alex, 2026-11-21). Claude's part ended at Gate S.
+- **Next Action (Codex):** Run `/impeccable init` reading `ANTI-REFERENCE.md`, `structure.md`, `pages/home-copy.md`, `intake/` and `assets.md` (brand decisions). Bring 2–4 reference sites for visual direction. Don't craft until PRODUCT.md and the seeded DESIGN.md are approved. Rates are still needed from the client's rental agreements.
 
 ## Recent
 
