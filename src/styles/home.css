@@ -24,6 +24,7 @@
 
 .hero picture {
   z-index: -2;
+  overflow: clip;
 }
 
 .hero picture img {

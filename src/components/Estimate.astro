@@ -61,6 +61,7 @@ const c = Astro.props;
       if (!custom) params.set('elements', course.value);
     }
     request.href = '/contact?' + params.toString() + '#inquiry';
+    request.hidden = !calculable;
   }
   box.hidden = false;
   box.addEventListener('input', update);

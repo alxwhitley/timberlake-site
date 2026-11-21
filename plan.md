@@ -2,10 +2,15 @@
 
 ## Now
 
-- **Current Priority:** Review the subtle site animations locally.
-- **Next Action:** Incorporate review feedback. Hold pushes and deployment.
+- **Current Priority:** Review the audited local site.
+- **Next Action:** Resolve overnight rate and capacity discrepancies and decide permanent contact delivery before release. Hold pushes and deployment.
 
 ## Recent
+
+### [Sat Nov 21, 2026 · 2:10 PM] — Code
+- **Did:** Audited 15 routes at five widths and fixed homepage animation overflow, mobile footer targets and invalid quote handoff. Build and navigation checks passed (WORK).
+- **Decided:** Existing agreement discrepancies and email-draft contact delivery remain release review items.
+- **Files:** `src/styles/home.css`, `src/styles/global.css`, `src/components/Estimate.astro` and `plan.md`.
 
 ### [Sat Nov 21, 2026 · 2:08 PM] — Code
 - **Did:** Added a gentle lake opening and brief menu, button and arrow feedback, with reduced-motion support. Verified desktop, mobile and build (WORK).
@@ -25,10 +30,3 @@
   - `src/components/SiteHeader.astro` associates each caption and description with its destination.
   - `src/styles/global.css` sets the row layout, dividers and disclosure alignment.
   - `plan.md` records the local review checkpoint.
-
-### [Sat Nov 21, 2026 · 1:56 PM] — Code
-- **Did:** Moved Call into the expanded mobile menu, added an accessible hamburger and close icon, and verified both states and the full build (WORK).
-- **Files:** `src/components/SiteHeader.astro` supplies the icon and revised phone link placement.
-  - `src/styles/global.css` sizes the control and contact row.
-  - `DESIGN.md` records the updated mobile header direction.
-  - `plan.md` records the review checkpoint.
