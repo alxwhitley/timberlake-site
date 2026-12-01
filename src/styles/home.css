@@ -41,34 +41,40 @@
   padding-block: 2.7rem;
 }
 
+/* The welcome reads top to bottom: what Timberlake is, then the quote action. */
 .intro {
-  padding-block: 2rem;
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 2rem;
+  padding-block: 2rem .5rem;
+  display: grid;
+  justify-items: start;
+  gap: 1.25rem;
 }
 
 .intro p {
   font-size: clamp(1.12rem,1.55vw,1.35rem);
-  max-width: 74ch;
+  max-width: 60ch;
 }
 
 .visits {
-  padding: 1.1rem 0 clamp(3rem,5vw,5rem);
+  padding: clamp(3rem,5.5vw,5rem) 0 clamp(3.5rem,6.5vw,6rem);
 }
 
+/* Each visit hangs from a fine rule with its name first, so the three names
+   compare at a glance. Subgrid keeps photos, text and links on shared lines. */
 .visit-grid {
   display: grid;
   grid-template-columns: repeat(3,minmax(0,1fr));
-  gap: clamp(1rem,1.6vw,2rem);
-  margin-top: 1.7rem;
+  gap: clamp(1.25rem,2.2vw,2.5rem);
+  margin-top: 1.9rem;
 }
 
 .visit-grid article {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
+  display: grid;
+  grid-row: span 4;
+  grid-template-rows: subgrid;
+  row-gap: 0;
+  justify-items: start;
+  padding-top: .95rem;
+  border-top: 1px solid rgb(255 255 255 / 32%);
 }
 
 .visit-grid img, .gallery img {
@@ -79,18 +85,11 @@
   width: 100%;
   height: auto;
   aspect-ratio: 1.65;
-}
-
-.visit-grid h3 {
   margin-top: 1rem;
 }
 
 .visit-grid p {
-  margin: .4rem 0 .75rem;
-}
-
-.visit-grid a {
-  margin-top: auto;
+  margin: .95rem 0 .4rem;
 }
 
 .pen {
@@ -115,32 +114,60 @@
   padding: 0;
 }
 
-/* What's included: photo tiles */
+/* What's included: four tall photographs across the full width. The portrait
+   crop and the heading-with-action row set it apart from the visit choices. */
+.slab.stay-includes {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-areas: "head action" "list list";
+  align-items: end;
+  gap: clamp(1.5rem,2.4vw,2.25rem) 2rem;
+  padding-block: clamp(3rem,5.5vw,5rem) clamp(1.75rem,3vw,2.75rem);
+  border-bottom: 0;
+}
+
 .stay-includes h2 {
+  grid-area: head;
   max-width: none;
 }
 
-.include-grid {
-  display: grid;
-  grid-template-columns: repeat(4,minmax(0,1fr));
-  gap: clamp(1rem,2vw,1.6rem);
-  margin-block: 1.75rem 1.9rem;
+.includes-action {
+  grid-area: action;
 }
 
-.include-grid img {
+.include-list {
+  grid-area: list;
+  display: grid;
+  grid-template-columns: repeat(4,minmax(0,1fr));
+  gap: clamp(1rem,1.8vw,1.75rem);
+  padding: 0;
+  list-style: none;
+}
+
+.include-list img {
   width: 100%;
   height: auto;
-  aspect-ratio: 4/3;
+  aspect-ratio: 3/4;
   border-radius: var(--radius-photo);
 }
 
-.include-grid h3 {
-  margin: .85rem 0 .3rem;
-  font-size: 1.35rem;
+.include-list h3 {
+  margin: .9rem 0 .25rem;
+  font-size: clamp(1.3rem,1.8vw,1.6rem);
 }
 
-.include-grid p {
-  margin: 0;
+#how.slab {
+  padding-block: clamp(1.75rem,3vw,2.75rem) clamp(3rem,5.5vw,5rem);
+}
+
+/* Place sections get more room than the practical ones. */
+#campus-activities.slab {
+  padding-block: clamp(3.5rem,7vw,6.5rem);
+  border-bottom: 0;
+}
+
+.slab.campus {
+  padding-block: clamp(4rem,8vw,7.5rem);
 }
 
 .steps {
@@ -164,7 +191,15 @@
 }
 
 @media (max-width: 60rem) {
-  .include-grid {grid-template-columns: repeat(2,minmax(0,1fr));}
+  .include-list {grid-template-columns: repeat(2,minmax(0,1fr)); row-gap: 1.75rem;}
+}
+
+@media (max-width: 44rem) {
+  .slab.stay-includes {display: block;}
+  .stay-includes h2 {margin-bottom: 1.25rem;}
+  .include-list {column-gap: .85rem;}
+  .include-list h3 {font-size: 1.2rem; margin-top: .7rem;}
+  .includes-action {margin-top: 1.5rem;}
 }
 
 .free-time {
@@ -257,11 +292,12 @@
 }
 
 .story {
-  padding-block: clamp(3rem,6vw,6rem);
+  padding-block: clamp(4rem,9vw,8rem);
 }
 
-.story-inner {
-  max-width: 51rem;
+/* The story sits on the page's left edge like every other section. */
+.story-inner > * {
+  max-width: 46rem;
 }
 
 .story p, .last p {
@@ -302,16 +338,22 @@
   }
 
   .intro {
-    display: block;
-  }
-
-  .intro {
-    padding-block: 1.45rem;
+    padding-block: 1.45rem .25rem;
+    gap: 1rem;
   }
 
   .intro .actions {
-    margin-top: 1rem;
     gap: .65rem;
+  }
+
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: .35rem 1rem;
+  }
+
+  .stats li:not(:last-child)::after {
+    content: none;
   }
 
   .hero-call {
@@ -322,13 +364,9 @@
     display: none;
   }
 
-  .visits {
-    padding-top: .85rem;
-  }
-
   .visit-grid {
     grid-template-columns: 1fr;
-    gap: 2.1rem;
+    gap: 2.25rem;
     margin-top: 1.4rem;
   }
 

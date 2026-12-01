@@ -54,17 +54,18 @@ const steps = [
   <section class="visits" aria-labelledby="visit-title">
     <div class="wrap"><h2 id="visit-title">What are you <span class="pen">planning?</span></h2>
       <div class="visit-grid">{visits.map(visit => <article>
+        <h3>{visit.title}</h3>
         <img src={visit.photo.src} alt={visit.alt} width={visit.photo.width} height={visit.photo.height} loading="lazy" />
-        <h3>{visit.title}</h3><p>{visit.text}</p><ActionLink variant="arrow" href={visit.href}>{visit.link}</ActionLink>
+        <p>{visit.text}</p><ActionLink variant="arrow" href={visit.href}>{visit.link}</ActionLink>
       </article>)}</div>
     </div>
   </section>
   <section class="wrap slab stay-includes" aria-labelledby="included-title"><h2 id="included-title">What an overnight stay includes</h2>
-    <div class="include-grid">{included.map(item => <article>
+    <ul class="include-list" role="list">{included.map(item => <li>
       <img src={item.photo.src} width={item.photo.width} height={item.photo.height} alt={item.alt} loading="lazy" />
       <h3>{item.title}</h3><p>{item.text}</p>
-    </article>)}</div>
-    <ActionLink href={pages.rates.href}>See rates</ActionLink>
+    </li>)}</ul>
+    <ActionLink class="includes-action" href={pages.rates.href}>See rates</ActionLink>
   </section>
   <section class="wrap slab split" id="how"><h2>How a stay works</h2><div>
     <ol class="steps">{steps.map(([title,text],i) => <li id={i === 1 ? 'meals' : undefined}><strong>{title}</strong><p>{text}</p></li>)}</ol>

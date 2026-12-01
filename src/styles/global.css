@@ -34,7 +34,7 @@
   --line: #c9d1c6;
   --gutter: clamp(1.3rem,5.65vw,6rem);
   --orange-hover: #f4874c;
-  --radius-photo: 16px;
+  --radius-photo: 4px;
   --radius-control: 8px;
   --heading-font: Windsor, Georgia, serif;
   --body-font: Solomon, Arial, sans-serif;
@@ -281,7 +281,7 @@ details[open]>summary::after {
   gap: clamp(1rem, 2vw, 1.75rem);
   padding: clamp(1.25rem, 2vw, 2rem);
   border-top: 3px solid var(--green);
-  border-radius: 0 0 var(--radius-photo) var(--radius-photo);
+  border-radius: 0;
   box-shadow: 0 14px 26px rgb(11 32 67 / 14%);
 }
 

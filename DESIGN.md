@@ -62,7 +62,9 @@ Anchor each mark to the words or action as the layout wraps. Keep decorative str
 
 Alex wants each visit choice to have its own photograph and more of the page to use Army Green. The second layout places the approved headline over the lake photograph and carries a continuous Army Green surface through the introduction and three visit choices. On mobile, each photo stays with its heading, description and link. The activities section pairs nine verified photos with the activity list. On phones, each matching image opens beneath its label. Practical lists return to white. Alex approved this shape for the local homepage build.
 
-The homepage uses a 16 px corner radius on inset photography and 8 px on buttons at both screen sizes. The lake hero runs to the edges.
+Inset photography uses a 4 px corner radius across the site and buttons use 8 px, at both screen sizes. The lake hero runs to the edges. Alex approved the tighter photo corners on 2026-12-01 after the homepage critique. They replace the earlier 16 px.
+
+Alex approved a layout pass on the homepage the same day. Each visit choice hangs from a fine white rule with its name above its photograph, and the three share lines for photo, description and link. The welcome paragraph and "Get a Quote" stack on the left. "What an overnight stay includes" shows four tall 3:4 photographs across the full width, two per row on phones, with its heading and "See rates" on one row. Keep these photographs large. Alex rejected small thumbnails in a ruled list as too hard to see. Practical sections use tighter vertical spacing and place sections (activities, campus, story) use more. The story text starts on the page's left edge.
 
 Keep the three homepage marks small and separate. The photographs, headings and calls to action take visual priority.
 
