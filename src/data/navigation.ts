@@ -3,10 +3,10 @@ export const quote = { title: 'Get a Quote', href: '/rates' };
 
 export const pages = {
   retreats: { title: 'Retreats & Camps', href: '/retreats', photo: 'cabin-walk' },
-  dayEvents: { title: 'Day Events', href: '/day-events', photo: 'group-gathering' },
-  fieldTrips: { title: 'School Field Trips', href: '/field-trips', photo: 'climbing-wall' },
+  dayEvents: { title: 'Day Events', href: '/day-events', photo: 'cabin-porch-gathering' },
+  fieldTrips: { title: 'School Field Trips', href: '/field-trips', photo: 'field-trip-tower-stairs' },
   lodging: { title: 'Lodging & Meeting Spaces', href: '/lodging', photo: 'bunk-room', menuDescription: 'Cabins, guest rooms and gathering spaces.' },
-  activities: { title: 'Activities', href: '/activities', photo: 'lake-canoes', menuDescription: 'Ropes course, lake and group games.' },
+  activities: { title: 'Activities', href: '/activities', photo: 'canoes-green', menuDescription: 'Ropes course, lake and group games.' },
   meals: { title: 'Meals', href: '/meals', photo: 'dining-hall', menuDescription: '8 am, noon and 6 pm.' },
   rates: { title: 'Rates', href: quote.href },
   guide: { title: 'Group Leader Guide', href: '/group-leaders' },

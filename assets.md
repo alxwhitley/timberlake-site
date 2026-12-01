@@ -171,9 +171,16 @@ The Lodging gallery adds six identified photographs from the ministry’s [facil
 
 Day Events uses the group gathering, hall and group games. School Field Trips uses the rock wall, field games, course, lake and Timber Treats. Meals uses the dining hall. Activities and Work With Us reuse the corresponding campus activity images. Our Story uses the lake panorama, Give uses the dusk cabin and Contact uses the cabin walk.
 
+## Where originals live
+
+Permanent home: the Proudly Google Drive (alex@proudlysites.com), `Proudly Sites/Clients/Timberlake/Photos/`,
+one folder per source ("<Who> <YYYY-MM>"). Uploaded 2026-12-01 (148 files). On this Mac it appears at
+`~/Library/CloudStorage/GoogleDrive-alex@proudlysites.com/My Drive/Proudly Sites/Clients/Timberlake/Photos/`.
+The repo only holds optimized web copies in `src/assets/`.
+
 ## Dutton Film + Photo set (placed locally 2026-12-01)
 
-Source: Pic-Time gallery "Timberlake Ministries" by Dutton Film + Photo (dated 2026-11-30), web-size download. Full catalog and open questions: `content-inbox/dutton-photos-2026-11-catalog.md`. Originals: `~/Second Brain/Brands/Proudly/Clients/Timberlake/Timberlake photos (web size)/`. Optimized copies (WebP, 1400px long edge) live in `src/assets/dutton/`.
+Source: Pic-Time gallery "Timberlake Ministries" by Dutton Film + Photo (dated 2026-11-30), web-size download. Full catalog and open questions: `content-inbox/dutton-photos-2026-11-catalog.md`. Originals: the Drive `Photos/Dutton Film + Photo 2026-11 (web size)/`. Optimized copies (WebP, 1400px long edge) live in `src/assets/dutton/`.
 
 **Before launch:** confirm web-use license and credit with Dutton Film + Photo, and photo releases for the students shown (school shirts visible in `field-trip-group`).
 
@@ -196,3 +203,29 @@ Source: Pic-Time gallery "Timberlake Ministries" by Dutton Film + Photo (dated 2
 Not placed yet: F0285 and F0294 (no matching field-trip slot), F0273 rock wall (could replace the small `climbing-wall.webp`).
 
 **Laser tag:** still no photo. Not in the Dutton set and not on the old site. Ask the client for one; the row stays text-only until then. The homepage, Retreats, Day Events and the photo menu still use the earlier ministry photos.
+
+## Pitstop Creative social Drive (placed locally 2026-12-01)
+
+Source: Pitstop Creative's public "Timberlake" Drive folder. Full review, links and
+skipped duplicates: `content-inbox/pitstop-drive-2026-12-catalog.md`. Originals are
+in the Drive `Photos/Pitstop Creative 2026-12/`, named by review number. Optimized, pre-cropped WebP copies live
+in `src/assets/pitstop/`.
+
+**Before launch:** confirm who shot these (Pitstop or staff) and that web use is fine,
+plus releases for the students in `field-trip-tower-stairs` and the kids in `canoes-green`.
+
+| File | Drive # | Placement |
+|---|---|---|
+| `field-trip-tower-stairs.webp` | 146 (cropped to 1.65) | Homepage Field Trips card; Field Trips photo in the nav menu (replaces the 320px `climbing-wall`) |
+| `cabin-porch-gathering.webp` | 15 (cropped to 1.65) | Day Events hero; homepage Day Events card; Day Events in the nav menu (replaces the 640px `group-gathering`) |
+| `meeting-hall.webp` | 121 (cropped to 3:4) | Homepage "What an overnight stay includes" → A meeting space. Building not identified; alt text stays generic |
+| `entrance-drive.webp` | 117 (cropped to 1.8) | Contact hero (focal point on the sign) |
+| `canoes-green.webp` | 62 (social-size 1080px, cropped) | Activities hero; Retreats → "The run of the campus"; Activities in the nav menu (replaces the 640px `lake-canoes`). Ask Pitstop for the original before launch; 1080px is soft on wide screens |
+
+Considered and left out: #99–101 Tree House (confirmed by the "Treehouse Upper Deck" sign
+in #100, but portrait shots lose too much in the wide Lodging frame; the current photo
+stays), #68 hotel-style room (could be Cedar Hill or Elliot's Ridge, ask the client),
+#122 brick building (not identified), #116 lake road, the campfire shots #66 and #104–108
+(no campfire slot on the site yet), and #158, the clean social-size version of the cabin
+in the Pitstop request.
+

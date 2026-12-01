@@ -13,7 +13,7 @@ const choices = [
 ---
 <Layout title={copy.title} description={copy.description}>
   <InteriorHero name={copy.welcome.eyebrow} heading={copy.welcome.heading} intro={copy.welcome.body}
-    photo="group-gathering" actions={[{ label: copy.quoteLabel, href: quoteHref }, { label: copy.callLabel, href: call.href }]} />
+    photo="cabin-porch-gathering" actions={[{ label: copy.quoteLabel, href: quoteHref }, { label: copy.callLabel, href: call.href }]} />
   <PhotoBand title={copy.choices.heading} items={choices.map(choice => ({
     title: choice.heading, text: choice.body, photo: choice.photo, link: { label: choice.linkLabel, href: choice.href }
   }))} />

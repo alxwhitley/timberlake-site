@@ -6,7 +6,7 @@ description: Call the office to talk through your plans. For a tour, tell us the
 heading: Come walk the campus.
 intro: Call the office to talk through your plans. For a tour, tell us the day and time you’d like to come. We’ll
   confirm the appointment with you.
-photo: cabin-walk
+photo: entrance-drive
 actions:
 - label: Call (205) 662-8798
   href: tel:+12056628798

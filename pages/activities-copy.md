@@ -6,7 +6,7 @@ description: Build time into your visit for something the whole group can do tog
 heading: Out on the course, down by the lake.
 intro: Build time into your visit for something the whole group can do together. Schedule staffed activities with
   the office and bring leaders to supervise your group throughout the day.
-photo: lake-canoes
+photo: canoes-green
 actions:
 - label: See staff-run activities
   href: '#staff-run'

@@ -26,6 +26,8 @@ const { name, heading, intro, photo, treatment, actions = [] } = Astro.props;
   .photo-frame {grid-area: 1/2; position: relative;}
   .hero-scene {height: 100%; width: 100%;}
   .hero-scene[data-photo="climbing-wall"] {object-position: 50% 32%;}
+  .hero-scene[data-photo="entrance-drive"] {object-position: 18% 50%;}
+  .hero-scene[data-photo="canoes-green"] {object-position: 30% 50%;}
   @media (min-width: 48rem) {.with-photo {min-height: clamp(22rem,36vw,34rem);} .hero-scene {position: absolute; inset: 0;}}
   @media (min-width: 48rem) {
     .panorama {display: grid; grid-template-columns: 1fr; min-height: clamp(26rem,39vw,39rem);}

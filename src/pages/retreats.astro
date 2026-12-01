@@ -6,13 +6,13 @@ import { frontmatter as copy } from '../../pages/retreats-copy.md';
 import walk from '../assets/home/cabin-walk.webp';
 import bunks from '../assets/home/bunk-room.webp';
 import hall from '../assets/home/dining-hall.webp';
-import lake from '../assets/home/lake-canoes.webp';
+import lake from '../assets/pitstop/canoes-green.webp';
 import course from '../assets/home/activities/ropes-course.webp';
 
 const photos = {
   lodging: { image: bunks, alt: 'Wooden bunk beds line both walls of a cabin.' },
   meals: { image: hall, alt: 'Tables and chairs set up in the timber-framed dining hall.' },
-  campus: { image: lake, alt: 'Groups paddle canoes across the lake.' },
+  campus: { image: lake, alt: 'Kids in life jackets paddle two green canoes on the lake.' },
 };
 interface Inclusion { photo: keyof typeof photos; title: string; body: string }
 ---

@@ -34,6 +34,12 @@ const descriptions: Record<string, string> = {
   'dining-hall-supper': 'A large group seated at long tables in the dining hall.',
   'cabins-row': 'Three wooden cabins with front porches in a row beneath the trees.',
   'bunk-room-large': 'Rows of wooden bunk beds along both walls of a cabin room.',
+  // Pitstop Creative social Drive, Dec 2026 (see content-inbox/pitstop-drive-2026-12-catalog.md)
+  'cabin-porch-gathering': 'Guests relax in camp chairs outside a cabin beneath tall pines.',
+  'field-trip-tower-stairs': 'Smiling students in helmets and harnesses on the stairs of the climbing tower.',
+  'meeting-hall': 'A large meeting hall with a brick wall, wooden lectern and open floor.',
+  'entrance-drive': 'The Timberlake sign beside the gravel entrance drive under the pines.',
+  'canoes-green': 'Kids in life jackets paddle two green canoes on the lake.',
 };
 
 const photos = new Map(Object.entries(files).map(([path, asset]) => [

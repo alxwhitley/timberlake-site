@@ -6,8 +6,9 @@ import '../styles/home.css';
 import lake from '../assets/home/lake-pavilion.webp';
 import lakeSmall from '../assets/home/lake-pavilion-mobile.webp';
 import path from '../assets/home/cabin-walk.webp';
-import gathering from '../assets/home/group-gathering.webp';
-import climbing from '../assets/home/climbing-wall.webp';
+import towerStairs from '../assets/pitstop/field-trip-tower-stairs.webp';
+import porch from '../assets/pitstop/cabin-porch-gathering.webp';
+import meetingHall from '../assets/pitstop/meeting-hall.webp';
 import HomeTestimonies from '../components/HomeTestimonies.astro';
 import { frontmatter as homeCopy } from '../../pages/home-copy.md';
 import ActivityExplorer from '../components/ActivityExplorer.astro';
@@ -21,12 +22,12 @@ import freeTime from '../assets/dutton/free-time-canoes.webp';
 
 const visits = [
   { ...pages.retreats, photo: path, alt: 'A paved path leads between cabins under the pines.', text: "One night or a full week. Church retreats, D-Now, camp weeks, sports camps, and adult, men's, women's, and couples' retreats.", link: 'Plan a retreat or camp' },
-  { ...pages.dayEvents, photo: gathering, alt: 'Guests gathered around tables in the meeting hall.', text: 'Banquets, church family days, Sunday school trips, business meetings, and team-building days.', link: 'Plan a day event' },
-  { ...pages.fieldTrips, photo: climbing, alt: 'A helmeted climber working up the climbing wall.', text: 'A day out for your class: the ropes course, staff-led games, the pool, and the lake. Lunch available.', link: 'Plan a field trip' },
+  { ...pages.dayEvents, photo: porch, alt: 'Guests relax in camp chairs outside a cabin beneath tall pines.', text: 'Banquets, church family days, Sunday school trips, business meetings, and team-building days.', link: 'Plan a day event' },
+  { ...pages.fieldTrips, photo: towerStairs, alt: 'Smiling students in helmets and harnesses on the stairs of the climbing tower.', text: 'A day out for your class: the ropes course, staff-led games, the pool, and the lake. Lunch available.', link: 'Plan a field trip' },
 ];
 const included = [
   { photo: bunkRoom, title: 'A bed for everyone', text: 'Cabins, Retreat Center wings or hotel-style rooms.', alt: 'Rows of wooden bunk beds along both walls of a cabin room.' },
-  { photo: gathering, title: 'A meeting space', text: 'For your sessions and worship.', alt: 'A group gathered around tables in the meeting hall.' },
+  { photo: meetingHall, title: 'A meeting space', text: 'For your sessions and worship.', alt: 'A large meeting hall with a brick wall, wooden lectern and open floor.' },
   { photo: diningFull, title: 'Three meals a day', text: 'Cooked here by our kitchen team.', alt: 'Guests at full tables in the dining hall.' },
   { photo: canoes, title: 'The run of the campus', text: 'Gym, arcade, playground and lake.', alt: 'Two red canoes out on the lake.' },
 ];
