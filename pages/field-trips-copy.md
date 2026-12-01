@@ -6,7 +6,7 @@ description: Trade a day in the classroom for time on the lake, a climb on the r
 heading: Take your class outside.
 intro: Trade a day in the classroom for time on the lake, a climb on the rock wall or a game your whole class can
   play. Tell us your grade level and how many students and chaperones are coming.
-photo: climbing-wall
+photo: field-trip-group
 actions:
 - label: Get a Quote
   href: /rates?visit=field-trips#estimate
@@ -21,11 +21,11 @@ bands:
   - title: Try the adventure course
     text: Ask which elements suit your students. Timberlake staff run the course and help you schedule time for
       your class.
-    photo: ropes-course
+    photo: tower-harnesses
   - title: Explore the campus
     text: The playground, pavilion and lake are part of the base trip. Ask about the gym, arcade or a swim in the
       lifeguarded pool.
-    photo: lake-canoes
+    photo: canoes-red
 - title: Plan the lunch break
   items:
   - title: Lunch and Timber Treats

@@ -6,7 +6,7 @@ description: Our kitchen team plans the menu, cooks on campus and serves your gr
 heading: Meet us in the dining hall.
 intro: Our kitchen team plans the menu, cooks on campus and serves your group in the dining hall. Build these three
   meal times into your schedule before you plan sessions and activities.
-photo: dining-hall
+photo: dining-hall-full
 timetable:
 - meal: Breakfast
   time: 8 am

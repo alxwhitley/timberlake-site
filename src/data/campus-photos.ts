@@ -23,6 +23,17 @@ const descriptions: Record<string, string> = {
   'speaker-cabins': 'A Speaker Cabin with a small covered porch.',
   'elliots-ridge': 'Cabins on Elliot’s Ridge set back beneath the trees.',
   'craft-barn': 'The red Craft Barn with a porch and wooden ramp.',
+  // Dutton Film + Photo set, Nov 2026 (see content-inbox/dutton-photos-2026-11-catalog.md)
+  'field-trip-group': 'A class of students in helmets and harnesses gathered in the woods at the adventure course.',
+  'tower-harnesses': 'Three smiling students in red helmets and harnesses in front of the climbing tower.',
+  'canoes-red': 'Two red canoes out on the lake with the wooded shore behind.',
+  'adventure-course': 'A climber crosses a high-ropes beam between poles against a blue sky.',
+  'gym-game': 'Guests playing basketball on the indoor gym court.',
+  'field-games': 'Campers running after the ball during a game on the open field.',
+  'dining-hall-full': 'Guests at full tables in the dining hall as staff move between them.',
+  'dining-hall-supper': 'A large group seated at long tables in the dining hall.',
+  'cabins-row': 'Three wooden cabins with front porches in a row beneath the trees.',
+  'bunk-room-large': 'Rows of wooden bunk beds along both walls of a cabin room.',
 };
 
 const photos = new Map(Object.entries(files).map(([path, asset]) => [

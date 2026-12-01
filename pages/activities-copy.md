@@ -19,11 +19,11 @@ bands:
   - title: Adventure course
     text: Choose high or low ropes, the zipline, the rock wall or the Vomit Comet swing. Staff run each scheduled
       element. Ask which options fit your group.
-    photo: ropes-course
+    photo: adventure-course
   - title: Team building and group games
     text: Bring your leaders onto the field with the group. Our staff lead the activities, and your group works
       together.
-    photo: group-games
+    photo: field-games
   - title: Saltwater pool
     text: Schedule swim time with the office. A Timberlake lifeguard is on duty and group leaders stay involved.
     photo: pool
@@ -35,10 +35,10 @@ bands:
   - title: Lake
     text: Take out a canoe or kayak, or bring fishing gear. Wear a life jacket when paddling. Swimming is in the
       pool.
-    photo: lake-canoes
+    photo: canoes-red
   - title: Gymnasium
     text: Play basketball on the indoor court. Ask about scheduling gym time for your group.
-    photo: gym
+    photo: gym-game
   - title: Arcade
     text: Play table games or bring quarters for the coin-operated machines.
     photo: arcade

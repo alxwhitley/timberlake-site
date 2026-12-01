@@ -170,3 +170,29 @@ The Lodging gallery adds six identified photographs from the ministry’s [facil
 - `craft-barn.webp` · [Facilities gallery photograph](https://res.cloudinary.com/caboose/image/upload/c_scale,f_auto,q_auto:best,w_1800/v1/caboose/media/4996896_img_9495_huge.JPG?_a=BACCg+Bn)
 
 Day Events uses the group gathering, hall and group games. School Field Trips uses the rock wall, field games, course, lake and Timber Treats. Meals uses the dining hall. Activities and Work With Us reuse the corresponding campus activity images. Our Story uses the lake panorama, Give uses the dusk cabin and Contact uses the cabin walk.
+
+## Dutton Film + Photo set (placed locally 2026-12-01)
+
+Source: Pic-Time gallery "Timberlake Ministries" by Dutton Film + Photo (dated 2026-11-30), web-size download. Full catalog and open questions: `content-inbox/dutton-photos-2026-11-catalog.md`. Originals: `~/Second Brain/Brands/Proudly/Clients/Timberlake/Timberlake photos (web size)/`. Optimized copies (WebP, 1400px long edge) live in `src/assets/dutton/`.
+
+**Before launch:** confirm web-use license and credit with Dutton Film + Photo, and photo releases for the students shown (school shirts visible in `field-trip-group`).
+
+| File | Original | Placement |
+|---|---|---|
+| `field-trip-group.webp` | fall DSCF0283 | Field Trips hero |
+| `tower-harnesses.webp` | fall DSCF0271 | Field Trips → Try the adventure course |
+| `canoes-red.webp` | summer DSCF0197 | Field Trips → Explore the campus; Activities → Lake |
+| `adventure-course.webp` | fall DSCF0487 | Activities → Adventure course |
+| `field-games.webp` | summer DSCF0193 | Activities → Team building and group games |
+| `gym-game.webp` | fall DSCF0534 | Activities → Gymnasium |
+| `dining-hall-full.webp` | fall DSCF0511 | Meals hero |
+| `dining-hall-supper.webp` | summer DSCF0164 (cropped to landscape) | Lodging → Dining Hall |
+| `cabins-row.webp` | summer DSCF0172 | Lodging hero (building not identified; alt text stays generic) |
+| `bunk-room-large.webp` | summer DSCF0177 | Lodging → Cabins (building not identified; alt text stays generic) |
+| `zipline.webp` | fall DSCF0278 (cropped to landscape) | Homepage activity list → Zipline. Single sloped cable with a pulley trolley, so the ID is solid. |
+| `vomit-comet.webp` | fall DSCF0287 (cropped to landscape) | Homepage activity list → Vomit comet. A giant swing: two cables meet overhead, staff haul the pull rope in DSCF0289, and the Activities copy calls the Vomit Comet a swing. |
+| `free-time-canoes.webp` | summer DSCF0197 (wide crop) | Homepage → "Don't plan a weekend of free time" full-width background. Web-size original is 1600px wide; swap in the High-Res file before launch so it stays sharp on large screens. |
+
+Not placed yet: F0285 and F0294 (no matching field-trip slot), F0273 rock wall (could replace the small `climbing-wall.webp`).
+
+**Laser tag:** still no photo. Not in the Dutton set and not on the old site. Ask the client for one; the row stays text-only until then. The homepage, Retreats, Day Events and the photo menu still use the earlier ministry photos.

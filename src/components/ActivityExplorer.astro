@@ -9,15 +9,17 @@ import gym from '../assets/home/activities/gym.webp';
 import arcade from '../assets/home/activities/arcade.webp';
 import playground from '../assets/home/activities/playground.webp';
 import treats from '../assets/home/activities/timber-treats.webp';
+import zipline from '../assets/dutton/zipline.webp';
+import swing from '../assets/dutton/vomit-comet.webp';
 
 interface Props { href: string }
 interface Activity { label: string; image?: ImageMetadata; alt?: string }
 const groups: { title: string; items: Activity[] }[] = [
   { title: 'Run by our staff', items: [
     { label: 'High and low ropes course', image: ropes, alt: 'Suspended steps, ropes and netting stretch between tall wooden poles.' },
-    { label: 'Zipline' },
+    { label: 'Zipline', image: zipline, alt: 'A camper in a red helmet rides the zipline through the pines.' },
     { label: 'Rock wall', image: wall, alt: 'A helmeted climber reaches for a hold on the wooden wall.' },
-    { label: 'Vomit comet' },
+    { label: 'Vomit comet', image: swing, alt: 'A smiling camper in a helmet and harness swings on the Vomit Comet.' },
     { label: 'Team building and group games', image: games, alt: 'Campers running together during a game on the field.' },
     { label: 'Laser tag' },
     { label: 'Saltwater pool (with lifeguard)', image: pool, alt: 'A group playing ball in the outdoor pool.' },

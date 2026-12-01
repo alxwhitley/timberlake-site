@@ -6,7 +6,7 @@ description: Walk the paths between cabins, bring everyone together for worship,
 heading: Where your group will stay
 intro: Walk the paths between cabins, bring everyone together for worship, then settle in for the night. Timberlake
   sits on about 420 acres beside a 50-acre lake in Millport.
-photo: cabin-at-dusk
+photo: cabins-row
 actions:
 - label: Get a Quote
   href: /rates
@@ -18,7 +18,7 @@ bands:
   items:
   - title: Cabins
     text: Twelve cabins each sleep up to ten, with bunk beds, a shower and a restroom.
-    photo: bunk-room
+    photo: bunk-room-large
   - title: Retreat Center
     text: A central meeting room connects two wings of 40 beds each. Your group can sleep and meet under one roof.
     photo: retreat-center
@@ -43,7 +43,7 @@ bands:
   - title: Dining Hall
     text: Gather around tables for meals or use the hall for a large meeting. Ask the office about sound equipment
       for your program.
-    photo: dining-hall
+    photo: dining-hall-supper
   - title: Craft Barn
     text: Behind the dining hall, the Craft Barn gives groups a place to spread out for projects. The office conference
       room is another meeting option.

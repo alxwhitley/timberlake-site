@@ -67,20 +67,17 @@ beds, meals, and staffed activities), and send them to a quote.
 
 ### 3. What's included
 - **H2:** What an overnight stay includes
-- **Items:**
-  - **A place to sleep.** Cabins, Retreat Center wings, or hotel-style rooms.
-  - **A meeting space** for your sessions and worship.
-  - **Three meals a day,** cooked here by our kitchen team.
-  - **The run of the campus:** gym, arcade, playground, and lake.
-- **Available line:** Private rooms for leaders and speakers are available in Cedar
-  Hill, each with two queen beds and its own bathroom.
-- **Add-ons line:** Add the adventure course, team building, or laser tag. Our staff
-  run them for you.
-- **Closing line:** Your quote shows the full cost before you book.
-- **CTA:** See rates → `/rates`
+- **Layout:** four photo tiles, then the button. (Revised 2026-12-01, Alex: tiles instead of
+  a text list; the Cedar Hill, add-ons and quote lines were cut from the homepage.)
+- **Tiles:**
+  - **A bed for everyone.** Cabins, Retreat Center wings or hotel-style rooms.
+  - **A meeting space.** For your sessions and worship.
+  - **Three meals a day.** Cooked here by our kitchen team.
+  - **The run of the campus.** Gym, arcade, playground and lake.
+- **CTA:** See rates → `/rates` (button only, no line beside it)
 - *Provenance:* old Overnight page ("sleeping area, one meeting space, meals, and
-  access to our arcade, gymnasium, playground, and lake area"), Cedar Hill from the
-  old Facilities page, leader rooms Q17, cost in the contract Q4.
+  access to our arcade, gymnasium, playground, and lake area"). Cut lines still live
+  on their own pages: Cedar Hill on `/lodging`, add-ons on `/activities`, pricing on `/rates`.
 
 ### 4. How a stay works
 - **H2:** How a stay works
@@ -108,12 +105,14 @@ beds, meals, and staffed activities), and send them to a quote.
 
 ### 6. Make it more than free time
 - **H2:** Don't plan a weekend of free time.
-- **Body:** We've hosted a lot of groups. The retreats that stick aren't the ones
-  with the most free time. They're the ones where the whole group does something
-  together, adults included. Book a team-building session or a morning on the ropes
-  course, put your leaders in the small groups, and give everyone something to talk
-  about on the ride home.
+- **Body:** The retreats that stick are the ones where the whole group does something
+  together, adults included. Book team building or a morning on the ropes course, and
+  send everyone home with a story. (Shortened 2026-12-01 from four sentences so it reads
+  over the photo.)
 - **CTA:** Add team building to your stay → `/activities#team-building`
+- **Media notes:** Full-width photo behind the text: two red canoes on the lake
+  (`src/assets/dutton/free-time-canoes.webp`, summer DSCF0197). On phones the photo sits
+  above the text. (Decided 2026-12-01, Alex; wording unchanged.)
 - *Provenance:* Q7 (too much free time, no shared experiences, adults not engaging
   with youth, corporate games, small-group sessions). This is the client's belief,
   in their voice.
