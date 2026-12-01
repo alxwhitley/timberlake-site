@@ -35,7 +35,7 @@ bands:
   - title: Lake
     text: Take out a canoe or kayak, or bring fishing gear. Wear a life jacket when paddling. Swimming is in the
       pool.
-    photo: canoes-red
+    photo: canoes-lifejackets
   - title: Gymnasium
     text: Play basketball on the indoor court. Ask about scheduling gym time for your group.
     photo: gym-game

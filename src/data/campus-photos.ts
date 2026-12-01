@@ -26,7 +26,7 @@ const descriptions: Record<string, string> = {
   // Dutton Film + Photo set, Nov 2026 (see content-inbox/dutton-photos-2026-11-catalog.md)
   'field-trip-group': 'A class of students in helmets and harnesses gathered in the woods at the adventure course.',
   'tower-harnesses': 'Three smiling students in red helmets and harnesses in front of the climbing tower.',
-  'canoes-red': 'Two red canoes out on the lake with the wooded shore behind.',
+  'canoes-lifejackets': 'Campers in life jackets paddle red canoes away from the lake dock.',
   'adventure-course': 'A climber crosses a high-ropes beam between poles against a blue sky.',
   'gym-game': 'Guests playing basketball on the indoor gym court.',
   'field-games': 'Campers running after the ball during a game on the open field.',

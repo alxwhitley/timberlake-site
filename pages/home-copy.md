@@ -110,9 +110,9 @@ beds, meals, and staffed activities), and send them to a quote.
   send everyone home with a story. (Shortened 2026-12-01 from four sentences so it reads
   over the photo.)
 - **CTA:** Add team building to your stay → `/activities#team-building`
-- **Media notes:** Full-width photo behind the text: two red canoes on the lake
-  (`src/assets/dutton/free-time-canoes.webp`, summer DSCF0197). On phones the photo sits
-  above the text. (Decided 2026-12-01, Alex; wording unchanged.)
+- **Media notes:** Full-width photo behind the text: a climber on the high ropes in the
+  pines (`src/assets/dutton/free-time-ropes.webp`, fall DSCF0495). On phones the photo sits
+  above the text. (Canoes moved to the hero 2026-12-01, Alex; wording unchanged.)
 - *Provenance:* Q7 (too much free time, no shared experiences, adults not engaging
   with youth, corporate games, small-group sessions). This is the client's belief,
   in their voice.

@@ -3,8 +3,8 @@ import Layout from '../layouts/Layout.astro';
 import ActionLink from '../components/ActionLink.astro';
 import { pages, call, quote } from '../data/navigation';
 import '../styles/home.css';
-import lake from '../assets/home/lake-pavilion.webp';
-import lakeSmall from '../assets/home/lake-pavilion-mobile.webp';
+import lake from '../assets/home/hero-canoes.webp';
+import lakeSmall from '../assets/home/hero-canoes-mobile.webp';
 import path from '../assets/home/cabin-walk.webp';
 import towerStairs from '../assets/pitstop/field-trip-tower-stairs.webp';
 import porch from '../assets/pitstop/cabin-porch-gathering.webp';
@@ -17,8 +17,8 @@ import bunks from '../assets/home/bunk-room.webp';
 import hall from '../assets/home/dining-hall.webp';
 import bunkRoom from '../assets/dutton/bunk-room-large.webp';
 import diningFull from '../assets/dutton/dining-hall-full.webp';
-import canoes from '../assets/dutton/canoes-red.webp';
-import freeTime from '../assets/dutton/free-time-canoes.webp';
+import gymGame from '../assets/dutton/gym-game.webp';
+import freeTime from '../assets/dutton/free-time-ropes.webp';
 
 const visits = [
   { ...pages.retreats, photo: path, alt: 'A paved path leads between cabins under the pines.', text: "One night or a full week. Church retreats, D-Now, camp weeks, sports camps, and adult, men's, women's, and couples' retreats.", link: 'Plan a retreat or camp' },
@@ -29,7 +29,7 @@ const included = [
   { photo: bunkRoom, title: 'A bed for everyone', text: 'Cabins, Retreat Center wings or hotel-style rooms.', alt: 'Rows of wooden bunk beds along both walls of a cabin room.' },
   { photo: meetingHall, title: 'A meeting space', text: 'For your sessions and worship.', alt: 'A large meeting hall with a brick wall, wooden lectern and open floor.' },
   { photo: diningFull, title: 'Three meals a day', text: 'Cooked here by our kitchen team.', alt: 'Guests at full tables in the dining hall.' },
-  { photo: canoes, title: 'The run of the campus', text: 'Gym, arcade, playground and lake.', alt: 'Two red canoes out on the lake.' },
+  { photo: gymGame, title: 'The run of the campus', text: 'Gym, arcade, playground and lake.', alt: 'Guests playing basketball on the indoor gym court.' },
 ];
 const steps = [
   ['You bring your people and your program.', 'Your speaker, your worship, your schedule. Your leaders supervise your group.'],
@@ -41,7 +41,7 @@ const steps = [
 <Layout title="Timberlake | Christian Camp & Retreat Center in Millport, Alabama" description="Retreats, camps, day events, and school field trips on 420 wooded acres in Millport, AL. Lodging for 400+, three meals a day, and a staff-run ropes course and zipline. Get a quote.">
   <section class="arrival" aria-labelledby="welcome">
     <div class="hero">
-      <picture><source media="(max-width: 700px)" srcset={lakeSmall.src} /><img src={lake.src} alt="Trees reflected in Timberlake’s lake beside the pavilion and dock." width={lake.width} height={lake.height} fetchpriority="high" /></picture>
+      <picture><source media="(max-width: 700px)" srcset={lakeSmall.src} /><img src={lake.src} alt="Two campers paddle a red canoe on Timberlake’s lake, with the wooded shore behind." width={lake.width} height={lake.height} fetchpriority="high" /></picture>
       <div class="wrap hero-copy">
         <p class="eyebrow">Christian camp &amp; retreat center · Millport, Alabama</p>
         <h1 id="welcome">Plan the weekend. Leave the meals and the ropes course to us.</h1>
