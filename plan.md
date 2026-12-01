@@ -2,10 +2,19 @@
 
 ## Now
 
-- **Current Priority:** Review the local launch preparation and resolve the pricing, capacity and contact delivery decisions.
-- **Next Action:** Confirm the production domain and verify redirects, indexing, Decap access and forms in the authorized release environment. Hold pushes and deployment.
+- **Current Priority:** Resolve launch content and functionality gaps from the original-site comparison, now including photo rights for the Dutton set.
+- **Next Action:** Confirm current rates, sleeping capacity, contact delivery, Dutton web license and student photo releases, and which legacy forms, missions, sponsors and galleries to retain. Hold pushes and deployment.
 
 ## Recent
+
+### [Tue Dec 1, 2026 · 11:11 AM] — Code
+- **Did:** Downloaded and cataloged 115 Dutton Film + Photo images, placed 13 on Field Trips, Activities, Meals, Lodging and the homepage activity list, rebuilt homepage "What's included" as photo tiles and made the free time section a full-width canoe photo with shorter copy. Committed as `c21f331` on main, not pushed (WORK).
+- **Decided:** "How a stay works" stays text only. Zipline is fall DSCF0278 and the Vomit Comet is DSCF0287. Green-house photos wait until the building is identified.
+- **Blocked:** Photo web license and credit from Dutton, student photo releases, a laser tag photo and the green lake house identity are unconfirmed. High-Res file needed for the free time photo before launch.
+
+### [Mon Nov 23, 2026 · 10:21 AM] — Code
+- **Planned:** Review original-site differences before release, including the missing Timber Treats payment link, missions, sponsors and legacy galleries and forms (PLAN).
+- **Blocked:** Current overnight price, capacity and contact delivery remain unconfirmed. The old `/rental-agreement` shortcut needs a redirect. Production verification needs release authorization.
 
 ### [Sat Nov 21, 2026 · 2:45 PM] — Code
 - **Did:** Prepared canonical, social and Organization metadata, sitemap, preview indexing protection and redirects covering 38 old sitemap URLs. Verified production and preview builds locally (WORK).
@@ -20,11 +29,3 @@
 ### [Sat Nov 21, 2026 · 2:08 PM] — Code
 - **Did:** Added a gentle lake opening and brief menu, button and arrow feedback, with reduced-motion support. Verified desktop, mobile and build (WORK).
 - **Files:** `src/styles/home.css` animates the lake. `src/styles/global.css` supplies interaction feedback. `plan.md` records review.
-
-### [Sat Nov 21, 2026 · 2:06 PM] — Code
-- **Did:** Expanded the homepage hero to fill the mobile viewport beneath navigation and verified three phone sizes and the build (WORK).
-- **Files:** `src/styles/home.css` adjusts the mobile hero height. `plan.md` records the review checkpoint.
-
-### [Sat Nov 21, 2026 · 2:04 PM] — Code
-- **Did:** Recorded Alex’s approval of the photo navigation for the local review build (WORK).
-- **Files:** `plan.md` records the navigation approval.
