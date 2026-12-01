@@ -13,6 +13,7 @@ automatically. See `./CLAUDE.md` for the thin pointer and project-specific notes
 | Add raw material | `content-inbox/README.md` | Matching inbox room | Published routes |
 | Change shared design | `DESIGN.md` | Global styles and shared components | Content inbox |
 | Find missing content | `plan.md`, `assets.md` | Matching content record and inbox room | Design critique history |
+| SEO (titles, meta, keyword pages, Search Console findings) | `./seo.md` | `~/websites/_system/seo/README.md` | Unrelated routes |
 
 No repeatable content types are decided yet — that call happens at Gate S (PRE-1b).
 

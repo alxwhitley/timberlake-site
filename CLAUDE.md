@@ -20,6 +20,7 @@ git repo and does not inherit parent project rules automatically.
 - `content-inbox/` — unprocessed ongoing material
 - `PRODUCT.md` / `DESIGN.md` — Impeccable — not yet written
 - `intake/`, `ANTI-REFERENCE.md`, `assets.md` as applicable — not yet written
+- **SEO:** read `./seo.md` (this site's strategy, targets and log), then `~/websites/_system/seo/README.md` for the shared SEO system. Never write to `_system/` from this folder.
 
 ## Repo
 

@@ -28,25 +28,25 @@ Codes: **F** = `timberlake fall/`, **S** = `timberlake summer/`, plus the DSCF n
 | F0275 | Boy smiling over tower platform rail | P | Field trips |
 | F0277 | Two kids on a platform, helmets | L | Field trips |
 | ★ F0278 | Kid riding a line through the pines `?` zipline | P | Activities → Zipline gap |
-| F0279 | Group on covered tower stairs | P | — |
-| F0280 | Kid coming down tower stairs | P | — |
-| F0281 | Girl in helmet, portrait | P | — |
+| F0279 | Group on covered tower stairs | P | Backup |
+| F0280 | Kid coming down tower stairs | P | Backup |
+| F0281 | Girl in helmet, portrait | P | Backup |
 | ★ F0283 | Large school group in helmets and harnesses | L | Field trips hero, groups |
 | ★ F0285 | Three boys, arms crossed, harnesses | L | Field trips (fun) |
 | F0287 | Kid swinging on a line `?` zipline end or swing | P | Activities `?` |
 | F0289 | Kid launching on a line `?` | P | Activities `?` |
 | F0291 / ★ F0292 | Full climbing tower against blue sky, climber (near duplicates) | P | Activities → Rock wall |
 | ★ F0294 | Group of kids piled on tower stairs, smiling | P | Field trips, retreats |
-| F0470 | Kid at base of the course, stairs | P | — |
+| F0470 | Kid at base of the course, stairs | P | Backup |
 | F0472 | High ropes in trees (busy) | P | Skip |
 | F0474 | High ropes wide, blue sky | P | Activities |
 | ★ F0479 | Teen and two young adults smiling over a platform rail | L | Retreats (shows older groups) |
-| F0481 | High ropes elements | P | — |
+| F0481 | High ropes elements | P | Backup |
 | ★ F0487 | Climber on a high-ropes beam, blue sky | L | Activities → Adventure course hero |
 | F0488 / F0491 / F0492 | High ropes variants | P | Backups |
 | ★ F0495 | Climber on high ropes, wide pine canopy | L | Activities, home |
 | ★ F0496 | Cargo net crossing against open sky | L | Activities, home (graphic) |
-| F0507 | Kid at base of course stairs | P | — |
+| F0507 | Kid at base of course stairs | P | Backup |
 
 ## Campus, gym, lake, people (fall)
 
