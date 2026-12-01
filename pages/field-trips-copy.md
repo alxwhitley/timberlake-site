@@ -25,7 +25,7 @@ bands:
   - title: Explore the campus
     text: The playground, pavilion and lake are part of the base trip. Ask about the gym, arcade or a swim in the
       lifeguarded pool.
-    photo: lake-pavilion
+    photo: canoes-red
 - title: Plan the lunch break
   items:
   - title: Lunch and Timber Treats

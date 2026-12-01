@@ -3,8 +3,8 @@ import Layout from '../layouts/Layout.astro';
 import ActionLink from '../components/ActionLink.astro';
 import { pages, call, quote } from '../data/navigation';
 import '../styles/home.css';
-import lake from '../assets/home/hero-canoes.webp';
-import lakeSmall from '../assets/home/hero-canoes-mobile.webp';
+import lake from '../assets/home/lake-pavilion.webp';
+import lakeSmall from '../assets/home/lake-pavilion-mobile.webp';
 import path from '../assets/home/cabin-walk.webp';
 import towerStairs from '../assets/pitstop/field-trip-tower-stairs.webp';
 import porch from '../assets/pitstop/cabin-porch-gathering.webp';
@@ -41,7 +41,7 @@ const steps = [
 <Layout title="Timberlake | Christian Camp & Retreat Center in Millport, Alabama" description="Retreats, camps, day events, and school field trips on 420 wooded acres in Millport, AL. Lodging for 400+, three meals a day, and a staff-run ropes course and zipline. Get a quote.">
   <section class="arrival" aria-labelledby="welcome">
     <div class="hero">
-      <picture><source media="(max-width: 700px)" srcset={lakeSmall.src} /><img src={lake.src} alt="Two campers paddle a red canoe on Timberlake’s lake, with the wooded shore behind." width={lake.width} height={lake.height} fetchpriority="high" /></picture>
+      <picture><source media="(max-width: 700px)" srcset={lakeSmall.src} /><img src={lake.src} alt="Trees reflected in Timberlake’s lake beside the pavilion and dock." width={lake.width} height={lake.height} fetchpriority="high" /></picture>
       <div class="wrap hero-copy">
         <p class="eyebrow">Christian camp &amp; retreat center · Millport, Alabama</p>
         <h1 id="welcome">Be with your group. We’ll handle the rest.</h1>

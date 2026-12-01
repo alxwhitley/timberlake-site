@@ -30,7 +30,7 @@
 }
 
 .hero picture img {
-  object-position: 50% 50%;
+  object-position: 50% 52%;
 }
 
 .hero::after {
@@ -370,7 +370,7 @@
 
 @media (max-width:44rem) {
   .hero picture img {
-    object-position: 50% 50%;
+    object-position: 50% center;
   }
 
   .hero-copy {

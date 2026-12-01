@@ -46,6 +46,9 @@ beds, meals, and staffed activities), and send them to a quote.
 - **Secondary CTA (mobile):** Call (205) 662-8798 → `tel:+12056628798`
 - **Media notes:** Real campus footage or a photo: lake, cabins under the pines, or
   the zipline in use. Not the logo over a photo (ANTI-REFERENCE).
+  Current photo: the lake and pavilion (`src/assets/home/lake-pavilion.webp`). Hero rule
+  (Alex, 2026-12-01): the subject must stay whole on a full-height phone screen, so it
+  needs a compact, centered subject. The red canoes failed this.
 - *Provenance:* venue model Q8/Q9, staffed services Q2, capacity Q14, acreage and
   location from the old FAQ and homepage.
 

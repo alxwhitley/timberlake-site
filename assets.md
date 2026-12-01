@@ -131,7 +131,7 @@ Local homepage preview selections from the [Timberlake homepage](https://www.tim
 
 | Placement | Photo source |
 | --- | --- |
-| Field Trips → Explore the campus; Our Story; social share image (was the homepage hero until 2026-12-01), lake and pavilion | [Original](https://res.cloudinary.com/caboose/image/upload/c_scale,f_auto,q_auto:best,w_1800/v1/caboose/media/18100_img_6832-copy_huge.jpg) |
+| Homepage hero (back 2026-12-01; the phone version is a portrait crop that keeps the whole pavilion), Our Story, social share image, lake and pavilion | [Original](https://res.cloudinary.com/caboose/image/upload/c_scale,f_auto,q_auto:best,w_1800/v1/caboose/media/18100_img_6832-copy_huge.jpg) |
 | Retreats & Camps, wooded cabin walk | [Original](https://res.cloudinary.com/caboose/image/upload/c_scale,f_auto,q_auto:best,w_1800/v1/caboose/media/8005208_img_0293_huge.JPG) |
 | Day Events, gathering in the hall | [Original](https://res.cloudinary.com/caboose/image/upload/c_scale,f_auto,q_auto:best/v1/caboose/media/17509_chf_2819_large.jpg?_a=BACAGSBn) |
 | School Field Trips, climbing wall | [Original](https://res.cloudinary.com/caboose/image/upload/c_scale,f_auto,q_auto:best/v1/caboose/media/17573_chf_3948_large.JPG?_a=BACAGSBn) |
@@ -188,7 +188,7 @@ Source: Pic-Time gallery "Timberlake Ministries" by Dutton Film + Photo (dated 2
 |---|---|---|
 | `field-trip-group.webp` | fall DSCF0283 | Field Trips hero |
 | `tower-harnesses.webp` | fall DSCF0271 | Field Trips → Try the adventure course |
-| `hero-canoes.webp` / `hero-canoes-mobile.webp` | summer DSCF0197 (cropped with the canoe centered above the headline) | Homepage hero (2026-12-01). This photo is used only here. The desktop crop is 1140px wide and soft on large screens, so swap in the High-Res file before launch. |
+| `canoes-red.webp` | summer DSCF0197 | Field Trips → Explore the campus. Tried as the homepage hero 2026-12-01 and dropped: the canoe is too wide to stay whole in a full-height phone frame. |
 | `canoes-lifejackets.webp` | summer DSCF0202 (landscape crop of a portrait) | Activities → Lake |
 | `adventure-course.webp` | fall DSCF0487 | Activities → Adventure course |
 | `field-games.webp` | summer DSCF0193 | Activities → Team building and group games |
