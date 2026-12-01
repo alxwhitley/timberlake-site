@@ -31,14 +31,17 @@ beds, meals, and staffed activities), and send them to a quote.
 
 ### 1. Hero
 - **Eyebrow:** Christian camp & retreat center · Millport, Alabama
-- **H1:** Plan the weekend. Leave the meals and the ropes course to us.
-  *(Alex's pick, 2026-11-21, "for now." Earlier candidates: "Bring your group. We'll
-  cook, clean, and run the zipline." / "You bring the program. We'll handle the
-  rest." / "Room for your youth group of 15, or your conference of 400.")*
-- **Body:** Timberlake is a Christian camp and retreat center on 420 wooded acres in
-  west Alabama. Churches and schools bring their own leaders and program. We provide
-  the beds, three meals a day, and the staff for the adventure course. Groups of 10
-  to 400+.
+- **H1:** Be with your group. We'll handle the rest.
+  *(Alex, 2026-12-01: StoryBrand framing. The group leader is the hero; the internal
+  problem is spending the weekend on logistics instead of with their people. Replaces
+  "Plan the weekend. Leave the meals and the ropes course to us." Other candidates:
+  "Stop running the retreat. Start leading it." / "Spend the weekend with your people,
+  not your checklist." / "Room for your youth group of 15, or your conference of 400.")*
+- **Body:** Most retreat weekends leave the leader stuck in the kitchen and the group
+  scattered. At Timberlake, we cook, clean and run the ropes course, so you can spend
+  the weekend with your people. Groups of 10 to 400+.
+  *(StoryBrand one-liner, problem → solution → result, Alex 2026-12-01. Acreage and
+  location still appear in the eyebrow, the meta description and the campus section.)*
 - **Primary CTA:** Get a Quote → `/rates`
 - **Secondary CTA (mobile):** Call (205) 662-8798 → `tel:+12056628798`
 - **Media notes:** Real campus footage or a photo: lake, cabins under the pines, or
@@ -173,6 +176,6 @@ beds, meals, and staffed activities), and send them to a quote.
   with no further detail.
 - **Hero media.** No video or photo set is on disk yet. Log it in `assets.md` when
   it arrives.
-- **H1 is provisional.** "Plan the weekend…" leads with overnight stays. Day Events
-  and Field Trips get their door in section 2. Revisit after the homepage craft if
-  it reads too retreat-only.
+- **H1 settled 2026-12-01** ("Be with your group. We'll handle the rest."). The intro's
+  "retreat weekends" still leans overnight; Day Events and Field Trips get their door
+  in section 2.
