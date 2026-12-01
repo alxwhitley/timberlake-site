@@ -52,7 +52,7 @@ Alex approved this scale on 2026-12-01 after the homepage critique. The roles ar
 
 ## Media and legibility
 
-The hero, visit choices and campus preview call for actual Timberlake footage or photography. Candidate review images from the existing ministry site are logged in assets.md. Final production selections are open. A preview placeholder requires an entry in [the asset log](assets.md). Keep the approved headline and action understandable while imagery is pending.
+The hero, visit choices and campus preview call for actual Timberlake footage or photography. Candidate review images from the existing ministry site are logged in assets.md. Final production selections are open. A preview placeholder requires an entry in [the asset log](assets.md). Keep the approved headline and action understandable while imagery is pending. Hero photos need a compact, centered subject that stays whole on a full-height phone screen; wide subjects such as a canoe or a row of people get cut (Alex, 2026-12-01). Text set over a full-width photo sits on a bottom fade, as in the hero and the free time band.
 
 The [old-site review](ANTI-REFERENCE.md) identifies specific failures to avoid at shape review. Readers should be able to identify the venue and the primary action in the hero, read paragraphs in mixed case, and identify the phone link by its label. Exclude the old centered logo over a busy photo, equal-weight ghost buttons, generic services grid and oversized map screenshot.
 
