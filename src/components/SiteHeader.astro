@@ -68,6 +68,17 @@ const overHero = Astro.url.pathname === '/';
     if (!nav.contains(event.target) && event.target !== toggle) closeNav();
   });
   matchMedia('(max-width: 64rem)').addEventListener('change', closeNav);
+  // Desktop mouse users: a dropdown closes once the pointer leaves it. The short
+  // grace period lets the pointer cross the gap between a label and its panel.
+  const desktopHover = matchMedia('(hover: hover) and (min-width: 64.01rem)');
+  nav.querySelectorAll('details').forEach(group => {
+    let timer: number | undefined;
+    group.addEventListener('pointerleave', e => {
+      if (e.pointerType !== 'mouse' || !desktopHover.matches) return;
+      timer = window.setTimeout(() => group.removeAttribute('open'), 250);
+    });
+    group.addEventListener('pointerenter', () => window.clearTimeout(timer));
+  });
   document.addEventListener('keydown', e => {
     if (e.key !== 'Escape') return;
     const open = nav.querySelector('details[open]');

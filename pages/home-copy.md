@@ -153,8 +153,9 @@ beds, meals, and staffed activities), and send them to a quote.
 - **Body:** Pick your dates and group size and get a quote. Rather talk it through?
   Call the office at (205) 662-8798, or come walk the campus first.
 - **Primary CTA:** Get a Quote → `/rates`
-- **Secondary:** Call (205) 662-8798 → `tel:+12056628798`
-- **Tertiary:** Schedule a tour → `/contact`
+- **Secondary:** Schedule a tour → `/contact`
+- The phone number in the body links to `tel:+12056628798`. Alex removed the separate
+  Call button on 2026-12-01 because it repeated the number in the paragraph.
 
 ## Open items
 

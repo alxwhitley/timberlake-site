@@ -11,6 +11,15 @@
         ],
         "createdAt": "2026-12-01T17:12:49.284Z",
         "reason": "agent: .photo-menu sets border-radius: 0 with its 3px top rule, so the panel is square; detector matches the radius declaration itself"
+      },
+      {
+        "rule": "broken-image",
+        "value": "*",
+        "files": [
+          "src/components/SiteHeader.astro"
+        ],
+        "createdAt": "2026-12-01T19:48:21.622Z",
+        "reason": "Claude: src is spread from campusPhoto() in Astro, detector cannot see it; menu photos render in the browser"
       }
     ]
   }

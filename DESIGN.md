@@ -92,7 +92,7 @@ Alex approved a layout pass on the homepage the same day. Each visit choice hang
 
 Keep the three homepage marks small and separate. The photographs, headings and calls to action take visual priority.
 
-Use the solid burnt-orange button for “Get a Quote.” The Call action uses the same 8 px corners and a transparent fill, outlined in white on green and navy on white. Tour links and the three visit-card links end in a small directional arrow.
+Use the solid burnt-orange button for “Get a Quote.” The Call action uses the same 8 px corners and a transparent fill, outlined in white on green and navy on white. The closing "Tell us about your group." section has no Call button: its paragraph already gives the number, which links to the phone (Alex, 2026-12-01). Tour links and the three visit-card links end in a small directional arrow.
 
 ## Navigation menus
 
