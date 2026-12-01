@@ -28,6 +28,28 @@ Use the four licensed files in the raw, gitignored font staging folders. Self-ho
 | Emphasis in running text | `Solomon_Sans/Solomon Sans Book Italic.otf` |
 | Supporting subheads, eyebrows, navigation and buttons | `Solomon_Sans/Solomon Sans SemiBold.otf` |
 
+### Scale
+
+Alex approved this scale on 2026-12-01 after the homepage critique. The roles are tokens in `src/styles/global.css`, so inner pages pick them up. Use a token, not a new size.
+
+| Role | Token | 1440 | 375 | Used for |
+| --- | --- | --- | --- | --- |
+| Homepage promise | set in `home.css` | 88 px | 39 px | The hero H1 only, `clamp(2.6rem, 6.2vw, 5.5rem)` |
+| Page title | `--text-display` | 64 px | 39 px | Inner page H1 |
+| Section | `--text-section` | 43 px | 28 px | H2 |
+| Item | `--text-item` | 27 px | 24 px | H3, the Scripture quotation |
+| Title | `--text-title` | 23 px | 20 px | Small Windsor titles: "What's included" items, footer headings |
+| Lead | `--text-lead` | 20 px | 19 px | Introductions, body on Army Green, step titles, stats |
+| Body | `--text-body` | 18 px | 17 px | Running text, menu captions |
+| Small | `--text-small` | 16 px | 16 px | Eyebrows, navigation, buttons, citations |
+| Micro | `--text-micro` | 14 px | 14 px | Fine print |
+
+- The H1 is always the largest text on the page, on phones too.
+- Windsor tracking: -0.03em on the H1 (-0.02em on phones), -0.015em on H2 and the wordmark, 0 for H3 and everything smaller.
+- Running text holds to about 60 characters a line (`--measure: 46ch`, since Solomon fits about 1.3 characters per `ch`).
+- Solomon Book on Army Green or a dark photo wash moves up to the lead size with 1.58 line height and 0.01em tracking. This replaced the SemiBold option, which looked heavy next to the SemiBold links.
+- The Scripture excerpt is a quotation in Solomon italic at item size, with its reference on its own line in SemiBold.
+
 ## Media and legibility
 
 The hero, visit choices and campus preview call for actual Timberlake footage or photography. Candidate review images from the existing ministry site are logged in assets.md. Final production selections are open. A preview placeholder requires an entry in [the asset log](assets.md). Keep the approved headline and action understandable while imagery is pending.
@@ -40,7 +62,9 @@ Alex chose [Forest Home](https://www.foresthome.org/) for its uncluttered openin
 
 Give one real campus scene the most space in the opening view on desktop and mobile. Look for an image that shows a group in its surroundings: canoes on Timberlake’s lake, for example, with enough shoreline in the frame to see where the outing takes place. Cabins under the pines could work equally well if that is the stronger photograph. Choose the final scene and crop from the material that arrives.
 
-Keep the approved headline, location and “Get a Quote” easy to find in the same hero. Use Windsor for a quieter headline and reserve the strongest orange action treatment for the quote. On mobile, keep the phone link in the expanded navigation and in the homepage hero actions. The closed header shows the wordmark, Get a Quote and the menu icon. At shape review, check that the reader can take in the scene and find the welcome without scrolling past a full screen of photography.
+Keep the approved headline, location and “Get a Quote” easy to find in the same hero. The Windsor headline is the site's one display moment, and the strongest orange action treatment stays reserved for the quote. On mobile, keep the phone link in the expanded navigation and in the homepage hero actions. The closed header shows the wordmark, Get a Quote and the menu icon.
+
+Alex revised the opening on 2026-12-01. The lake photograph fills the whole first screen on its own, and the green welcome starts at the fold. On the homepage only, the header has no background at the top of the page: the wordmark, navigation and menu icon sit in white on the photo, over a light dark wash along its top edge. The header stays pinned and turns white as soon as the visitor scrolls or opens a menu. Without JavaScript it stays white. Inner pages keep the ordinary white header.
 
 At “What are you planning?”, make the three approved visit names easy to compare at a glance. Use spacing, shared alignment and fine rules to group the cards. Keep their descriptions and links visible. A teacher should be able to spot School Field Trips immediately after the overnight-focused welcome.
 
@@ -69,6 +93,10 @@ Alex approved a layout pass on the homepage the same day. Each visit choice hang
 Keep the three homepage marks small and separate. The photographs, headings and calls to action take visual priority.
 
 Use the solid burnt-orange button for “Get a Quote.” The Call action uses the same 8 px corners and a transparent fill, outlined in white on green and navy on white. Tour links and the three visit-card links end in a small directional arrow.
+
+## Navigation menus
+
+Every dropdown uses one panel: white, a fine border, 8 px corners and a soft shadow. Each item is a row with a SemiBold body-size caption and a small green arrow. Hover, keyboard focus and the current page all tint the row pale green, turn the caption green and nudge the arrow. The photo menus (Bring Your Group, The Campus) are the same panel and rows with a photograph above each caption, spread across the page width. On phones every submenu uses the same 48 px rows. Photo rows add a small thumbnail and the short description.
 
 ## Building another approved page
 

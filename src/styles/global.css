@@ -38,6 +38,19 @@
   --radius-control: 8px;
   --heading-font: Windsor, Georgia, serif;
   --body-font: Solomon, Arial, sans-serif;
+
+  /* Type scale. Windsor carries display, section and item headings; Solomon
+     carries everything else. Seven roles, each a clear step from its neighbor. */
+  --text-display: clamp(2.4rem,4.6vw,4rem);      /* page H1 */
+  --text-section: clamp(1.75rem,3vw,2.75rem);    /* H2 */
+  --text-item: clamp(1.5rem,1.9vw,1.75rem);      /* H3 */
+  --text-title: clamp(1.25rem,1.6vw,1.45rem);    /* small Windsor titles */
+  --text-lead: clamp(1.1875rem,1.4vw,1.3125rem); /* lead paragraphs, emphasis */
+  --text-body: 1.125rem;
+  --text-small: 1rem;                            /* labels, nav, captions */
+  --text-micro: .875rem;
+  --measure: 46ch;                               /* about 60 characters of Solomon */
+  --header-h: 76px;
 }
 
 * {
@@ -48,7 +61,7 @@ body {
   margin: 0;
   color: var(--navy);
   background: white;
-  font: 400 1.125rem/1.48 var(--body-font);
+  font: 400 var(--text-body)/1.5 var(--body-font);
 }
 
 .wrap {
@@ -60,8 +73,18 @@ h1, h2, h3, .wordmark {
   font-family: var(--heading-font);
   font-weight: 700;
   line-height: 1.08;
-  letter-spacing: -.025em;
+  letter-spacing: 0;
   text-wrap: balance;
+}
+
+/* Windsor tightens only where it is large enough to need it. */
+h1 {
+  letter-spacing: -.03em;
+  line-height: 1.02;
+}
+
+h2, .wordmark {
+  letter-spacing: -.015em;
 }
 
 h1, h2, h3, p, blockquote, ul, ol {
@@ -69,11 +92,12 @@ h1, h2, h3, p, blockquote, ul, ol {
 }
 
 h2 {
-  font-size: clamp(2rem,3.35vw,3rem);
+  font-size: var(--text-section);
 }
 
 h3 {
-  font-size: clamp(1.55rem,2.25vw,2.1rem);
+  font-size: var(--text-item);
+  line-height: 1.12;
 }
 
 p {
@@ -125,7 +149,7 @@ button, summary {
   color: var(--navy);
   background: var(--orange);
   border-radius: var(--radius-control);
-  font-size: 1.03rem;
+  font-size: var(--text-small);
   line-height: 1.25;
   text-decoration: none;
   white-space: nowrap;
@@ -191,6 +215,24 @@ button, summary {
   background: white;
 }
 
+/* Homepage: the header sits over the lake photograph, clear at the top of the
+   page, and turns white as soon as the visitor scrolls or opens a menu. */
+.site-header.over-hero {
+  position: fixed;
+  inset: 0 0 auto;
+  box-shadow: 0 1px 0 var(--line);
+}
+
+.over-hero.at-top:not(:has(details[open], .mobile-menu[aria-expanded="true"])) {
+  background: transparent;
+  color: white;
+  box-shadow: none;
+}
+
+html:has(.over-hero) {
+  scroll-padding-top: var(--header-h);
+}
+
 .head-row {
   min-height: 76px;
   display: flex;
@@ -248,20 +290,51 @@ details[open]>summary::after {
   transform: rotate(225deg);
 }
 
+/* One panel language for every dropdown. The photo menus are the same panel,
+   rows and arrows as the text menus, with a picture above each caption. */
 .dropdown {
   position: absolute;
   top: 100%;
   left: -1rem;
-  min-width: 13.7rem;
-  padding: .45rem;
+  min-width: 16rem;
+  padding: .5rem;
   background: white;
   border: 1px solid var(--line);
   border-radius: var(--radius-control);
+  box-shadow: 0 14px 26px rgb(11 32 67 / 14%);
 }
 
 .dropdown a {
   display: block;
-  padding: .55rem .7rem;
+  padding: .6rem .75rem;
+  border-radius: var(--radius-photo);
+}
+
+.dropdown a:is(:hover, :focus-visible, [aria-current="page"]) {
+  color: var(--green);
+  background: color-mix(in srgb, var(--green) 7%, white);
+}
+
+#main-nav .dropdown a:hover {
+  text-decoration: none;
+}
+
+.dropdown .menu-caption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+  font-size: var(--text-body);
+  line-height: 1.25;
+}
+
+.dropdown .menu-caption::after {
+  content: "";
+  flex: none;
+  width: .9em;
+  height: .9em;
+  background: var(--green);
+  clip-path: polygon(0 45%,77% 45%,49% 17%,57% 10%,97% 50%,57% 90%,49% 83%,77% 55%,0 55%);
 }
 
 #main-nav .photo-group {
@@ -278,15 +351,10 @@ details[open]>summary::after {
   margin-inline: auto;
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: clamp(1rem, 2vw, 1.75rem);
-  padding: clamp(1.25rem, 2vw, 2rem);
-  border-top: 3px solid var(--green);
-  border-radius: 0;
-  box-shadow: 0 14px 26px rgb(11 32 67 / 14%);
+  gap: .25rem;
 }
 
 .photo-menu a {
-  padding: 0;
   min-width: 0;
 }
 
@@ -302,26 +370,7 @@ details[open]>summary::after {
 }
 
 .photo-menu .menu-caption {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: .5rem;
-  padding-block: .75rem .1rem;
-  font-size: clamp(1.05rem, 1.45vw, 1.35rem);
-  line-height: 1.25;
-}
-
-.photo-menu .menu-caption::after {
-  content: "";
-  flex: none;
-  width: .9em;
-  height: .9em;
-  background: var(--green);
-  clip-path: polygon(0 45%,77% 45%,49% 17%,57% 10%,97% 50%,57% 90%,49% 83%,77% 55%,0 55%);
-}
-
-.photo-menu a:is(:hover, :focus-visible, [aria-current="page"]) {
-  color: var(--green);
+  padding-top: .7rem;
 }
 
 .menu-description, .menu-contact, .mobile-menu {
@@ -329,14 +378,14 @@ details[open]>summary::after {
 }
 
 .eyebrow {
-  font-size: clamp(.85rem,1.3vw,1.05rem);
+  font-size: var(--text-small);
   font-weight: 600;
   margin-bottom: .6rem;
 }
 
 h1 {
-  font-size: clamp(2.2rem,3.9vw,3.8rem);
-  max-width: 28ch;
+  font-size: var(--text-display);
+  max-width: 22ch;
 }
 
 .actions {
@@ -370,7 +419,7 @@ h1 {
 }
 
 blockquote {
-  font: italic 1.25rem/1.45 var(--body-font);
+  font: italic var(--text-lead)/1.45 var(--body-font);
   margin: 1.2rem 0;
 }
 
@@ -390,7 +439,7 @@ footer {
 }
 
 .foot-grid h3 {
-  font-size: 1.45rem;
+  font-size: var(--text-title);
   margin-bottom: .6rem;
 }
 
@@ -421,10 +470,14 @@ address strong {
 }
 
 small {
-  font-size: .88rem;
+  font-size: var(--text-micro);
 }
 
 @media (max-width:64rem) {
+  :root {
+    --header-h: 4.05rem;
+  }
+
   .head-row {
     display: grid;
     grid-template-columns: 1fr auto auto;
@@ -500,34 +553,40 @@ small {
 
   .dropdown {
     position: static;
+    min-width: 0;
+    padding: .15rem 0 .6rem;
     border: 0;
-    border-left: 1px solid var(--line);
     border-radius: 0;
-    margin-left: .4rem;
+    box-shadow: none;
+  }
+
+  .dropdown a {
+    display: flex;
+    align-items: center;
+    min-height: 48px;
+    padding: .4rem .25rem;
+  }
+
+  .dropdown .menu-caption {
+    flex: 1;
+    font-size: var(--text-small);
   }
 
   .photo-menu {
     width: 100%;
-    min-width: 0;
     grid-template-columns: 1fr;
     gap: 0;
-    padding: .15rem 0 .6rem;
     margin: 0;
-    border: 0;
-    box-shadow: none;
   }
 
   .photo-menu a {
     display: grid;
     grid-template-columns: clamp(4.25rem, 19vw, 6rem) minmax(0, 1fr);
-    align-items: center;
     column-gap: .85rem;
-    padding: .4rem .25rem;
   }
 
   .photo-menu img {
     aspect-ratio: 1.5;
-    border-radius: var(--radius-control);
   }
 
   .photo-menu .menu-caption {
@@ -535,7 +594,6 @@ small {
     grid-template-columns: minmax(0, 1fr) auto;
     gap: 0 .5rem;
     padding: 0;
-    font-size: 1rem;
   }
 
   .photo-menu .menu-caption::after {
@@ -554,13 +612,13 @@ small {
 }
 
 @media (max-width:44rem) {
-  body {
-    font-size: 1.03rem;
+  :root {
+    --text-display: clamp(2.4rem,10.5vw,3.2rem);
+    --text-body: 1.0625rem;
   }
 
   h1 {
-    font-size: clamp(1.95rem,7.8vw,2.8rem);
-    max-width: 22ch;
+    letter-spacing: -.02em;
   }
 
   .split {
@@ -612,13 +670,17 @@ small {
     transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease;
   }
 
-  .arrow-link::after, .photo-menu .menu-caption::after {
+  .site-header.over-hero {
+    transition: background-color 220ms ease, color 220ms ease, box-shadow 220ms ease;
+  }
+
+  .arrow-link::after, .dropdown .menu-caption::after {
     transition: transform 180ms cubic-bezier(.16, 1, .3, 1);
   }
 
   .arrow-link:hover::after, .arrow-link:focus-visible::after,
-  .photo-menu a:hover .menu-caption::after,
-  .photo-menu a:focus-visible .menu-caption::after {
+  .dropdown a:hover .menu-caption::after,
+  .dropdown a:focus-visible .menu-caption::after {
     transform: translateX(4px);
   }
 

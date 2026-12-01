@@ -10,7 +10,9 @@
 .hero {
   position: relative;
   isolation: isolate;
-  min-height: clamp(30rem,43vw,41rem);
+  /* The lake photograph fills the first screen on its own, under the clear
+     header; the welcome waits just below it. */
+  min-height: max(24rem, 100svh);
   display: flex;
   align-items: flex-end;
 }
@@ -33,12 +35,34 @@
 
 .hero::after {
   content: '';
-  background: linear-gradient(0deg,rgba(7,19,15,.82),rgba(7,19,15,.40) 28%,transparent 67%);
+  /* Bottom wash for the headline, a lighter top wash for the clear header. */
+  background:
+    linear-gradient(180deg,rgba(7,19,15,.5),rgba(7,19,15,.18) 9rem,transparent 14rem),
+    linear-gradient(0deg,rgba(7,19,15,.82),rgba(7,19,15,.40) 28%,transparent 67%);
   z-index: -1;
 }
 
 .hero-copy {
   padding-block: 2.7rem;
+}
+
+/* The homepage promise is the one display moment on the site. */
+.hero h1 {
+  font-size: clamp(2.6rem,6.2vw,5.5rem);
+  max-width: 17ch;
+}
+
+/* Running text: about 60 characters a line. */
+.intro p, .visits p, .steps p, .campus p, .story p, .last p, .free-time p {
+  max-width: var(--measure);
+}
+
+/* Book on Army Green and dark photo washes reads thin at body size. One step
+   up, more leading and a breath of tracking give it the weight it loses. */
+.arrival p:not(.eyebrow), .visits p, .story p, .free-time p {
+  font-size: var(--text-lead);
+  line-height: 1.58;
+  letter-spacing: .01em;
 }
 
 /* The welcome reads top to bottom: what Timberlake is, then the quote action. */
@@ -49,10 +73,6 @@
   gap: 1.25rem;
 }
 
-.intro p {
-  font-size: clamp(1.12rem,1.55vw,1.35rem);
-  max-width: 60ch;
-}
 
 .visits {
   padding: clamp(3rem,5.5vw,5rem) 0 clamp(3.5rem,6.5vw,6rem);
@@ -153,7 +173,7 @@
 
 .include-list h3 {
   margin: .9rem 0 .25rem;
-  font-size: clamp(1.3rem,1.8vw,1.6rem);
+  font-size: var(--text-title);
 }
 
 #how.slab {
@@ -187,7 +207,11 @@
 }
 
 .steps strong {
-  font-size: 1.2rem;
+  font-size: var(--text-lead);
+}
+
+.steps p {
+  margin-top: .2rem;
 }
 
 @media (max-width: 60rem) {
@@ -198,7 +222,7 @@
   .slab.stay-includes {display: block;}
   .stay-includes h2 {margin-bottom: 1.25rem;}
   .include-list {column-gap: .85rem;}
-  .include-list h3 {font-size: 1.2rem; margin-top: .7rem;}
+  .include-list h3 {margin-top: .7rem;}
   .includes-action {margin-top: 1.5rem;}
 }
 
@@ -276,7 +300,7 @@
   display: flex;
   flex-wrap: wrap;
   gap: .35rem 0;
-  font-size: clamp(1.05rem,1.8vw,1.4rem);
+  font-size: var(--text-lead);
   font-weight: 600;
   margin-bottom: 1rem;
   list-style: none;
@@ -304,6 +328,24 @@
   margin-top: 1rem;
 }
 
+/* The Scripture is the passage's last word, set as a quotation rather than a
+   caption: larger italic, with the reference on its own line. */
+.story blockquote {
+  margin: 2rem 0 1.75rem;
+  font-size: var(--text-item);
+  line-height: 1.35;
+  max-width: 32ch;
+  text-wrap: balance;
+}
+
+.story cite {
+  display: block;
+  margin-top: .75rem;
+  font: 600 var(--text-small)/1.4 var(--body-font);
+  font-style: normal;
+  letter-spacing: .02em;
+}
+
 .final-actions {
   gap: .65rem 1rem;
 }
@@ -325,16 +367,16 @@
 }
 
 @media (max-width:44rem) {
-  .hero {
-    min-height: max(22rem, calc(100svh - 4.05rem));
-  }
-
   .hero picture img {
     object-position: 33% center;
   }
 
   .hero-copy {
     padding-block: 1.65rem;
+  }
+
+  .hero h1 {
+    font-size: var(--text-display);
   }
 
   .intro {

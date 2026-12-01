@@ -2,8 +2,9 @@
 import ActionLink from './ActionLink.astro';
 import { campusPhoto } from '../data/campus-photos';
 import { menu, call, quote } from '../data/navigation';
+const overHero = Astro.url.pathname === '/';
 ---
-<header class="site-header">
+<header class:list={['site-header', { 'over-hero': overHero }]}>
   <div class="wrap head-row">
     <a class="wordmark" href="/" aria-label="Timberlake home">Timberlake</a>
     <button class="mobile-menu" aria-expanded="false" aria-controls="main-nav" aria-label="Menu">
@@ -35,6 +36,16 @@ import { menu, call, quote } from '../data/navigation';
     <ActionLink class="head-quote" href={quote.href}>{quote.title}</ActionLink>
   </div>
 </header>
+{overHero && <script is:inline>
+  /* Runs before first paint so the header never flashes white over the photo.
+     Without JavaScript the header simply stays white. */
+  (() => {
+    const header = document.currentScript.previousElementSibling;
+    const update = () => header.classList.toggle('at-top', scrollY < 8);
+    update();
+    addEventListener('scroll', update, { passive: true });
+  })();
+</script>}
 
 <script>
   const toggle = document.querySelector<HTMLButtonElement>('.mobile-menu')!;
