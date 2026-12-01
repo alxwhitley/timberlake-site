@@ -2,10 +2,15 @@
 
 ## Now
 
-- **Current Priority:** Work through the remaining homepage critique fixes while the launch content and functionality gaps (rates, capacity, contact delivery, Dutton photo rights) wait on answers.
-- **Next Action:** Run `/impeccable typeset` on the homepage (larger H1, mobile H1 smaller than H2, lines near 60 characters), then optimize, bolder and polish. Still confirm rates, sleeping capacity, contact delivery, Dutton web license and student photo releases, and which legacy forms, missions, sponsors and galleries to retain. Hold pushes and deployment.
+- **Current Priority:** Finish the homepage critique fixes (optimize, bolder, polish) while launch content gaps wait on the client: rates, sleeping capacity, contact delivery, and photo rights from Dutton and Pitstop.
+- **Next Action:** Run `/impeccable optimize` on the homepage. In parallel, send the Pitstop originals request (`content-inbox/pitstop-originals-request/`) and ask the client to confirm photo licenses, student releases, the Barracks name for `cabins-row`, and which building the hotel-style room (Drive #68) is.
 
 ## Recent
+
+### [Tuesday Dec 1, 2026 · 3:54 PM] — Code
+- **Did:** Landed the homepage typeset pass (type tokens, 46ch measure, Scripture quote), a full-screen hero with a clear header that turns white on scroll, unified dropdown menus that close on mouse leave, removed the closing Call button, then reviewed Pitstop's Drive and placed five photos (homepage cards, Day Events, Contact, Activities, Retreats). Commits `383aed8`, `fbfe3fe`, `14f9d75`, pushed and live at timberlake.vercel.app (WORK).
+- **Decided:** Client photo originals live in the proudlysites.com Drive at `Proudly Sites/Clients/Timberlake/Photos/` (148 files uploaded); the repo keeps only web copies and `assets.md` records provenance.
+- **Blocked:** Photo licenses and student releases (Dutton, Pitstop), Pitstop raw originals for five text-covered posts, laser tag and founders photos.
 
 ### [Tue Dec 1, 2026 · 2:30 PM] — Code
 - **Did:** Ran an Impeccable critique of the homepage on Fable (25/36, three P1 and two P2 issues, snapshot in `.impeccable/critique/`) and landed the approved layout pass: ruled visit cards with the name above the photo, "What's included" as four tall 3:4 photos, stacked welcome band, varied section spacing and 4 px photo corners site-wide. Committed as `cae9767` on main, not pushed (WORK).
@@ -25,8 +30,3 @@
 - **Did:** Prepared canonical, social and Organization metadata, sitemap, preview indexing protection and redirects covering 38 old sitemap URLs. Verified production and preview builds locally (WORK).
 - **Decided:** Used the existing www domain as the provisional production origin. Legacy event and archive URLs lead to the closest remaining sections.
 - **Files:** `astro.config.mjs`, `vercel.json`, `src/layouts/Layout.astro`, `src/pages/sitemap.xml.ts`, `src/pages/robots.txt.ts`, `public/admin/index.html`, `seo.md` and `plan.md`.
-
-### [Sat Nov 21, 2026 · 2:10 PM] — Code
-- **Did:** Audited 15 routes at five widths and fixed homepage animation overflow, mobile footer targets and invalid quote handoff. Build and navigation checks passed (WORK).
-- **Decided:** Existing agreement discrepancies and email-draft contact delivery remain release review items.
-- **Files:** `src/styles/home.css`, `src/styles/global.css`, `src/components/Estimate.astro` and `plan.md`.

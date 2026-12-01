@@ -34,3 +34,6 @@ pnpm-debug.log*
 
 # per-machine, per-session hook cache (absolute paths, session IDs)
 .impeccable/hook.cache.json
+
+# full-size Pitstop posts staged for the originals request (copies live in the Proudly Drive)
+/content-inbox/pitstop-originals-request/*.png

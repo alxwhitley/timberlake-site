@@ -25,7 +25,8 @@ git repo and does not inherit parent project rules automatically.
 ## Repo
 
 - GitHub: `alxwhitley/timberlake-site` (public, Hobby tier)
-- Vercel: linked this session; see `plan.md` for the preview URL.
+- Vercel preview: https://timberlake.vercel.app (pushes to main deploy here; per-deploy URLs sit behind a Vercel login).
+- Photo originals: Proudly Google Drive (alex@proudlysites.com), `Proudly Sites/Clients/Timberlake/Photos/`. See `assets.md`.
 
 ## Open / blocked
 
