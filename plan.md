@@ -2,10 +2,15 @@
 
 ## Now
 
-- **Current Priority:** Resolve launch content and functionality gaps from the original-site comparison, now including photo rights for the Dutton set.
-- **Next Action:** Confirm current rates, sleeping capacity, contact delivery, Dutton web license and student photo releases, and which legacy forms, missions, sponsors and galleries to retain. Hold pushes and deployment.
+- **Current Priority:** Work through the remaining homepage critique fixes while the launch content and functionality gaps (rates, capacity, contact delivery, Dutton photo rights) wait on answers.
+- **Next Action:** Run `/impeccable typeset` on the homepage (larger H1, mobile H1 smaller than H2, lines near 60 characters), then optimize, bolder and polish. Still confirm rates, sleeping capacity, contact delivery, Dutton web license and student photo releases, and which legacy forms, missions, sponsors and galleries to retain. Hold pushes and deployment.
 
 ## Recent
+
+### [Tue Dec 1, 2026 · 2:30 PM] — Code
+- **Did:** Ran an Impeccable critique of the homepage on Fable (25/36, three P1 and two P2 issues, snapshot in `.impeccable/critique/`) and landed the approved layout pass: ruled visit cards with the name above the photo, "What's included" as four tall 3:4 photos, stacked welcome band, varied section spacing and 4 px photo corners site-wide. Committed as `cae9767` on main, not pushed (WORK).
+- **Decided:** Fix order is layout, typeset, optimize, bolder, polish. Photo corners are 4 px and "What's included" keeps large photos; Alex rejected small thumbnails in a ruled list. DESIGN.md records both.
+- **Blocked:** The "A meeting space" photo (`group-gathering.webp`, 640 px) is too small for the tall crop and repeats the Day Events card. Choosing replacements waits on the Dutton license. Inner pages were not checked with the new photo corners.
 
 ### [Tue Dec 1, 2026 · 11:11 AM] — Code
 - **Did:** Downloaded and cataloged 115 Dutton Film + Photo images, placed 13 on Field Trips, Activities, Meals, Lodging and the homepage activity list, rebuilt homepage "What's included" as photo tiles and made the free time section a full-width canoe photo with shorter copy. Committed as `c21f331` on main, not pushed (WORK).
@@ -25,7 +30,3 @@
 - **Did:** Audited 15 routes at five widths and fixed homepage animation overflow, mobile footer targets and invalid quote handoff. Build and navigation checks passed (WORK).
 - **Decided:** Existing agreement discrepancies and email-draft contact delivery remain release review items.
 - **Files:** `src/styles/home.css`, `src/styles/global.css`, `src/components/Estimate.astro` and `plan.md`.
-
-### [Sat Nov 21, 2026 · 2:08 PM] — Code
-- **Did:** Added a gentle lake opening and brief menu, button and arrow feedback, with reduced-motion support. Verified desktop, mobile and build (WORK).
-- **Files:** `src/styles/home.css` animates the lake. `src/styles/global.css` supplies interaction feedback. `plan.md` records review.
