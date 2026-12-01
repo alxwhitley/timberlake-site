@@ -188,7 +188,7 @@ Source: Pic-Time gallery "Timberlake Ministries" by Dutton Film + Photo (dated 2
 |---|---|---|
 | `field-trip-group.webp` | fall DSCF0283 | Field Trips hero |
 | `tower-harnesses.webp` | fall DSCF0271 | Field Trips → Try the adventure course |
-| `hero-canoes.webp` / `hero-canoes-mobile.webp` | summer DSCF0197 (cropped so the canoe clears the headline) | Homepage hero (2026-12-01). This photo is used only here. The desktop crop is 1240px wide and soft on large screens, so swap in the High-Res file before launch. |
+| `hero-canoes.webp` / `hero-canoes-mobile.webp` | summer DSCF0197 (cropped with the canoe centered above the headline) | Homepage hero (2026-12-01). This photo is used only here. The desktop crop is 1140px wide and soft on large screens, so swap in the High-Res file before launch. |
 | `canoes-lifejackets.webp` | summer DSCF0202 (landscape crop of a portrait) | Activities → Lake |
 | `adventure-course.webp` | fall DSCF0487 | Activities → Adventure course |
 | `field-games.webp` | summer DSCF0193 | Activities → Team building and group games |

@@ -30,7 +30,7 @@
 }
 
 .hero picture img {
-  object-position: 50% 45%;
+  object-position: 50% 50%;
 }
 
 .hero::after {
@@ -229,7 +229,7 @@
 .free-time {
   position: relative;
   display: flex;
-  align-items: center;
+  align-items: flex-end;
   min-height: clamp(30rem,48vw,42rem);
   color: white;
   overflow: hidden;
@@ -247,12 +247,14 @@
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(90deg,rgba(8,27,19,.82),rgba(8,27,19,.55) 42%,rgba(8,27,19,0) 75%);
+  /* Bottom wash, same direction as the hero, so the text sits on the dark band. */
+  background: linear-gradient(0deg,rgba(8,27,19,.9),rgba(8,27,19,.62) 40%,rgba(8,27,19,0) 80%);
 }
 
 .free-time-text {
   position: relative;
   z-index: 1;
+  padding-block: 3rem clamp(2.5rem,5vw,4rem);
 }
 
 .free-time h2 {
