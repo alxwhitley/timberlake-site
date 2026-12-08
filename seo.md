@@ -82,3 +82,4 @@ Appended by the recurring pass (`~/websites/_system/seo/monitoring.md`), one lin
 - The published overnight online form and PDF disagree on rate. The approved discovery and agreement also disagree on sleeping capacity. Resolve both before indexing.
 - Search Console property, sitemap submission, Decap login, Vercel host routing and production crawl checks need the authorized release environment. Contact submissions currently prepare an email draft. The local contact form requires a permanent delivery decision.
 - The technical status table above records the pre-work baseline.
+- 2026-12-08: every `*.vercel.app` host sends `X-Robots-Tag: noindex, nofollow` (`vercel.json`), because the preview runs as Vercel production. The real domain is unaffected; check it has no such header at cutover.
