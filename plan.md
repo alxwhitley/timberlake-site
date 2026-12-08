@@ -7,10 +7,10 @@
 
 ## Recent
 
-### [Tuesday Dec 8, 2026 · 11:53 AM] — Code
-- **Did:** Built the quote form on `/rates` (dates, hotel rooms, activities, estimate) and moved `/contact` to Web3Forms sending; 5 tests pass, build passes, one real test request accepted by Web3Forms (Alex confirmed it arrived), key added to Vercel, committed and pushed (WORK).
-- **Decided:** Web3Forms; spec and plan are in `docs/superpowers/`.
-- **Blocked:** Office key before launch. Agreement says 336 beds, site says 400+. Still open from Nov 23: `/rental-agreement` redirect and Timber Treats payment link. Photo licenses and releases (Dutton, Pitstop) unchanged.
+### [Tuesday Dec 8, 2026 · 12:30 PM] — Code
+- **Did:** Shipped the quote form and contact sending (Web3Forms, one real test received), noindex on vercel.app, two choices at most in closing sections, and hand-drawn marks on all 15 pages; pushed through `c5a5381` and live (WORK).
+- **Decided:** Web3Forms; a section offers two actions at most; every page carries one or two marks (rules in `DESIGN.md`).
+- **Blocked:** Office form key before launch. Agreement says 336 beds, site says 400+. Still open from Nov 23: `/rental-agreement` redirect and Timber Treats payment link. Photo licenses and releases (Dutton, Pitstop).
 
 ### [Monday Dec 7, 2026 · 5:55 PM] — Client answer (logged by Grok Bot)
 - **Erin's answer (email Dec 7, 10:48 AM ET, reply to Alex's Dec 3 "A few questions about Timberlake lodging and rates"), for the quote form:**
