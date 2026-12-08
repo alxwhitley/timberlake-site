@@ -197,11 +197,12 @@ Source: Pic-Time gallery "Timberlake Ministries" by Dutton Film + Photo (dated 2
 | `dining-hall-supper.webp` | summer DSCF0164 (cropped to landscape) | Lodging → Dining Hall |
 | `cabins-row.webp` | summer DSCF0172 | Lodging hero (building not identified; alt text stays generic) |
 | `bunk-room-large.webp` | summer DSCF0177 | Lodging → Cabins (building not identified; alt text stays generic) |
+| `rock-wall.webp` | fall DSCF0273 (cropped to landscape) | Homepage activity list → Rock wall (replaced the 320px `climbing-wall` there 2026-12-08; inner pages still use the old file) |
 | `zipline.webp` | fall DSCF0278 (cropped to landscape) | Homepage activity list → Zipline. Single sloped cable with a pulley trolley, so the ID is solid. |
 | `vomit-comet.webp` | fall DSCF0287 (cropped to landscape) | Homepage activity list → Vomit comet. A giant swing: two cables meet overhead, staff haul the pull rope in DSCF0289, and the Activities copy calls the Vomit Comet a swing. |
 | `free-time-ropes.webp` | fall DSCF0495 | Homepage → "Don't plan a weekend of free time" full-width background (replaced the canoes 2026-12-01). Web-size original is 1600px wide; swap in the High-Res file before launch. |
 
-Not placed yet: F0285 and F0294 (no matching field-trip slot), F0273 rock wall (could replace the small `climbing-wall.webp`).
+Not placed yet: F0285 and F0294 (no matching field-trip slot), none of the rock wall shots (F0273 is now placed).
 
 **Laser tag:** still no photo. Not in the Dutton set and not on the old site. Ask the client for one; the row stays text-only until then. The homepage, Retreats, Day Events and the photo menu still use the earlier ministry photos.
 
@@ -221,7 +222,7 @@ plus releases for the students in `field-trip-tower-stairs` and the kids in `can
 | `cabin-porch-gathering.webp` | 15 (cropped to 1.65) | Day Events hero; homepage Day Events card; Day Events in the nav menu (replaces the 640px `group-gathering`) |
 | `meeting-hall.webp` | 121 (cropped to 3:4) | Homepage "What an overnight stay includes" → A meeting space. Building not identified; alt text stays generic |
 | `entrance-drive.webp` | 117 (cropped to 1.8) | Contact hero (focal point on the sign) |
-| `canoes-green.webp` | 62 (social-size 1080px, cropped) | Activities hero; Retreats → "The run of the campus"; Activities in the nav menu (replaces the 640px `lake-canoes`). Ask Pitstop for the original before launch; 1080px is soft on wide screens |
+| `canoes-green.webp` | 62 (social-size 1080px, cropped) | Homepage activity list → Canoes (2026-12-08); Activities hero; Retreats → "The run of the campus"; Activities in the nav menu (replaces the 640px `lake-canoes`). Ask Pitstop for the original before launch; 1080px is soft on wide screens |
 
 Considered and left out: #99–101 Tree House (confirmed by the "Treehouse Upper Deck" sign
 in #100, but portrait shots lose too much in the wide Lodging frame; the current photo

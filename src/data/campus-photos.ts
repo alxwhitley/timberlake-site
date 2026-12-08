@@ -53,3 +53,10 @@ export function campusPhoto(key: string) {
   if (!image || !alt) throw new Error(`Missing campus photo or description: ${key}`);
   return { src: image.src, width: image.width, height: image.height, alt };
 }
+
+/** The imported file itself, for components that build responsive sizes. */
+export function campusImage(key: string) {
+  const image = photos.get(key);
+  if (!image) throw new Error(`Missing campus photo: ${key}`);
+  return image;
+}

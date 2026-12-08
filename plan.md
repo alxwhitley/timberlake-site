@@ -2,10 +2,15 @@
 
 ## Now
 
-- **Current Priority:** Homepage fixes (optimize, bolder, polish) while client answers and photo rights are pending.
-- **Next Action:** Run `/impeccable optimize` on the homepage. Ask Erin whether the campus sleeps 336 or 400+, to confirm the 25 minimum and $10 team building, and swap in a Web3Forms key for the office email before launch.
+- **Current Priority:** Check the homepage premium pass on the preview while client answers and photo rights are pending.
+- **Next Action:** Re-run `/impeccable critique` on the homepage. Get a logo file for the favicon (none exists) and a larger hero original. Ask Erin whether the campus sleeps 336 or 400+, to confirm the 25 minimum and $10 team building, and swap in a Web3Forms key for the office email before launch.
 
 ## Recent
+
+### [Tuesday Dec 8, 2026 · 12:55 PM] — Code
+- **Did:** Homepage optimize pass (responsive image sizes on the page and menu, sharper rock wall and canoe photos, body font preload; body images 2.2 MB to 0.9 MB on phone, 2.5 MB to 2.0 MB on desktop). Then a polish pass: one arrow link style, orange kept for Get a Quote, clickable visit cards, a visible chosen state and focus ring in the activity list, 44 px touch targets. Committed and pushed to the preview (WORK).
+- **Decided:** No meal clock (built in the bolder pass, then removed): Alex prefers the open space under "How a stay works" so the eye rests on the steps. Green closing, big campus numbers and green footer were not picked.
+- **Blocked:** Hero is still soft on large and retina screens (source is 1800 px, phone crop 700 px); needs a larger original.
 
 ### [Tuesday Dec 8, 2026 · 12:30 PM] — Code
 - **Did:** Shipped the quote form and contact sending (Web3Forms, one real test received), noindex on vercel.app, two choices at most in closing sections, and hand-drawn marks on all 15 pages; pushed through `c5a5381` and live (WORK).
@@ -31,7 +36,3 @@
 - **Decided:** Client photo originals live in the proudlysites.com Drive at `Proudly Sites/Clients/Timberlake/Photos/` (148 files uploaded); the repo keeps only web copies and `assets.md` records provenance.
 - **Blocked:** Photo licenses and student releases (Dutton, Pitstop), Pitstop raw originals for five text-covered posts, laser tag and founders photos.
 
-### [Tue Dec 1, 2026 · 2:30 PM] — Code
-- **Did:** Ran an Impeccable critique of the homepage on Fable (25/36, three P1 and two P2 issues, snapshot in `.impeccable/critique/`) and landed the approved layout pass: ruled visit cards with the name above the photo, "What's included" as four tall 3:4 photos, stacked welcome band, varied section spacing and 4 px photo corners site-wide. Committed as `cae9767` on main, not pushed (WORK).
-- **Decided:** Fix order is layout, typeset, optimize, bolder, polish. Photo corners are 4 px and "What's included" keeps large photos; Alex rejected small thumbnails in a ruled list. DESIGN.md records both.
-- **Blocked:** The "A meeting space" photo (`group-gathering.webp`, 640 px) is too small for the tall crop and repeats the Day Events card. Choosing replacements waits on the Dutton license. Inner pages were not checked with the new photo corners.

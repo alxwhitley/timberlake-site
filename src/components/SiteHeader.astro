@@ -1,6 +1,7 @@
 ---
+import { Image } from 'astro:assets';
 import ActionLink from './ActionLink.astro';
-import { campusPhoto } from '../data/campus-photos';
+import { campusImage } from '../data/campus-photos';
 import { menu, call, quote } from '../data/navigation';
 const overHero = Astro.url.pathname === '/';
 ---
@@ -21,7 +22,7 @@ const overHero = Astro.url.pathname === '/';
             aria-labelledby={'menu-title' + item.href.replace('/', '-')}
             aria-describedby={'menuDescription' in item ? 'menu-description' + item.href.replace('/', '-') : undefined}
             aria-current={Astro.url.pathname.replace(/\/$/, '') === item.href ? 'page' : undefined}>
-            {'photo' in item && <img {...{ ...campusPhoto(item.photo), alt: '' }} data-photo={item.photo} loading="lazy" decoding="async" />}
+            {'photo' in item && <Image src={campusImage(item.photo)} alt="" widths={[160, 320, 480, 640].filter(w => w <= campusImage(item.photo).width)} sizes="(max-width: 64rem) 6rem, 20vw" data-photo={item.photo} />}
             <span class="menu-caption">
               <span id={'menu-title' + item.href.replace('/', '-')}>{item.title}</span>
               {'menuDescription' in item && <small class="menu-description" id={'menu-description' + item.href.replace('/', '-')}>{item.menuDescription}</small>}

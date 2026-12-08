@@ -1,10 +1,11 @@
 ---
 import type { ImageMetadata } from 'astro';
+import { Image } from 'astro:assets';
 import ropes from '../assets/home/activities/ropes-course.webp';
-import wall from '../assets/home/climbing-wall.webp';
+import wall from '../assets/dutton/rock-wall.webp';
 import games from '../assets/home/activities/group-games.webp';
 import pool from '../assets/home/activities/pool.webp';
-import lake from '../assets/home/lake-canoes.webp';
+import lake from '../assets/pitstop/canoes-green.webp';
 import gym from '../assets/home/activities/gym.webp';
 import arcade from '../assets/home/activities/arcade.webp';
 import playground from '../assets/home/activities/playground.webp';
@@ -18,14 +19,14 @@ const groups: { title: string; items: Activity[] }[] = [
   { title: 'Run by our staff', items: [
     { label: 'High and low ropes course', image: ropes, alt: 'Suspended steps, ropes and netting stretch between tall wooden poles.' },
     { label: 'Zipline', image: zipline, alt: 'A camper in a red helmet rides the zipline through the pines.' },
-    { label: 'Rock wall', image: wall, alt: 'A helmeted climber reaches for a hold on the wooden wall.' },
+    { label: 'Rock wall', image: wall, alt: 'A camper in a red helmet climbs the wooden rock wall.' },
     { label: 'Vomit comet', image: swing, alt: 'A smiling camper in a helmet and harness swings on the Vomit Comet.' },
     { label: 'Team building and group games', image: games, alt: 'Campers running together during a game on the field.' },
     { label: 'Laser tag' },
     { label: 'Saltwater pool (with lifeguard)', image: pool, alt: 'A group playing ball in the outdoor pool.' },
   ] },
   { title: 'On your own', items: [
-    { label: 'Canoes, kayaks, and fishing on the lake', image: lake, alt: 'Campers paddling canoes along the wooded shore.' },
+    { label: 'Canoes, kayaks, and fishing on the lake', image: lake, alt: 'Kids in life jackets paddle two green canoes on the lake.' },
     { label: 'Gymnasium', image: gym, alt: 'Basketball hoops at either end of the indoor court.' },
     { label: 'Arcade', image: arcade, alt: 'Game tables and arcade cabinets in the recreation room.' },
     { label: 'Playground, volleyball, and gaga ball', image: playground, alt: 'Wooden playground towers connected by a bridge beside a yellow slide.' },
@@ -42,21 +43,21 @@ const photos = groups.flatMap(group => group.items).filter(item => item.image);
         <h3>{group.title}</h3>
         <ul>{group.items.map(item => <li>{item.image ? <>
           <button type="button" class="pick" data-photo={photos.indexOf(item)} aria-pressed={item === photos[0]}>
-            {item.label}<span aria-hidden="true">→</span>
+            {item.label}<span class="go" aria-hidden="true"></span>
           </button>
           <details name="campus-photo">
             <summary>{item.label}</summary>
-            <img src={item.image.src} width={item.image.width} height={item.image.height} alt={item.alt} loading="lazy" />
+            <Image src={item.image} alt={item.alt!} widths={[400, 640, 800, 960].filter(w => w <= item.image!.width)} sizes="92vw" />
           </details>
         </> : <span class="plain">{item.label}</span>}</li>)}</ul>
       </div>)}
     </div>
     <div class="stage">{photos.map((item,i) => <figure hidden={i !== 0}>
-      <img src={item.image!.src} width={item.image!.width} height={item.image!.height} alt={item.alt} loading="lazy" />
+      <Image src={item.image!} alt={item.alt!} widths={[640, 800, 960, 1280].filter(w => w <= item.image!.width)} sizes="(min-width: 48rem) 55vw, 92vw" />
       <figcaption>{item.label}</figcaption>
     </figure>)}</div>
   </div>
-  <a href={Astro.props.href}>See all activities</a>
+  <a class="arrow-link" href={Astro.props.href}>See all activities</a>
 </section>
 
 <style>
@@ -68,15 +69,20 @@ const photos = groups.flatMap(group => group.items).filter(item => item.image);
   .plain, summary, .pick { padding: .6rem .7rem; line-height: 1.35; font-size: var(--text-body); }
   .plain { display: block; }
   .pick, .stage { display: none; }
-  summary { justify-content: space-between; color: var(--green); }
+  summary { justify-content: space-between; min-height: 44px; color: var(--green); }
   details[open] summary { color: var(--navy); }
   details img { width: 100%; height: auto; max-height: 24rem; border-radius: var(--radius-photo); margin: .25rem 0 .85rem; }
   @media(min-width:48rem) {
     .explorer[data-ready] { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.2fr); gap: clamp(2rem, 5vw, 5rem); align-items: start; }
     [data-ready] details { display: none; }
     [data-ready] .pick { display: flex; align-items: center; justify-content: space-between; gap: .75rem; min-height: 44px; width: 100%; text-align: left; background: none; border: 0; color: var(--green); }
-    .pick span { font-family: system-ui, sans-serif; font-weight: 400; }
-    [data-ready] .pick.is-preview { background: var(--green); color: white; border-radius: 6px; }
+    [data-ready] .pick { border-radius: var(--radius-control); }
+    .pick .go { width: 1em; height: 1em; flex: none; background: currentColor; clip-path: polygon(0 45%,77% 45%,49% 17%,57% 10%,97% 50%,57% 90%,49% 83%,77% 55%,0 55%); }
+    /* The chosen row keeps a quiet tint while another row is being previewed. */
+    [data-ready] .pick[aria-pressed="true"] { background: color-mix(in srgb, var(--green) 11%, white); }
+    [data-ready] .pick.is-preview { background: var(--green); color: white; }
+    /* White text on the filled row would otherwise give a white focus ring. */
+    [data-ready] .pick:focus-visible { outline-color: var(--green); outline-offset: 2px; }
     [data-ready] .stage { display: block; position: sticky; top: 1rem; }
     figure { margin: 0; }
     figure img { width: 100%; height: clamp(17rem, min(35vw, 66vh), 34rem); border-radius: var(--radius-photo); }

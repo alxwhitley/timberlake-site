@@ -1,4 +1,5 @@
 ---
+import { Image, getImage } from 'astro:assets';
 import Layout from '../layouts/Layout.astro';
 import ActionLink from '../components/ActionLink.astro';
 import { pages, call, quote } from '../data/navigation';
@@ -37,11 +38,17 @@ const steps = [
   ['Our staff run the high-risk activities.', 'A lifeguard at the pool, trained staff on the ropes course and zipline, and staff-led team building and laser tag when you schedule them.'],
 ];
 
+// Phones get a portrait crop of the lake, wider screens the landscape frame.
+const heroWide = await getImage({ src: lake, widths: [960, 1400, 1800], format: 'webp' });
+const heroTall = await getImage({ src: lakeSmall, widths: [480, 700], format: 'webp' });
 ---
 <Layout title="Timberlake | Christian Camp & Retreat Center in Millport, Alabama" description="Retreats, camps, day events, and school field trips on 420 wooded acres in Millport, AL. Lodging for 400+, three meals a day, and a staff-run ropes course and zipline. Get a quote.">
   <section class="arrival" aria-labelledby="welcome">
     <div class="hero">
-      <picture><source media="(max-width: 700px)" srcset={lakeSmall.src} /><img src={lake.src} alt="Trees reflected in Timberlake’s lake beside the pavilion and dock." width={lake.width} height={lake.height} fetchpriority="high" /></picture>
+      <picture>
+        <source media="(max-width: 700px)" srcset={heroTall.srcSet.attribute} sizes="100vw" />
+        <img src={heroWide.src} srcset={heroWide.srcSet.attribute} sizes="100vw" alt="Trees reflected in Timberlake’s lake beside the pavilion and dock." width={lake.width} height={lake.height} fetchpriority="high" />
+      </picture>
       <div class="wrap hero-copy">
         <p class="eyebrow">Christian camp &amp; retreat center · Millport, Alabama</p>
         <h1 id="welcome">Be with your group. We’ll handle the rest.</h1>
@@ -56,37 +63,37 @@ const steps = [
     <div class="wrap"><h2 id="visit-title">What are you <span class="mark-line">planning?</span></h2>
       <div class="visit-grid">{visits.map(visit => <article>
         <h3>{visit.title}</h3>
-        <img src={visit.photo.src} alt={visit.alt} width={visit.photo.width} height={visit.photo.height} loading="lazy" />
+        <Image src={visit.photo} alt={visit.alt} widths={[400, 640, 840, 1200]} sizes="(max-width: 44rem) 92vw, 31vw" />
         <p>{visit.text}</p><ActionLink variant="arrow" href={visit.href}>{visit.link}</ActionLink>
       </article>)}</div>
     </div>
   </section>
   <section class="wrap slab stay-includes" aria-labelledby="included-title"><h2 id="included-title">What an overnight stay includes</h2>
     <ul class="include-list" role="list">{included.map(item => <li>
-      <img src={item.photo.src} width={item.photo.width} height={item.photo.height} alt={item.alt} loading="lazy" />
+      <Image src={item.photo} alt={item.alt} widths={[400, 600, 800, 1050, 1400]} sizes={item.photo.width > item.photo.height ? '(max-width: 60rem) 92vw, 44vw' : '(max-width: 60rem) 46vw, 22vw'} />
       <h3>{item.title}</h3><p>{item.text}</p>
     </li>)}</ul>
-    <ActionLink class="includes-action" href={pages.rates.href}>See rates</ActionLink>
+    <ActionLink variant="arrow" class="includes-action" href={pages.rates.href}>See rates</ActionLink>
   </section>
   <section class="wrap slab split" id="how"><h2>How a stay works</h2><div>
     <ol class="steps">{steps.map(([title,text],i) => <li id={i === 1 ? 'meals' : undefined}><strong>{title}</strong><p>{text}</p></li>)}</ol>
-    <a href={pages.guide.href}>Read the Group Leader Guide</a>
+    <ActionLink variant="arrow" href={pages.guide.href}>Read the Group Leader Guide</ActionLink>
   </div></section>
   <ActivityExplorer href={pages.activities.href} />
   <section class="free-time" aria-labelledby="free-time-title">
-    <img src={freeTime.src} width={freeTime.width} height={freeTime.height} alt="" loading="lazy" />
+    <Image src={freeTime} alt="" widths={[640, 960, 1280, 1600]} sizes="100vw" />
     <div class="wrap free-time-text"><h2 id="free-time-title">Don't plan a weekend of free time.</h2>
-      <p>The retreats that stick are the ones where the whole group does something together, adults included. Book team building or a morning on the ropes course, and send everyone home with a story.</p><a href={pages.activities.href}>Add team building to your stay</a></div>
+      <p>The retreats that stick are the ones where the whole group does something together, adults included. Book team building or a morning on the ropes course, and send everyone home with a story.</p><ActionLink variant="arrow" href={pages.activities.href}>Add team building to your stay</ActionLink></div>
   </section>
   <section class="wrap slab campus"><h2>420 acres of pines and a 50-acre lake</h2>
-    <div class="gallery">{([[cabin,'A Timberlake cabin beneath the trees at dusk.'],[bunks,'Wooden bunks lining a cabin room.'],[hall,'The dining hall set with tables and chairs.']] as const).map(([img, alt]) => <img src={img.src} width={img.width} height={img.height} alt={alt} loading="lazy" />)}</div>
+    <div class="gallery">{([[cabin,'A Timberlake cabin beneath the trees at dusk.'],[bunks,'Wooden bunks lining a cabin room.'],[hall,'The dining hall set with tables and chairs.']] as const).map(([img, alt], i) => <Image src={img} alt={alt} widths={[400, 640, 800, 1200].filter(w => w <= img.width)} sizes={i === 0 ? '(max-width: 44rem) 92vw, 56vw' : '(max-width: 44rem) 60vw, 36vw'} />)}</div>
     <ul class="stats">{['400+ beds','420 acres','50-acre lake','12 cabins'].map(item => <li>{item}</li>)}</ul>
     <p>Cabins for the classic camp feel. A Retreat Center that sleeps 80 under one roof. Hotel-style rooms for your leaders and speaker. Meeting spaces from a small room up to the dining hall.</p>
-    <div class="actions"><a href={pages.lodging.href}>See lodging &amp; meeting spaces</a><ActionLink variant="arrow" href={pages.contact.href}>Want to see it first? Schedule a tour</ActionLink></div>
+    <div class="actions"><ActionLink variant="arrow" href={pages.lodging.href}>See lodging &amp; meeting spaces</ActionLink><ActionLink variant="arrow" href={pages.contact.href}>Want to see it first? Schedule a tour</ActionLink></div>
   </section>
   <section class="story"><div class="wrap story-inner"><h2>Started for the youth group of <span class="mark-circle">fifteen</span>.</h2>
     <p>Jeremy and Erin Burns were youth leaders before they bought this land in 2002. They wanted a place where a small church with 10 or 20 kids could plan a real retreat and feel welcome. Timberlake sleeps over 400 now, and it hosts big groups and several groups at once. The small church is still a group we're glad to see.</p>
-    <blockquote>“Now to him who is able to do far more abundantly than all that we ask or think…” <cite>— Ephesians 3:20</cite></blockquote><a href={pages.story.href}>Our story</a>
+    <blockquote>“Now to him who is able to do far more abundantly than all that we ask or think…” <cite>— Ephesians 3:20</cite></blockquote><ActionLink variant="arrow" href={pages.story.href}>Our story</ActionLink>
   </div></section>
   <HomeTestimonies entries={homeCopy.testimonies} />
   <section class="wrap slab last" id="contact-options"><h2>Tell us about your group.</h2><p>Pick your dates and group size and get a quote. Rather talk it through? Call the office at <a href={call.href}>(205) 662-8798</a>.</p>

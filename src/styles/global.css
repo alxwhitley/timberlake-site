@@ -690,6 +690,21 @@ small {
   address {
     flex-direction: column;
   }
+
+  address a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+  }
+}
+
+/* Tablets are touch too: footer links keep a full-height target there. */
+@media (pointer: coarse) {
+  .foot-grid a, address a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+  }
 }
 
 @media (max-width:23rem) {
