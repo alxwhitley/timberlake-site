@@ -16,16 +16,21 @@ actions:
   variant: arrow
 inquiry:
   heading: Write to the office
-  intro: Choose a subject and include your dates or preferred tour time. This opens a draft in your email app for
-    you to review and send.
+  intro: Choose a subject and include your dates or preferred tour time. The office will write back.
   topicLabel: Subject
   topics:
   - Campus tour
   - Group quote
   - General question
   nameLabel: Your name
+  emailLabel: Email
   messageLabel: Message
-  button: Open email draft
+  button: Send message
+  sending: Sending…
+  sent: Your message is on its way. The office will be in touch.
+  failed: Your message didn’t send. Call (205) 662-8798, or
+  failedLink: email it to us.
+  unavailable: To reach the office, call (205) 662-8798 or email
   fallback: Use Timberlake’s existing web form
   formUrl: https://www.timberlakeministries.org/contact#contact_form_124718
   email: officetimberlake@gmail.com

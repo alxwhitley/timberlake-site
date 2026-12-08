@@ -1,49 +1,73 @@
 ---
 interface Props {
-  heading:string; intro:string; topicLabel:string; topics:string[]; nameLabel:string; messageLabel:string;
-  button:string; fallback:string; formUrl:string; email:string;
+  heading:string; intro:string; topicLabel:string; topics:string[]; nameLabel:string; emailLabel:string; messageLabel:string;
+  button:string; sending:string; sent:string; failed:string; failedLink:string; unavailable:string;
+  fallback:string; formUrl:string; email:string;
 }
 const c = Astro.props;
+const key = import.meta.env.PUBLIC_WEB3FORMS_KEY ?? '';
 ---
 <section class="wrap slab writing" id="inquiry">
   <div><h2>{c.heading}</h2><p>{c.intro}</p>
     <p class="fallback"><a href={c.formUrl}>{c.fallback}</a></p>
   </div>
-  <form class="fields" id="office-inquiry" action={'mailto:' + c.email} method="post" enctype="text/plain">
-    <label>{c.topicLabel}<select name="subject">{c.topics.map(topic => <option>{topic}</option>)}</select></label>
+  <noscript><p>{c.unavailable} <a href={'mailto:' + c.email}>{c.email}</a></p></noscript>
+  {key ? <form class="fields" id="office-inquiry" hidden data-key={key} data-copy={JSON.stringify(c)}>
+    <label>{c.topicLabel}<select name="topic">{c.topics.map(topic => <option>{topic}</option>)}</select></label>
     <label>{c.nameLabel}<input name="name" autocomplete="name" required maxlength="120" /></label>
+    <label>{c.emailLabel}<input name="email" type="email" autocomplete="email" required maxlength="160" /></label>
     <label>{c.messageLabel}<textarea name="message" rows="6" required maxlength="1800"></textarea></label>
+    <input type="checkbox" name="botcheck" tabindex="-1" aria-hidden="true" hidden />
     <button class="button" type="submit">{c.button}</button>
-  </form>
+    <p class="problem" role="alert" hidden>{c.failed} <a>{c.failedLink}</a></p>
+  </form> : <p>{c.unavailable} <a href={'mailto:' + c.email}>{c.email}</a></p>}
+  <p class="sent" role="status" tabindex="-1" hidden>{c.sent}</p>
 </section>
 <script>
-  const form = document.querySelector<HTMLFormElement>('#office-inquiry')!;
-  const subject = form.querySelector<HTMLSelectElement>('select')!;
-  const message = form.querySelector<HTMLTextAreaElement>('textarea')!;
+  import { sendForm } from '../lib/send';
+
   // After cutover, the legacy contact link would lead back to this same page.
   const legacyLink = document.querySelector<HTMLAnchorElement>('#inquiry .fallback a');
   if (legacyLink && new URL(legacyLink.href).hostname.replace(/^www\./, '') === location.hostname.replace(/^www\./, '')) {
     legacyLink.hidden = true;
   }
-  const params = new URLSearchParams(location.search);
-  if (params.get('topic') === 'quote') {
-    subject.selectedIndex = 1;
-    const visitNames:Record<string,string> = {retreats:'Retreats & Camps','day-events':'Day Events','field-trips':'School Field Trips'};
-    const name = visitNames[params.get('visit') ?? ''];
-    if (name && typeof name === 'string') {
-      const lines = [name];
-      for (const [key,label] of [['guests','Guests'],['nights','Nights'],['elements','Adventure course elements']]) {
-        const value = params.get(key);
-        if (value && /^\d{1,10}$/.test(value)) lines.push(label + ': ' + value);
+
+  const form = document.querySelector<HTMLFormElement>('#office-inquiry');
+  if (form) {
+    const copy = JSON.parse(form.dataset.copy!);
+    const field = <T extends Element = HTMLInputElement>(name: string) => form.elements.namedItem(name) as unknown as T;
+    const topic = field<HTMLSelectElement>('topic');
+    if (new URLSearchParams(location.search).get('topic') === 'quote') topic.selectedIndex = 1;
+
+    let busy = false;
+    form.addEventListener('submit', async event => {
+      event.preventDefault();
+      if (busy) return;
+      busy = true;
+      const button = form.querySelector<HTMLButtonElement>('button')!;
+      const problem = form.querySelector<HTMLElement>('.problem')!;
+      button.disabled = true;
+      button.textContent = copy.sending;
+      problem.hidden = true;
+
+      const subject = 'Website: ' + topic.value;
+      const name = field('name').value.trim();
+      const message = field<HTMLTextAreaElement>('message').value.trim();
+      const bot = field('botcheck').checked ? { botcheck: 'on' } : {};
+      if (await sendForm(form.dataset.key!, { subject, name, email: field('email').value.trim(), message, ...bot })) {
+        const sent = document.querySelector<HTMLElement>('#inquiry .sent')!;
+        form.hidden = true;
+        sent.hidden = false;
+        sent.focus();
+        return;
       }
-      message.value = lines.join('\n') + '\nPreferred dates: ';
-    }
+      problem.querySelector('a')!.href = `mailto:${copy.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(message + '\n\n' + name)}`;
+      problem.hidden = false;
+      button.disabled = false;
+      button.textContent = copy.button;
+      busy = false;
+    });
+    form.hidden = false;
   }
-  form.addEventListener('submit', event => {
-    event.preventDefault();
-    const name = form.querySelector<HTMLInputElement>('[name=name]')!.value.trim();
-    location.href = form.action + '?subject=' + encodeURIComponent(subject.value) + '&body=' +
-      encodeURIComponent(message.value.trim() + '\n\n' + name);
-  });
 </script>
-<style>.fallback {margin-top:1rem;}</style>
+<style>.fallback {margin-top:1rem;} form[hidden], .sent[hidden] {display:none;} .sent {font-size:var(--text-lead);}</style>
