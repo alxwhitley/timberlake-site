@@ -2,19 +2,15 @@
 
 ## Now
 
-- **Current Priority:** Check the homepage premium pass on the preview while client answers and photo rights are pending.
-- **Next Action:** Re-run `/impeccable critique` on the homepage. Get a logo file for the favicon (none exists) and a larger hero original. Ask Erin whether the campus sleeps 336 or 400+, to confirm the 25 minimum and $10 team building, and swap in a Web3Forms key for the office email before launch.
+- **Current Priority:** Launch readiness: client answers, photo rights and the remaining homepage assets.
+- **Next Action:** Ask Erin whether the campus sleeps 336 or 400+, to confirm the 25 minimum and $10 team building, for a logo file and a larger lake photo, and swap in a Web3Forms key for the office email. Then re-run `/impeccable critique` on the homepage (Fable).
 
 ## Recent
 
-### [Tuesday Dec 8, 2026 · 1:20 PM] — Code
-- **Did:** Motion pass: hand-drawn marks draw in once on scroll (site-wide), 200 ms crossfade in the activity photos, dropdowns fade in from nothing. Reduced motion and no-JavaScript keep marks static; committed and pushed to the preview (WORK).
-- **Decided:** Marks drawing in is the one authored motion; no scroll reveals, parallax, counters or hover zoom (in DESIGN.md).
-
-### [Tuesday Dec 8, 2026 · 12:55 PM] — Code
-- **Did:** Homepage optimize pass (responsive image sizes on the page and menu, sharper rock wall and canoe photos, body font preload; body images 2.2 MB to 0.9 MB on phone, 2.5 MB to 2.0 MB on desktop). Then a polish pass: one arrow link style, orange kept for Get a Quote, clickable visit cards, a visible chosen state and focus ring in the activity list, 44 px touch targets. Committed and pushed to the preview (WORK).
-- **Decided:** No meal clock (built in the bolder pass, then removed): Alex prefers the open space under "How a stay works" so the eye rests on the steps. Green closing, big campus numbers and green footer were not picked.
-- **Blocked:** Hero is still soft on large and retina screens (source is 1800 px, phone crop 700 px); needs a larger original.
+### [Tuesday Dec 8, 2026 · 2:38 PM] — Code
+- **Did:** Homepage premium pass, live on the preview (`8cf9aca`, `ec26f54`): responsive images and two sharper photos (phone body images 2.2 MB to 0.9 MB), one arrow link style with orange only for Get a Quote, clickable visit cards, 44 px touch targets, and hand-drawn marks that draw in on scroll site-wide (WORK).
+- **Decided:** Keep open white space as an eye rest (meal clock built, then removed); marks drawing in is the one authored motion, with no scroll reveals, parallax, counters or hover zoom.
+- **Blocked:** Hero soft on large screens until a larger lake original arrives; no logo file for a favicon.
 
 ### [Tuesday Dec 8, 2026 · 12:30 PM] — Code
 - **Did:** Shipped the quote form and contact sending (Web3Forms, one real test received), noindex on vercel.app, two choices at most in closing sections, and hand-drawn marks on all 15 pages; pushed through `c5a5381` and live (WORK).
