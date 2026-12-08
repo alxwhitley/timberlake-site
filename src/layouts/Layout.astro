@@ -52,5 +52,17 @@ const structuredData = JSON.stringify(organization).replace(/</g, '\\u003c');
     <SiteHeader />
     <main id="main"><slot /></main>
     <SiteFooter />
+    <script is:inline>
+      (() => {
+        const marks = document.querySelectorAll('.mark-line, .mark-circle');
+        if (!marks.length || !('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        const seen = new IntersectionObserver(entries => entries.forEach(entry => {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add('mark-drawn');
+          seen.unobserve(entry.target);
+        }), { rootMargin: '0px 0px -12% 0px' });
+        marks.forEach(mark => { mark.classList.add('mark-waiting'); seen.observe(mark); });
+      })();
+    </script>
   </body>
 </html>

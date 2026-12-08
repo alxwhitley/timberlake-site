@@ -82,6 +82,12 @@ Use a pen or brush mark as a host might mark up a retreat schedule for a visitin
 - A Light Yellow brush highlight sits behind a short phrase in navy. Let the ends feather slightly and keep the letters readable across the swipe.
 - An underline follows a few words with a shallow rise and a tapered return stroke. On green, use Light Yellow below white lettering. Keep ordinary link underlines and keyboard focus indicators distinct.
 
+Each mark draws itself in once, left to right, as it scrolls into view (650 ms, the circle 800 ms; script in `Layout.astro`, styles in `global.css`). That is the site's one authored motion. With reduced motion or without JavaScript the marks are simply there.
+
+## Motion
+
+Keep motion small: the hero photo settles on load, buttons and the header fade their colour, arrows nudge on hover, dropdowns fade and drop 6 px, and the activity photo crossfades over 200 ms. Do not add scroll-reveal sections, parallax, counting numbers or hover zoom (Alex, 2026-12-08).
+
 Anchor each mark to the words or action as the layout wraps. Keep decorative strokes out of the accessibility tree and pointer interactions. The approved text and labels carry the full meaning.
 
 ## Locked homepage

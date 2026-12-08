@@ -7,6 +7,10 @@
 
 ## Recent
 
+### [Tuesday Dec 8, 2026 · 1:20 PM] — Code
+- **Did:** Motion pass: hand-drawn marks draw in once on scroll (site-wide), 200 ms crossfade in the activity photos, dropdowns fade in from nothing. Reduced motion and no-JavaScript keep marks static; committed and pushed to the preview (WORK).
+- **Decided:** Marks drawing in is the one authored motion; no scroll reveals, parallax, counters or hover zoom (in DESIGN.md).
+
 ### [Tuesday Dec 8, 2026 · 12:55 PM] — Code
 - **Did:** Homepage optimize pass (responsive image sizes on the page and menu, sharper rock wall and canoe photos, body font preload; body images 2.2 MB to 0.9 MB on phone, 2.5 MB to 2.0 MB on desktop). Then a polish pass: one arrow link style, orange kept for Get a Quote, clickable visit cards, a visible chosen state and focus ring in the activity list, 44 px touch targets. Committed and pushed to the preview (WORK).
 - **Decided:** No meal clock (built in the bolder pass, then removed): Alex prefers the open space under "How a stay works" so the eye rests on the steps. Green closing, big campus numbers and green footer were not picked.
@@ -30,9 +34,4 @@
 - **Did:** New homepage H1 "Be with your group. We'll handle the rest." and a StoryBrand intro, the free time band now shows the high ropes photo with a bottom fade, and the lake and pavilion hero returned with a portrait phone crop. Red canoes moved to Field Trips, the gym to "The run of the campus" and the life-jacket canoes to Activities Lake. Commits `63da987`, `5625647`, `716f760`, `8e39616`, pushed and live (WORK).
 - **Decided:** Hero rule: the subject must stay whole on a full-height phone screen, so the hero needs a compact, centered subject (red canoes failed). The H1 is settled, no longer provisional.
 - **Blocked:** Dutton High-Res files and license, Our Story and the social share image still reuse the hero photo (left as is, Alex to decide).
-
-### [Tuesday Dec 1, 2026 · 3:54 PM] — Code
-- **Did:** Landed the homepage typeset pass (type tokens, 46ch measure, Scripture quote), a full-screen hero with a clear header that turns white on scroll, unified dropdown menus that close on mouse leave, removed the closing Call button, then reviewed Pitstop's Drive and placed five photos (homepage cards, Day Events, Contact, Activities, Retreats). Commits `383aed8`, `fbfe3fe`, `14f9d75`, pushed and live at timberlake.vercel.app (WORK).
-- **Decided:** Client photo originals live in the proudlysites.com Drive at `Proudly Sites/Clients/Timberlake/Photos/` (148 files uploaded); the repo keeps only web copies and `assets.md` records provenance.
-- **Blocked:** Photo licenses and student releases (Dutton, Pitstop), Pitstop raw originals for five text-covered posts, laser tag and founders photos.
 

@@ -85,8 +85,16 @@ const photos = groups.flatMap(group => group.items).filter(item => item.image);
     [data-ready] .pick:focus-visible { outline-color: var(--green); outline-offset: 2px; }
     [data-ready] .stage { display: block; position: sticky; top: 1rem; }
     figure { margin: 0; }
+    [data-ready] .stage { display: grid; }
+    [data-ready] figure { grid-area: 1 / 1; }
+    figure.leaving figcaption { visibility: hidden; }
+    figure:not(.leaving) { position: relative; z-index: 1; }
     figure img { width: 100%; height: clamp(17rem, min(35vw, 66vh), 34rem); border-radius: var(--radius-photo); }
     figcaption { margin-top: .65rem; font-weight: 600; }
+  }
+  @media (min-width: 48rem) and (prefers-reduced-motion: no-preference) {
+    [data-ready] figure.entering { animation: photo-in 200ms ease-out; }
+    @keyframes photo-in { from { opacity: 0; } }
   }
 </style>
 
@@ -98,8 +106,23 @@ const photos = groups.flatMap(group => group.items).filter(item => item.image);
   let hovered: number | null = null;
   let focused: number | null = null;
 
+  const fade = matchMedia('(prefers-reduced-motion: no-preference)');
+  let shown = 0;
+  let clear: number | undefined;
   function preview(index: number) {
-    figures.forEach((figure, i) => { figure.hidden = i !== index; });
+    if (index !== shown && fade.matches) {
+      window.clearTimeout(clear);
+      figures.forEach(figure => figure.classList.remove('leaving', 'entering'));
+      figures[shown].classList.add('leaving');
+      void figures[index].offsetWidth;
+      figures[index].classList.add('entering');
+      clear = window.setTimeout(() => {
+        figures.forEach(figure => figure.classList.remove('leaving', 'entering'));
+        preview(shown);
+      }, 220);
+    }
+    shown = index;
+    figures.forEach((figure, i) => { figure.hidden = i !== index && !figure.classList.contains('leaving'); });
     buttons.forEach((button, i) => button.classList.toggle('is-preview', i === index));
   }
 
