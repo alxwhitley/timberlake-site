@@ -94,6 +94,8 @@ Keep the three homepage marks small and separate. The photographs, headings and 
 
 Use the solid burnt-orange button for “Get a Quote.” The Call action uses the same 8 px corners and a transparent fill, outlined in white on green and navy on white. The closing "Tell us about your group." section has no Call button: its paragraph already gives the number, which links to the phone (Alex, 2026-12-01). Tour links and the three visit-card links end in a small directional arrow.
 
+A section offers two actions at most (Alex, 2026-12-08). A third choice, such as a tour, goes in the paragraph as an underlined text link (`.inline-link`).
+
 ## Navigation menus
 
 Every dropdown uses one panel: white, a fine border, 8 px corners and a soft shadow. Each item is a row with a SemiBold body-size caption and a small green arrow. Hover, keyboard focus and the current page all tint the row pale green, turn the caption green and nudge the arrow. The photo menus (Bring Your Group, The Campus) are the same panel and rows with a photograph above each caption, spread across the page width. On phones every submenu uses the same 48 px rows. Photo rows add a small thumbnail and the short description.

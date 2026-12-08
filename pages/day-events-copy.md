@@ -17,8 +17,9 @@ choices:
     linkLabel: Explore activities
 invitation:
   heading: What day do you have in mind?
-  body: Tell us your date, how many people you expect, and whether you’d like a meal or activities. We’ll put together a quote for your group. Want to see the space first? Call the office to arrange a tour.
-  tourLabel: Schedule a tour
+  body: Tell us your date, how many people you expect, and whether you’d like a meal or activities. We’ll put together a quote for your group.
+  tourLead: Want to see the space first? Call the office to
+  tourLabel: arrange a tour
 quoteLabel: Get a Quote
 callLabel: Call (205) 662-8798
 ---
@@ -29,7 +30,7 @@ Route: `/day-events`. The fields above hold the visitor-facing copy in reading o
 
 **Page job.** Help a church or business organizer choose a meeting space, consider optional meals and activities, and request a quote for one day on campus.
 
-**Actions.** Get a Quote → `/rates?visit=day-events#estimate`. Call → `tel:+12056628798`. See meeting spaces → `/lodging`. Explore activities → `/activities`. Schedule a tour → `/contact`. Use the shared local navigation destinations.
+**Actions.** Get a Quote → `/rates?visit=day-events#estimate`. Call → `tel:+12056628798`. See meeting spaces → `/lodging`. Explore activities → `/activities`. Arrange a tour (link in the closing paragraph) → `/contact`. Use the shared local navigation destinations.
 
 **Sources.** Visit types, choice of space, available activities and optional meals come from [Timberlake’s Day Use Rental page](https://www.timberlakeministries.org/day-use-rental) and the [approved sitemap](../structure.md). Kitchen and activity staffing, group supervision, business bookings, and the emphasis on shared experiences come from [discovery Q2, Q4, Q7–11](../intake/discovery-notes.md).
 

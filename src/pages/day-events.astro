@@ -18,11 +18,10 @@ const choices = [
     title: choice.heading, text: choice.body, photo: choice.photo, link: { label: choice.linkLabel, href: choice.href }
   }))} />
   <section class="invitation"><div class="wrap slab split">
-    <h2>{copy.invitation.heading}</h2><div><p>{copy.invitation.body}</p>
+    <h2>{copy.invitation.heading}</h2><div><p>{copy.invitation.body} {copy.invitation.tourLead} <a class="inline-link" href={pages.contact.href}>{copy.invitation.tourLabel}</a>.</p>
       <div class="actions">
         <ActionLink href={quoteHref}>{copy.quoteLabel}</ActionLink>
         <ActionLink variant="outline" href={call.href}>{copy.callLabel}</ActionLink>
-        <ActionLink variant="arrow" href={pages.contact.href}>{copy.invitation.tourLabel}</ActionLink>
       </div>
     </div>
   </div></section>
