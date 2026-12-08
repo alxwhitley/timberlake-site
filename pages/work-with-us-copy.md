@@ -3,7 +3,7 @@ name: Work With Us
 title: Work With Us | Timberlake Ministries
 description: Much of the work happens while a group is here, from opening the pool to serving supper. Timberlake
   has seasonal and as-needed roles, including weekends.
-heading: Work a season at Timberlake.
+heading: 'Work _a season_ at Timberlake.'
 intro: Much of the work happens while a group is here, from opening the pool to serving supper. Timberlake has seasonal
   and as-needed roles, including weekends.
 photo: pool
@@ -11,7 +11,7 @@ actions:
 - label: Open staff application
   href: https://www.cognitoforms.com/Timberlake1/TimberlakeStaffApplication
 bands:
-- title: Where you can serve
+- title: 'Where you can ~serve~'
   items:
   - title: Lifeguards
     text: Watch the pool during swim sessions, enforce pool rules and care for the swimming area.

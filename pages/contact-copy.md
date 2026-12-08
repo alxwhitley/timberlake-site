@@ -3,7 +3,7 @@ name: Contact & Tours
 title: Contact & Tours | Timberlake Ministries
 description: Call the office to talk through your plans. For a tour, tell us the day and time you’d like to come.
   We’ll confirm the appointment with you.
-heading: Come walk the campus.
+heading: 'Come walk the _campus_.'
 intro: Call the office to talk through your plans. For a tour, tell us the day and time you’d like to come. We’ll
   confirm the appointment with you.
 photo: entrance-drive
@@ -15,7 +15,7 @@ actions:
   href: '#inquiry'
   variant: arrow
 inquiry:
-  heading: Write to the office
+  heading: '~Write~ to the office'
   intro: Choose a subject and include your dates or preferred tour time. The office will write back.
   topicLabel: Subject
   topics:

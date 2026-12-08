@@ -3,7 +3,7 @@ title: Retreats & Camps in Millport, Alabama | Timberlake
 description: Bring your group to Timberlake for an overnight retreat or camp. Explore lodging, meals, meeting spaces and staffed activities, then request a quote for your dates.
 welcome:
   eyebrow: Retreats & Camps · Millport, Alabama
-  heading: Bring your group for a night or a week.
+  heading: 'Bring your group for a night or _a week_.'
   body: If you’re planning a church retreat, a camp week or an overnight field trip, bring your own leaders and program. We’ll have beds ready, cook three meals a day and give your group a place to meet. A youth group of ten is welcome here, and the campus sleeps more than 400.
 stay:
   heading: What’s included in your stay
@@ -19,7 +19,7 @@ stay:
       body: Between sessions, your group can use the gym, arcade, playground and lake. Your leaders supervise. On the lake you can paddle or fish. Swimming is in the pool.
   linkLabel: See lodging & meeting spaces
 program:
-  heading: Build a day your group shares.
+  heading: 'Build a day your group ~shares~.'
   body: You choose the speaker, lead worship and set the schedule. If you’d like everyone doing something together, ask about adding the adventure course, team building or laser tag. Timberlake staff run those activities when scheduled. Your leaders stay involved with the group.
   activitiesLabel: See activities
   guideLabel: Read the Group Leader Guide

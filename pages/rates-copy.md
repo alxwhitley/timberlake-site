@@ -3,7 +3,7 @@ name: Rates
 title: Rates | Timberlake Ministries
 description: Choose your visit, dates and group size for a base estimate, then send it to the office for availability
   and a final price.
-heading: What will your visit cost?
+heading: 'What will your visit _cost_?'
 intro: Choose your visit, dates and group size for a base estimate, then send it to the office. We confirm availability
   and the final price before you book.
 actions:

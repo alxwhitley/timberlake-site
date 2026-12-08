@@ -1,4 +1,5 @@
 ---
+import Marked from '../components/Marked.astro';
 import Layout from '../layouts/Layout.astro';
 import ActionLink from '../components/ActionLink.astro';
 import { call, pages, quote } from '../data/navigation';
@@ -21,7 +22,7 @@ interface Inclusion { photo: keyof typeof photos; title: string; body: string }
     <img class="walk" src={walk.src} width={walk.width} height={walk.height} alt="A paved path winds between Timberlake cabins under the pines." fetchpriority="high" />
     <div class="welcome-copy">
       <p class="eyebrow">{copy.welcome.eyebrow}</p>
-      <h1 id="welcome-title">{copy.welcome.heading}</h1>
+      <h1 id="welcome-title"><Marked text={copy.welcome.heading} /></h1>
       <p>{copy.welcome.body}</p>
       <div class="actions">
         <ActionLink href={quote.href}>{copy.quoteLabel}</ActionLink>
@@ -48,7 +49,7 @@ interface Inclusion { photo: keyof typeof photos; title: string; body: string }
   <section class="wrap slab program" aria-labelledby="program-title">
     <img src={course.src} width={course.width} height={course.height} alt="The ropes course among the trees at Timberlake." loading="lazy" />
     <div>
-      <h2 id="program-title">{copy.program.heading}</h2>
+      <h2 id="program-title"><Marked text={copy.program.heading} /></h2>
       <p>{copy.program.body}</p>
       <div class="actions">
         <ActionLink variant="arrow" href={pages.activities.href}>{copy.program.activitiesLabel}</ActionLink>

@@ -125,8 +125,8 @@ items. Repeated in the hero and the final homepage section.
 header on mobile and in the hero on mobile. Bookers are pastors and teachers who phone
 (Q15).
 
-**Tertiary:** "Schedule a tour" → `/contact`. Used on `/lodging` only (Alex, 2026-12-08),
-not in the header.
+**Tertiary:** "Schedule a tour" → `/contact`. Used on `/lodging` and the homepage campus section,
+not in the final homepage section (Alex, 2026-12-08) or the header.
 
 **Intentionally not in the nav:**
 - Work With Us, Give → footer only. They don't serve the booking visitor.

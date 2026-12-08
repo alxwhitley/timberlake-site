@@ -3,7 +3,7 @@ name: Our Story
 title: Our Story | Timberlake Ministries
 description: When Jeremy and Erin Burns were youth leaders, they knew what it took to bring a handful of teenagers
   on a retreat. They wanted those groups to have a place of their own in west Alabama.
-heading: A place for the small church, too.
+heading: 'A place for the _small church_, too.'
 intro: When Jeremy and Erin Burns were youth leaders, they knew what it took to bring a handful of teenagers on
   a retreat. They wanted those groups to have a place of their own in west Alabama.
 treatment: panorama
@@ -19,7 +19,7 @@ sources:
 
 Jeremy and Erin bought this land in 2002. Friends, volunteers and donors helped turn it into a Christian camp and retreat center. Today several groups can share the campus, and a church with ten or fifteen students is still welcome.
 
-## Why we gather here
+## Why we <span class="mark-circle">gather</span> here
 
 Our hope is that time in God’s creation brings people closer to one another and to God. It can happen around a table, in worship or out on the course when adults and students take on a challenge together.
 

@@ -1,4 +1,5 @@
 ---
+import Marked from './Marked.astro';
 interface Props {
   heading:string; intro:string; topicLabel:string; topics:string[]; nameLabel:string; emailLabel:string; messageLabel:string;
   button:string; sending:string; sent:string; failed:string; failedLink:string; unavailable:string;
@@ -8,7 +9,7 @@ const c = Astro.props;
 const key = import.meta.env.PUBLIC_WEB3FORMS_KEY ?? '';
 ---
 <section class="wrap slab writing" id="inquiry">
-  <div><h2>{c.heading}</h2><p>{c.intro}</p>
+  <div><h2><Marked text={c.heading} /></h2><p>{c.intro}</p>
     <p class="fallback"><a href={c.formUrl}>{c.fallback}</a></p>
   </div>
   <noscript><p>{c.unavailable} <a href={'mailto:' + c.email}>{c.email}</a></p></noscript>

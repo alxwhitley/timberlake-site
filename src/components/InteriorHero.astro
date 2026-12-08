@@ -1,4 +1,5 @@
 ---
+import Marked from './Marked.astro';
 import ActionLink from './ActionLink.astro';
 import { campusPhoto } from '../data/campus-photos';
 export interface Link { label: string; href: string; variant?: 'primary' | 'outline' | 'arrow' }
@@ -9,7 +10,7 @@ const { name, heading, intro, photo, treatment, actions = [] } = Astro.props;
   {photo && <div class="photo-frame"><img class="hero-scene" data-photo={photo} {...campusPhoto(photo)} fetchpriority="high" /></div>}
   <div class="hero-text">
     <p class="eyebrow">{name}</p>
-    <h1>{heading}</h1>
+    <h1><Marked text={heading} /></h1>
     <p class="lead">{intro}</p>
     {actions.length > 0 && <div class="actions">
       {actions.map((link, i) => <ActionLink href={link.href} variant={link.variant ?? (i === 0 ? 'primary' : 'outline')}>{link.label}</ActionLink>)}

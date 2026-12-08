@@ -3,7 +3,7 @@ name: Forms
 title: Forms | Timberlake Ministries
 description: Choose the agreement for your visit, then check with your leader about activity releases. Use the balance
   payment form once the office has confirmed your reservation.
-heading: The forms for your group
+heading: 'The _forms_ for your group'
 intro: Choose the agreement for your visit, then check with your leader about activity releases. Use the balance
   payment form once the office has confirmed your reservation.
 directories:

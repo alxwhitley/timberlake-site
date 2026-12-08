@@ -1,4 +1,5 @@
 ---
+import Marked from '../components/Marked.astro';
 import FixedPage from "../layouts/FixedPage.astro";
 import { frontmatter as copy, Content } from "../../pages/group-leaders-copy.md";
 
@@ -6,7 +7,7 @@ import { frontmatter as copy, Content } from "../../pages/group-leaders-copy.md"
 <FixedPage copy={copy}>
   <Content />
   <section slot="end" id="handout"><div class="wrap slab">
-    <h2>{copy.handout.heading}</h2><p>{copy.handout.intro}</p>
+    <h2><Marked text={copy.handout.heading} /></h2><p>{copy.handout.intro}</p>
     <ul>{copy.handout.rules.map((rule:string) => <li>{rule}</li>)}</ul>
     <button class="button" id="print-handout">{copy.handout.button}</button>
   </div></section>

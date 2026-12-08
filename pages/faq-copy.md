@@ -3,7 +3,7 @@ name: Frequently Asked Questions
 title: Frequently Asked Questions | Timberlake Ministries
 description: Find the details leaders ask us about when they’re choosing dates, planning meals and getting a group
   ready for Timberlake.
-heading: Questions before you come
+heading: 'Questions _before you come_'
 intro: Find the details leaders ask us about when they’re choosing dates, planning meals and getting a group ready
   for Timberlake.
 questions:
@@ -48,6 +48,6 @@ sources:
 - intake/discovery-notes.md Q2, Q4, Q8–11, Q13
 ---
 
-## Ask about your group
+## Ask about <span class="mark-circle">your group</span>
 
 [See rates](/rates) · [Contact the office](/contact)

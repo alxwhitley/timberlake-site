@@ -3,7 +3,7 @@ name: Activities
 title: Activities | Timberlake Ministries
 description: Build time into your visit for something the whole group can do together. Schedule staffed activities
   with the office and bring leaders to supervise your group throughout the day.
-heading: Out on the course, down by the lake.
+heading: 'Out on the course, down by _the lake_.'
 intro: Build time into your visit for something the whole group can do together. Schedule staffed activities with
   the office and bring leaders to supervise your group throughout the day.
 photo: canoes-green
@@ -14,7 +14,7 @@ actions:
   href: '#group-supervised'
   variant: arrow
 bands:
-- title: Staff-run activities
+- title: '~Staff-run~ activities'
   items:
   - title: Adventure course
     text: Choose high or low ropes, the zipline, the rock wall or the Vomit Comet swing. Staff run each scheduled

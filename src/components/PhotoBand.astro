@@ -1,4 +1,5 @@
 ---
+import Marked from './Marked.astro';
 import { campusPhoto } from '../data/campus-photos';
 import ActionLink from './ActionLink.astro';
 import type { Link } from './InteriorHero.astro';
@@ -7,7 +8,7 @@ interface Props { title: string; id?: string; items: Item[] }
 const { title, id, items } = Astro.props;
 ---
 <section class="wrap slab" id={id}>
-  <h2>{title}</h2>
+  <h2><Marked text={title} /></h2>
   <div class:list={['cards', { pair: items.length === 2 || (items.length === 4 && items.every(item => item.photo)), single: items.length === 1 }]}>
     {items.map(item => <article class:list={[{ note: !item.photo }]}>
       {item.photo && <img {...campusPhoto(item.photo)} loading="lazy" />}

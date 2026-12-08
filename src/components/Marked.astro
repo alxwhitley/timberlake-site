@@ -1,0 +1,9 @@
+---
+// Hand-drawn emphasis in copy: _words_ get an underline, ~words~ a circle.
+interface Props { text: string }
+const parts = Astro.props.text.split(/(_[^_]+_|~[^~]+~)/).filter(Boolean);
+const marks: Record<string, string> = { _: 'mark-line', '~': 'mark-circle' };
+---
+{parts.map(part => marks[part[0]] && part.length > 2
+  ? <span class={marks[part[0]]}>{part.slice(1, -1)}</span>
+  : part)}

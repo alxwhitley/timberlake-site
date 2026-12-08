@@ -3,7 +3,7 @@ name: Group Leader Guide
 title: Group Leader Guide | Timberlake Ministries
 description: Give every chaperone and guest the same plan. Start with your rental agreement, confirm your schedule
   with the office and share the short handout at the end of this guide.
-heading: Before your group arrives
+heading: '~Before~ your group arrives'
 intro: Give every chaperone and guest the same plan. Start with your rental agreement, confirm your schedule with
   the office and share the short handout at the end of this guide.
 actions:
@@ -13,7 +13,7 @@ actions:
   href: /forms
   variant: arrow
 handout:
-  heading: Share this with your group
+  heading: '_Share this_ with your group'
   button: Print the group handout
   intro: Timberlake Ministries · 596 Leonard Road, Millport, AL 35576 · (205) 662-8798
   rules:

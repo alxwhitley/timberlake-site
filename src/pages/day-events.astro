@@ -1,4 +1,5 @@
 ---
+import Marked from '../components/Marked.astro';
 import Layout from '../layouts/Layout.astro';
 import InteriorHero from '../components/InteriorHero.astro';
 import ActionLink from '../components/ActionLink.astro';
@@ -18,7 +19,7 @@ const choices = [
     title: choice.heading, text: choice.body, photo: choice.photo, link: { label: choice.linkLabel, href: choice.href }
   }))} />
   <section class="invitation"><div class="wrap slab split">
-    <h2>{copy.invitation.heading}</h2><div><p>{copy.invitation.body}</p>
+    <h2><Marked text={copy.invitation.heading} /></h2><div><p>{copy.invitation.body}</p>
       <div class="actions">
         <ActionLink href={quoteHref}>{copy.quoteLabel}</ActionLink>
         <ActionLink variant="outline" href={call.href}>{copy.callLabel}</ActionLink>

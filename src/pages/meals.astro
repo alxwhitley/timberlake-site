@@ -1,11 +1,12 @@
 ---
+import Marked from '../components/Marked.astro';
 import FixedPage from "../layouts/FixedPage.astro";
 import { frontmatter as copy, Content } from "../../pages/meals-copy.md";
 interface Meal { meal: string; time: string }
 ---
 <FixedPage copy={copy}>
   <section slot="feature" class="wrap slab">
-    <h2>{copy.scheduleHeading}</h2>
+    <h2><Marked text={copy.scheduleHeading} /></h2>
     <dl>{copy.timetable.map((entry: Meal) => <div><dt>{entry.meal}</dt><dd>{entry.time}</dd></div>)}</dl>
   </section>
   <Content />

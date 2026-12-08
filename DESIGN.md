@@ -74,7 +74,9 @@ Use the locked homepage as the reference for composition, crops and responsive s
 
 ## Hand-drawn emphasis
 
-Use the occasional pen or brush mark as a host might mark up a retreat schedule for a visiting leader. Choose the action or phrase that deserves attention first, then draw one mark for it. Leave the hero photography clear.
+Alex widened this on 2026-12-08: every page carries one or two marks on a heading (the homepage also keeps its closing arrow). Two shapes live in `src/styles/global.css`: `.mark-line` (underline) and `.mark-circle`, Light Yellow on green and Army Green on white. In copy fields rendered by `Marked.astro`, write `_words_` for an underline and `~words~` for a circle; in Markdown body headings use a `span` with the class. Mark one or two words. A new green surface that holds a mark needs adding to the Light Yellow selector. Placement: `docs/superpowers/specs/2026-12-08-hand-drawn-marks-design.md`.
+
+Use a pen or brush mark as a host might mark up a retreat schedule for a visiting leader. Choose the action or phrase that deserves attention first, then draw one mark for it. Leave the hero photography clear.
 
 - An arrow has one destination. Give it a loose bend, an open tip and a little air before the button or link. Use Army Green on white or Light Yellow on Army Green.
 - A Light Yellow brush highlight sits behind a short phrase in navy. Let the ends feather slightly and keep the letters readable across the swipe.
@@ -90,7 +92,7 @@ Inset photography uses a 4 px corner radius across the site and buttons use 8 px
 
 Alex approved a layout pass on the homepage the same day. Each visit choice hangs from a fine white rule with its name above its photograph, and the three share lines for photo, description and link. The welcome paragraph and "Get a Quote" stack on the left. "What an overnight stay includes" shows four tall 3:4 photographs across the full width, two per row on phones, with its heading and "See rates" on one row. Keep these photographs large. Alex rejected small thumbnails in a ruled list as too hard to see. Practical sections use tighter vertical spacing and place sections (activities, campus, story) use more. The story text starts on the page's left edge.
 
-Keep the three homepage marks small and separate. The photographs, headings and calls to action take visual priority.
+Keep the homepage marks small and separate. The photographs, headings and calls to action take visual priority.
 
 Use the solid burnt-orange button for “Get a Quote.” The Call action uses the same 8 px corners and a transparent fill, outlined in white on green and navy on white. The closing "Tell us about your group." section has no Call button: its paragraph already gives the number, which links to the phone (Alex, 2026-12-01). Tour links and the three visit-card links end in a small directional arrow.
 

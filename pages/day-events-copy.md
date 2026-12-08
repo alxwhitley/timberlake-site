@@ -3,7 +3,7 @@ title: Day Events in Millport, Alabama | Timberlake
 description: Plan a church family day, banquet or team-building day at Timberlake in Millport, Alabama. Choose a meeting space, add a meal or activities, and request a quote.
 welcome:
   eyebrow: Day Events · Millport, Alabama
-  heading: Bring your people out for the day.
+  heading: 'Bring _your people_ out for the day.'
   body: Bring your church for a family day or Sunday school outing, or get your team together for a banquet or business meeting. Choose a place to gather and decide how much of the day you’d like to spend outside.
 choices:
   heading: What would you like to do with your day?
@@ -16,7 +16,7 @@ choices:
     body: Spend part of your day by the lake or on the playground, or head indoors for the gym and arcade. For a challenge everyone can tackle together, ask about scheduling team building or the adventure course. Our staff lead those sessions, and your leaders supervise your group throughout the day.
     linkLabel: Explore activities
 invitation:
-  heading: What day do you have in mind?
+  heading: 'What ~day~ do you have in mind?'
   body: Tell us your date, how many people you expect, and whether you’d like a meal or activities. We’ll put together a quote for your group.
 quoteLabel: Get a Quote
 callLabel: Call (205) 662-8798

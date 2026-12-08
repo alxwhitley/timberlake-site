@@ -3,7 +3,7 @@ name: School Field Trips
 title: School Field Trips | Timberlake Ministries
 description: Trade a day in the classroom for time on the lake, a climb on the rock wall or a game your whole class
   can play. Tell us your grade level and how many students and chaperones are coming.
-heading: Take your class outside.
+heading: 'Take your class _outside_.'
 intro: Trade a day in the classroom for time on the lake, a climb on the rock wall or a game your whole class can
   play. Tell us your grade level and how many students and chaperones are coming.
 photo: field-trip-group
@@ -41,7 +41,7 @@ sources:
 - intake/discovery-notes.md Q2, Q8–9
 ---
 
-## Before the bus leaves
+## Before the <span class="mark-circle">bus</span> leaves
 
 Include teachers and adult chaperones in your headcount. Confirm arrival and departure times with the office, and tell families which releases your group needs.
 

@@ -3,7 +3,7 @@ name: Give
 title: Give | Timberlake Ministries
 description: Gifts from friends of Timberlake have helped build a place where churches and schools can gather in
   Millport. Use the ministry’s donation form below to make a gift.
-heading: Support Timberlake Ministries.
+heading: 'Support _Timberlake_ Ministries.'
 intro: Gifts from friends of Timberlake have helped build a place where churches and schools can gather in Millport.
   Use the ministry’s donation form below to make a gift.
 photo: cabin-at-dusk

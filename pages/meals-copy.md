@@ -3,7 +3,7 @@ name: Meals
 title: Meals | Timberlake Ministries
 description: Our kitchen team plans the menu, cooks on campus and serves your group in the dining hall. Build these
   three meal times into your schedule before you plan sessions and activities.
-heading: Meet us in the dining hall.
+heading: 'Meet us in the _dining hall_.'
 intro: Our kitchen team plans the menu, cooks on campus and serves your group in the dining hall. Build these three
   meal times into your schedule before you plan sessions and activities.
 photo: dining-hall-full
@@ -14,7 +14,7 @@ timetable:
   time: Noon
 - meal: Supper
   time: 6 pm
-scheduleHeading: Meal times
+scheduleHeading: '~Meal times~'
 sources:
 - https://www.timberlakeministries.org/facilities
 - https://www.timberlakeministries.org/learn/faqs-

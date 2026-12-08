@@ -3,7 +3,7 @@ name: Lodging & Meeting Spaces
 title: Lodging & Meeting Spaces | Timberlake Ministries
 description: Walk the paths between cabins, bring everyone together for worship, then settle in for the night. Timberlake
   sits on about 420 acres beside a 50-acre lake in Millport.
-heading: Where your group will stay
+heading: 'Where _your group_ will stay'
 intro: Walk the paths between cabins, bring everyone together for worship, then settle in for the night. Timberlake
   sits on about 420 acres beside a 50-acre lake in Millport.
 photo: cabins-row
@@ -56,7 +56,7 @@ editorialNotes: Discovery Q14 reports 400+ beds. The linked rental PDF still lis
   for each date with the office before relying on a campus-wide capacity for a reservation.
 ---
 
-## Coming soon
+## Coming <span class="mark-circle">soon</span>
 
 Lake houses, Frazier’s chapel and additional activity buildings are planned. For your visit, the office can help match your group with rooms available on your dates.
 
