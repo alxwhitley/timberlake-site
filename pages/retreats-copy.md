@@ -26,8 +26,6 @@ program:
 invitation:
   heading: What dates are you considering?
   body: Tell us how many people are coming, how long you’d like to stay and which activities you have in mind. Your quote will show the cost before you book.
-  tourLead: If you’d like to walk through the cabins and meeting spaces first,
-  tourLabel: ask the office for a tour
 quoteLabel: Get a Quote
 callLabel: Call (205) 662-8798
 ---

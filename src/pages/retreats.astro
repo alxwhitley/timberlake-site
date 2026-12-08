@@ -61,7 +61,7 @@ interface Inclusion { photo: keyof typeof photos; title: string; body: string }
     <div class="wrap slab split">
       <h2 id="dates-title">{copy.invitation.heading}</h2>
       <div>
-        <p>{copy.invitation.body} {copy.invitation.tourLead} <a class="inline-link" href={pages.contact.href}>{copy.invitation.tourLabel}</a>.</p>
+        <p>{copy.invitation.body}</p>
         <div class="actions">
           <ActionLink href={quote.href}>{copy.quoteLabel}</ActionLink>
           <ActionLink variant="outline" href={call.href}>{copy.callLabel}</ActionLink>

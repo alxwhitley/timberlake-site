@@ -157,9 +157,9 @@ beds, meals, and staffed activities), and send them to a quote.
 ### 10. Final CTA
 - **H2:** Tell us about your group.
 - **Body:** Pick your dates and group size and get a quote. Rather talk it through?
-  Call the office at (205) 662-8798, or come walk the campus first.
+  Call the office at (205) 662-8798.
 - **Primary CTA:** Get a Quote → `/rates`
-- **Secondary:** Schedule a tour → `/contact`
+- No tour link here: two choices at most (Alex, 2026-12-08).
 - The phone number in the body links to `tel:+12056628798`. Alex removed the separate
   Call button on 2026-12-01 because it repeated the number in the paragraph.
 

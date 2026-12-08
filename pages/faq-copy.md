@@ -50,4 +50,4 @@ sources:
 
 ## Ask about your group
 
-[See rates](/rates) · [Read the Group Leader Guide](/group-leaders) · [Contact the office](/contact)
+[See rates](/rates) · [Contact the office](/contact)

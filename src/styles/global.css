@@ -174,11 +174,6 @@ button, summary {
   background: color-mix(in srgb,currentColor 9%,transparent);
 }
 
-.inline-link {
-  text-decoration: underline;
-  text-underline-offset: .18em;
-}
-
 .arrow-link {
   display: inline-flex;
   align-items: center;
