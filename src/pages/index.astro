@@ -86,7 +86,16 @@ const heroTall = await getImage({ src: lakeSmall, widths: [480, 700], format: 'w
       <p>The retreats that stick are the ones where the whole group does something together, adults included. Book team building or a morning on the ropes course, and send everyone home with a story.</p><ActionLink variant="arrow" href={pages.activities.href}>Add team building to your stay</ActionLink></div>
   </section>
   <section class="wrap slab campus"><h2>420 acres of pines and a 50-acre lake</h2>
-    <div class="gallery">{([[cabin,'A Timberlake cabin beneath the trees at dusk.'],[bunks,'Wooden bunks lining a cabin room.'],[hall,'The dining hall set with tables and chairs.']] as const).map(([img, alt], i) => <Image src={img} alt={alt} widths={[400, 640, 800, 1200].filter(w => w <= img.width)} sizes={i === 0 ? '(max-width: 44rem) 92vw, 56vw' : '(max-width: 44rem) 60vw, 36vw'} />)}</div>
+    <div class="gallery">
+      {([
+        [cabin, 'A Timberlake cabin beneath the trees at dusk.'],
+        [bunks, 'Wooden bunks lining a cabin room.'],
+        [hall, 'The dining hall set with tables and chairs.'],
+      ] as const).map(([img, alt]) => (
+        <Image src={img} alt={alt} widths={[400, 640, 800, 1200].filter(w => w <= img.width)}
+          sizes="(max-width: 44rem) 90vw, (min-width: 88rem) 28rem, 32vw" />
+      ))}
+    </div>
     <ul class="stats">{['400+ beds','420 acres','50-acre lake','12 cabins'].map(item => <li>{item}</li>)}</ul>
     <p>Cabins for the classic camp feel. A Retreat Center that sleeps 80 under one roof. Hotel-style rooms for your leaders and speaker. Meeting spaces from a small room up to the dining hall.</p>
     <div class="actions"><ActionLink variant="arrow" href={pages.lodging.href}>See lodging &amp; meeting spaces</ActionLink><ActionLink variant="arrow" href={pages.contact.href}>Want to see it first? Schedule a tour</ActionLink></div>

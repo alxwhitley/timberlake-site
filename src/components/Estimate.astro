@@ -164,7 +164,7 @@ const key = import.meta.env.PUBLIC_WEB3FORMS_KEY ?? '';
   update();
 </script>
 <style>
-  .estimate-box[hidden], .sent[hidden] {display:none;}
+  .estimate-box [data-for][hidden], .estimate-box[hidden], .sent[hidden] {display:none;}
   .terms {margin:1.25rem 0;} .terms h3 {font-size:var(--text-item);}
   .terms p {margin:.5rem 0;} .terms a {font-size:var(--text-small);}
   .estimate-box {border:1px solid var(--line);padding:clamp(1.25rem,3vw,2.5rem);border-radius:var(--radius-photo);}
