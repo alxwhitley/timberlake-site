@@ -2,10 +2,14 @@
 
 ## Now
 
-- **Current Priority:** Launch readiness: client answers, photo rights and the remaining homepage assets.
-- **Next Action:** Ask Erin whether the campus sleeps 336 or 400+, to confirm the 25 minimum and $10 team building, for a logo file and a larger lake photo, and swap in a Web3Forms key for the office email. Then re-run `/impeccable critique` on the homepage (Fable).
+- **Current Priority:** Client walkthrough and launch readiness.
+- **Next Action:** Review capacity, photo accuracy, missing cabin interiors and the current rental agreement with Erin and Jeremy. Connect the quote and contact forms to the office inbox before launch. Request a logo and larger lake photo when available.
 
 ## Recent
+
+### [December 11, 2026] — Preview
+- **Did:** Published the Day Events photo edge correction, full-frame homepage campus gallery, and quote date field fix (`0272d1a`). Verified the gallery and all three visit-type date controls on the preview.
+- **Confirmed:** Alex has photo permission.
 
 ### [Tuesday Dec 8, 2026 · 2:38 PM] — Code
 - **Did:** Homepage premium pass, live on the preview (`8cf9aca`, `ec26f54`): responsive images and two sharper photos (phone body images 2.2 MB to 0.9 MB), one arrow link style with orange only for Get a Quote, clickable visit cards, 44 px touch targets, and hand-drawn marks that draw in on scroll site-wide (WORK).
