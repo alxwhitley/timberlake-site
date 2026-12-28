@@ -22,7 +22,6 @@ places:
     photos: ["cabins-path", "cabins-porch"]
   - title: "Barracks"
     text: "Bunk-style lodging for your group. Ask the office about space on your dates."
-    pending: "Photos coming soon"
   - title: "Retreat Center"
     text: "A central meeting room connects two wings of 40 beds each. Your group can sleep and meet under one roof."
     photos: ["retreat-exterior", "retreat-bunks-bench", "retreat-bunks-aisle", "retreat-bunks-sink", "retreat-meeting"]

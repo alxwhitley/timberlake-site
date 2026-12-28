@@ -2,10 +2,15 @@
 
 ## Now
 
-- **Current Priority:** Review the Dec 28 photo and quote-flow changes on the preview, then close Erin and Jeremy's open items; launch target third or fourth week of January.
-- **Next Action:** Alex reviews timberlake.vercel.app. Ask Erin for a front-gate map pin, the quote inbox and Barracks photos.
+- **Current Priority:** Get the site launch-ready without waiting on Erin and Jeremy's open items; target third or fourth week of January.
+- **Next Action:** Alex gets a Web3Forms key for officetimberlake@gmail.com into Vercel, and gets Cloudflare access for timberlakeministries.org (mail is on Zoho; leave MX alone).
 
 ## Recent
+
+### [Monday Dec 28, 2026 · 3:45 PM] — Code
+- **Did:** Launch-readiness pass: cleared most dependency alerts (lockfile only), removed the two "coming soon" boxes, confirmed all old-site sitemap URLs resolve on the preview (WORK, pushed to the preview).
+- **Decided:** Open client items do not block launch; the site hides what is missing.
+- **Blocked:** Office form key and domain access; 5 alerts left in Astro's build tooling with no non-breaking fix.
 
 ### [Monday Dec 28, 2026 · 11:09 AM] — Code
 - **Did:** Placed Erin's categorized photos; split Lodging into bunk and hotel style; added the thank-you page, short quote form, front-gate section, Wi-Fi and hours copy (pushed to the preview as d2143c0; build and 8 tests pass) (WORK).

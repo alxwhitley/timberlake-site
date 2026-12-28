@@ -46,7 +46,6 @@ arrival:
   # TODO (Erin & Jeremy): drop a pin on the front gate, then set it here as
   # gate: {lat: 33.000000, lng: -88.000000}. The map and navigation link appear on their own.
   gate:
-  mapPending: A front-gate map is coming.
   mapLabel: Get directions to the front gate
 sources:
 - https://www.timberlakeministries.org/contact

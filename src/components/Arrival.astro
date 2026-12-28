@@ -4,7 +4,7 @@ import Marked from './Marked.astro';
 import ActionLink from './ActionLink.astro';
 import { campusImage, campusPhoto } from '../data/campus-photos';
 interface Props {
-  heading: string; intro: string; mapPending: string; mapLabel: string;
+  heading: string; intro: string; mapLabel: string;
   steps: { title: string; photos: string[] }[];
   gate?: { lat: number; lng: number } | null;
 }
@@ -22,7 +22,7 @@ const map = g && `https://www.openstreetmap.org/export/embed.html?bbox=${g.lng -
   {g ? <>
     <iframe src={map} title="Map marking the Timberlake front gate" loading="lazy"></iframe>
     <ActionLink variant="arrow" href={`https://www.google.com/maps/dir/?api=1&destination=${g.lat}%2C${g.lng}`}>{c.mapLabel}</ActionLink>
-  </> : <p class="pending">{c.mapPending}</p>}
+  </> : null}
 </section>
 <style>
   .intro {max-width: 65ch; margin-top: .85rem;}
@@ -31,5 +31,4 @@ const map = g && `https://www.openstreetmap.org/export/embed.html?bbox=${g.lng -
   .shots {display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: 1rem;}
   .shots :global(img) {width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius-photo);}
   iframe {display: block; width: 100%; height: 24rem; border: 1px solid var(--line); border-radius: var(--radius-photo); margin: 1.75rem 0 .5rem;}
-  .pending {margin-top: 1.75rem; display: grid; place-items: center; min-height: 10rem; border: 1px dashed var(--line); border-radius: var(--radius-photo); font-size: var(--text-small);}
 </style>
