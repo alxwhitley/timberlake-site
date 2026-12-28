@@ -2,13 +2,13 @@
 
 ## Now
 
-- **Current Priority:** Review the Dec 28 photo and quote-flow changes (local, not committed), then close Erin and Jeremy's open items; launch target third or fourth week of January.
-- **Next Action:** Alex reviews locally, then decides whether to commit and push to the preview. Ask Erin for a front-gate map pin, the quote inbox and Barracks photos.
+- **Current Priority:** Review the Dec 28 photo and quote-flow changes on the preview, then close Erin and Jeremy's open items; launch target third or fourth week of January.
+- **Next Action:** Alex reviews timberlake.vercel.app. Ask Erin for a front-gate map pin, the quote inbox and Barracks photos.
 
 ## Recent
 
 ### [Monday Dec 28, 2026 · 11:09 AM] — Code
-- **Did:** Placed Erin's categorized photos; split Lodging into bunk and hotel style; added the thank-you page, short quote form, front-gate section, Wi-Fi and hours copy (local only; build and 8 tests pass) (WORK).
+- **Did:** Placed Erin's categorized photos; split Lodging into bunk and hotel style; added the thank-you page, short quote form, front-gate section, Wi-Fi and hours copy (pushed to the preview as d2143c0; build and 8 tests pass) (WORK).
 - **Decided:** No map pin until the front gate is confirmed; thank-you email runs through `api/quote.js` once Resend and `QUOTE_TO_EMAIL` are set, Web3Forms until then.
 - **Blocked:** Quote inbox, Resend sender, gate pin, Barracks photos, couple photo, meeting room names, Timber Treats name, service-animal policy.
 
