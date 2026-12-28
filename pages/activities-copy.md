@@ -8,44 +8,50 @@ intro: Build time into your visit for something the whole group can do together.
   the office and bring leaders to supervise your group throughout the day.
 photo: canoes-green
 actions:
+- label: Get a Quote
+  href: /rates
 - label: See staff-run activities
   href: '#staff-run'
-- label: Explore on your own
-  href: '#group-supervised'
   variant: arrow
-bands:
-- title: '~Staff-run~ activities'
-  items:
-  - title: Adventure course
-    text: Choose high or low ropes, the zipline, the rock wall or the Vomit Comet swing. Staff run each scheduled
-      element. Ask which options fit your group.
-    photo: adventure-course
-  - title: Team building and group games
-    text: Bring your leaders onto the field with the group. Our staff lead the activities, and your group works
-      together.
-    photo: field-games
-  - title: Saltwater pool
-    text: Schedule swim time with the office. A Timberlake lifeguard is on duty and group leaders stay involved.
-    photo: pool
-  - title: Laser tag
-    text: Ask about a staff-run session when you plan your visit.
+places:
+- title: "~Staff-run~ activities"
   id: staff-run
-- title: Group-supervised activities
   items:
-  - title: Lake
-    text: Take out a canoe or kayak, or bring fishing gear. Wear a life jacket when paddling. Swimming is in the
-      pool.
-    photo: canoes-lifejackets
-  - title: Gymnasium
-    text: Play basketball on the indoor court. Ask about scheduling gym time for your group.
-    photo: gym-game
-  - title: Arcade
-    text: Play table games or bring quarters for the coin-operated machines.
-    photo: arcade
-  - title: Playground and field
-    text: Gather for volleyball, gaga ball or a field game, with your chaperones nearby.
-    photo: playground
+  - title: "Ropes course"
+    text: "High and low elements, including the Vomit Comet swing. Staff run each scheduled element. Ask which options fit your group."
+    photos: ["ropes-net", "ropes-beam", "ropes-elements", "ropes-tower-stairs"]
+  - title: "Climbing tower"
+    text: "Climb the wooden rock wall with Timberlake staff."
+    tall: true
+    photos: ["tower-climbers", "tower-group"]
+  - title: "Zip line"
+    text: "Ride the zip line through the pines with Timberlake staff."
+    tall: true
+    photos: ["zip-rider", "zip-rider-smile", "zip-tower-tall", "zip-tower-pines", "zip-tower-evening"]
+  - title: "Team building and group games"
+    text: "Bring your leaders onto the field with the group. Our staff lead the activities, and your group works together."
+    photos: ["field-games"]
+  - title: "Saltwater pool"
+    text: "Schedule swim time with the office. A Timberlake lifeguard is on duty and group leaders stay involved."
+    photos: ["pool"]
+  - title: "Laser tag"
+    text: "Ask about a staff-run session when you plan your visit."
+- title: "Group-supervised activities"
   id: group-supervised
+  items:
+  - title: "Lake"
+    text: "Take out a canoe or kayak, or bring fishing gear. Wear a life jacket when paddling. Swimming is in the pool."
+    photos: ["lake-pavilion-fall", "lake-dock", "lake-sky", "lake-boats", "lake-canoe-shore", "lake-canoe-pairs"]
+  - title: "Gymnasium"
+    text: "Play basketball on the indoor court. Ask about scheduling gym time for your group."
+    photos: ["gym-game"]
+  - title: "Arcade"
+    text: "Play table games or bring quarters for the coin-operated machines."
+    photos: ["arcade"]
+  - title: "Playground and field"
+    text: "Gather for volleyball, gaga ball or a field game, with your chaperones nearby."
+    photos: ["playground-slide", "playground-dome", "playground-field"]
+bands:
 - title: Timber Treats
   items:
   - title: A stop at the snack counter

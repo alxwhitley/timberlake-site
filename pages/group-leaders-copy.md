@@ -22,7 +22,7 @@ handout:
   - Swim only in the pool. Wear a life jacket in canoes and kayaks. Swimming in the lake is prohibited.
   - Keep tape, adhesive strips and fasteners off walls and doors.
   - Leave ATVs, side-by-sides and golf carts at home.
-  - Office Wi-Fi is available to group leaders when needed. Download materials before the trip.
+  - Wi-Fi is available in all meeting spaces.
   - Bring bedding and towels for bunk rooms. Confirm arrival and departure with your leader.
 sources:
 - https://assets.caboosecms.com/media/15418651_overnight-group-rental-agreement.pdf

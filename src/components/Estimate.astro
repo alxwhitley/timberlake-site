@@ -3,12 +3,12 @@ import { RATES } from '../lib/quote';
 interface Choice { value: string; label: string; note: string; source: string }
 interface Props {
   heading: string; visitLabel: string; arriveLabel: string; departLabel: string; dateLabel: string;
-  guestLabel: string; roomLabel: string; courseLabel: string; noneLabel: string;
+  guestLabel: string; estimateNote: string; extrasLabel: string; roomLabel: string; courseLabel: string; noneLabel: string;
   activitiesLabel: string; teamLabel: string; poolLabel: string; laserLabel: string;
   resultLabel: string; needDates: string; invalid: string; officeResult: string; footnote: string;
-  nameLabel: string; emailLabel: string; phoneLabel: string; organizationLabel: string; notesLabel: string;
-  request: string; sending: string; sent: string; failed: string; failedLink: string; unavailable: string;
-  sourceLabel: string; choices: Choice[]; email: string;
+  nameLabel: string; emailLabel: string; phoneLabel: string;
+  request: string; sending: string; failed: string; failedLink: string; unavailable: string;
+  choices: Choice[]; email: string;
 }
 const c = Astro.props;
 const key = import.meta.env.PUBLIC_WEB3FORMS_KEY ?? '';
@@ -17,7 +17,6 @@ const key = import.meta.env.PUBLIC_WEB3FORMS_KEY ?? '';
   <div><h2>{c.heading}</h2>
     {c.choices.map(choice => <div class="terms" data-visit={choice.value}>
       <h3>{choice.label}</h3><p>{choice.note}</p>
-      <a href={choice.source}>{c.sourceLabel}</a>
     </div>)}
   </div>
   <noscript><p>{c.unavailable} <a href={'mailto:' + c.email}>{c.email}</a></p></noscript>
@@ -29,30 +28,33 @@ const key = import.meta.env.PUBLIC_WEB3FORMS_KEY ?? '';
     </div>
     <label data-for="day-events field-trips">{c.dateLabel}<input name="date" type="date" required /></label>
     <label>{c.guestLabel}<input name="people" type="number" min="1" step="1" value="25" required /></label>
-    <label data-for="retreats">{c.roomLabel}<input name="rooms" type="number" min="0" max={RATES.maxRooms} step="1" value="0" required /></label>
-    <label>{c.courseLabel}<select name="course">
-      {RATES.course.map((price, i) => <option value={i}>{i === 0 ? c.noneLabel : i + ' (+$' + price + ' per person)'}</option>)}
-    </select></label>
-    <fieldset>
-      <legend>{c.activitiesLabel}</legend>
-      <label class="check"><input name="team" type="checkbox" />{c.teamLabel}</label>
-      <label class="check"><input name="pool" type="checkbox" />{c.poolLabel}</label>
-      <label class="check"><input name="laser" type="checkbox" />{c.laserLabel}</label>
-    </fieldset>
-    <div class="result"><strong>{c.resultLabel}</strong><output name="subtotal" aria-live="polite"></output></div>
-    <p>{c.footnote}</p>
+    <div class="result"><strong>{c.resultLabel}</strong><output name="subtotal" aria-live="polite"></output>
+      <p>{c.estimateNote}</p></div>
+    <details class="extras">
+      <summary>{c.extrasLabel}</summary>
+      <div class="fields">
+        <label data-for="retreats">{c.roomLabel}<input name="rooms" type="number" min="0" max={RATES.maxRooms} step="1" value="0" required /></label>
+        <label>{c.courseLabel}<select name="course">
+          {RATES.course.map((price, i) => <option value={i}>{i === 0 ? c.noneLabel : i + ' (+$' + price + ' per person)'}</option>)}
+        </select></label>
+        <fieldset>
+          <legend>{c.activitiesLabel}</legend>
+          <label class="check"><input name="team" type="checkbox" />{c.teamLabel}</label>
+          <label class="check"><input name="pool" type="checkbox" />{c.poolLabel}</label>
+          <label class="check"><input name="laser" type="checkbox" />{c.laserLabel}</label>
+        </fieldset>
+        <p>{c.footnote}</p>
+      </div>
+    </details>
     {key ? <>
       <label>{c.nameLabel}<input name="name" autocomplete="name" required maxlength="120" /></label>
       <label>{c.emailLabel}<input name="email" type="email" autocomplete="email" required maxlength="160" /></label>
       <label>{c.phoneLabel}<input name="phone" type="tel" autocomplete="tel" maxlength="40" /></label>
-      <label>{c.organizationLabel}<input name="organization" autocomplete="organization" maxlength="160" /></label>
-      <label>{c.notesLabel}<textarea name="notes" rows="4" maxlength="1800"></textarea></label>
       <input type="checkbox" name="botcheck" tabindex="-1" aria-hidden="true" hidden />
       <button class="button" type="submit">{c.request}</button>
       <p class="problem" role="alert" hidden>{c.failed} <a>{c.failedLink}</a></p>
     </> : <p>{c.unavailable} <a href={'mailto:' + c.email}>{c.email}</a></p>}
   </form>
-  <p class="sent" role="status" tabindex="-1" hidden>{c.sent}</p>
 </section>
 <script>
   import { estimate, nightsBetween, type QuoteInput } from '../lib/quote';
@@ -115,7 +117,6 @@ const key = import.meta.env.PUBLIC_WEB3FORMS_KEY ?? '';
       name: field('name').value.trim(),
       email: field('email').value.trim(),
       Phone: field('phone').value.trim(),
-      'Church or school': field('organization').value.trim(),
       'Visit type': visit.selectedOptions[0].text,
       ...(retreat
         ? { Arrive: arrive.value, Leave: depart.value, 'Hotel rooms': String(q.rooms) }
@@ -126,7 +127,6 @@ const key = import.meta.env.PUBLIC_WEB3FORMS_KEY ?? '';
       Swimming: yes('pool'),
       'Laser tag': yes('laser'),
       'Estimate shown': resultText(q),
-      Notes: field<HTMLTextAreaElement>('notes').value.trim(),
     };
   }
 
@@ -143,14 +143,19 @@ const key = import.meta.env.PUBLIC_WEB3FORMS_KEY ?? '';
 
     const fields = details();
     const subject = 'Quote request: ' + fields['Visit type'];
-    const bot = field('botcheck').checked ? { botcheck: 'on' } : {};
-    if (await sendForm(form.dataset.key, { subject, ...fields, ...bot })) {
-      const sent = document.querySelector<HTMLElement>('#estimate .sent')!;
-      form.hidden = true;
-      sent.hidden = false;
-      sent.focus();
-      return;
-    }
+    const botcheck = field('botcheck').checked;
+    const thanks = (emailed: boolean) =>
+      location.assign(`/thank-you?visit=${visit.value}${emailed ? '&email=sent' : ''}`);
+    // Our own endpoint also sends the thank-you email. Web3Forms covers it until that is set up.
+    const own = await fetch('/api/quote', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ visit: visit.value, fields, botcheck }),
+      signal: AbortSignal.timeout(15_000),
+    }).then(async response => response.ok ? await response.json() as { ok: boolean; emailed: boolean } : null).catch(() => null);
+    if (own?.ok) return thanks(own.emailed);
+    const bot = botcheck ? { botcheck: 'on' } : {};
+    if (await sendForm(form.dataset.key, { subject, ...fields, ...bot })) return thanks(false);
     const body = Object.entries(fields).filter(([, value]) => value).map(([label, value]) => `${label}: ${value}`).join('\n');
     problem.querySelector('a')!.href = `mailto:${copy.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     problem.hidden = false;
@@ -160,11 +165,15 @@ const key = import.meta.env.PUBLIC_WEB3FORMS_KEY ?? '';
   });
 
   form.hidden = false;
+  // Coming back from the thank-you page must not leave the button stuck on "Sending".
+  window.addEventListener('pageshow', event => { if (event.persisted) location.reload(); });
   form.addEventListener('input', update);
   update();
 </script>
 <style>
-  .estimate-box [data-for][hidden], .estimate-box[hidden], .sent[hidden] {display:none;}
+  .estimate-box [data-for][hidden], .estimate-box[hidden] {display:none;}
+  .extras summary {min-height:44px; align-items:center; font-weight:600; justify-content:space-between;}
+  .extras .fields {margin-top:.75rem;}
   .terms {margin:1.25rem 0;} .terms h3 {font-size:var(--text-item);}
   .terms p {margin:.5rem 0;} .terms a {font-size:var(--text-small);}
   .estimate-box {border:1px solid var(--line);padding:clamp(1.25rem,3vw,2.5rem);border-radius:var(--radius-photo);}
@@ -176,5 +185,4 @@ const key = import.meta.env.PUBLIC_WEB3FORMS_KEY ?? '';
   .result {padding-top:1rem;border-top:1px solid var(--line);}
   output {display:block;font:700 var(--text-section)/1.2 var(--heading-font);color:var(--green);}
   .estimate-box p {font-size:var(--text-small);}
-  .sent {font-size:var(--text-lead);align-self:start;}
 </style>

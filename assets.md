@@ -231,3 +231,67 @@ stays), #68 hotel-style room (could be Cedar Hill or Elliot's Ridge, ask the cli
 (no campfire slot on the site yet), and #158, the clean social-size version of the cabin
 in the Pitstop request.
 
+
+## Erin categorized set (placed 2026-12-28)
+
+Originals: `content-inbox/erin-2026-12/` (gitignored). Web copies: `src/assets/erin/` (WebP, 1600px long edge, sRGB, EXIF removed). Placement lives in `pages/lodging-copy.md`, `pages/activities-copy.md` and `pages/contact-copy.md`.
+
+**Placeholders:** Barracks photos (`IMG_1125`, `IMG_1126`, pending from Erin) show a ruled "Photos coming" frame on Lodging. The front-gate map waits for confirmed coordinates (`arrival.gate` in `pages/contact-copy.md`). **Before launch:** photo releases for the campers shown.
+
+| File | Original |
+|---|---|
+| `cabins-path.webp` | `cabins/img_0293.JPG` |
+| `cabins-porch.webp` | `cabins/img_0303.JPG` |
+| `retreat-exterior.webp` | `retreat-center/img_0312.JPG` |
+| `retreat-bunks-sink.webp` | `retreat-center/IMG_1116.jpeg` |
+| `retreat-bunks-bench.webp` | `retreat-center/IMG_1117.jpeg` |
+| `retreat-bunks-aisle.webp` | `retreat-center/IMG_1118.jpeg` |
+| `retreat-meeting.webp` | `retreat-center/img_9326.JPG` |
+| `tree-house-lights.webp` | `treehouse/92e7b3ac-34e3-4696-927d-ab75b6026164.jpeg` |
+| `tree-house-deck.webp` | `treehouse/IMG_1119.jpeg` |
+| `tree-house-chairs.webp` | `treehouse/IMG_1120.jpeg` |
+| `ridge-cabins.webp` | `cabins-on-elliots-ridge/img_2157.jpeg` |
+| `ridge-swings.webp` | `cabins-on-elliots-ridge/img_2161.jpeg` |
+| `ridge-room.webp` | `cabins-on-elliots-ridge/img_2156.jpeg` |
+| `speaker-exterior.webp` | `speakers-cabins/img_0306.JPG` |
+| `speaker-room.webp` | `speakers-cabins/img_9502.JPG` |
+| `dining-exterior.webp` | `dining-hall/img_0092.JPG` |
+| `dining-evening.webp` | `dining-hall/img_6861-copy.jpg` |
+| `dining-porch.webp` | `dining-hall/img_6865-copy.jpg` |
+| `cedar-exterior.webp` | `cedar-hill/img_0026.JPG` |
+| `cedar-meeting.webp` | `cedar-hill/img_e9242.JPG` |
+| `cedar-room.webp` | `cedar-hill/img_e9280.JPG` |
+| `cedar-lounge.webp` | `cedar-hill/img_e9253.JPG` |
+| `office-exterior.webp` | `camp-office/8005842_img_0219.JPG` |
+| `office-room.webp` | `camp-office/img_3516.JPEG` |
+| `office-lounge.webp` | `camp-office/78302022929__2d6d6f11-f32d-4929-906b-2d9adf89d097.JPEG` |
+| `craft-exterior.webp` | `craft-barn/img_9495.JPG` |
+| `craft-inside.webp` | `craft-barn/img_9497.JPG` |
+| `gym-court.webp` | `gym-and-game-room/img_0004.JPG` |
+| `game-room-tables.webp` | `gym-and-game-room/img_0363.JPG` |
+| `game-room-arcade.webp` | `gym-and-game-room/img_0352.JPG` |
+| `fire-pit-ring.webp` | `fire-pits/4d6ce408-abb6-4cdf-80ec-df5ede4b9d9d.jpeg` |
+| `fire-pit-benches.webp` | `fire-pits/88c08911-38e8-48f7-8dc0-404f56f037c0.jpeg` |
+| `lake-dock.webp` | `lake/img_5405-1.jpg` |
+| `lake-pavilion-fall.webp` | `lake/img_6832-copy.jpg` |
+| `lake-sky.webp` | `lake/img_6835-copy.jpg` |
+| `lake-boats.webp` | `photos-lake/chf_2753.jpg` |
+| `lake-canoe-shore.webp` | `photos-lake/chf_2699.jpg` |
+| `lake-canoe-pairs.webp` | `photos-lake/chf_3301.JPG` |
+| `ropes-net.webp` | `photos-ropes-course/chf_3542.JPG` |
+| `ropes-beam.webp` | `ropes-course/chf_3534.JPG` |
+| `ropes-elements.webp` | `ropes-course/img-1893.JPG` |
+| `ropes-tower-stairs.webp` | `ropes-course/img_9288.JPG` |
+| `tower-climbers.webp` | `climbing-tower/chf_3083.jpg` |
+| `tower-group.webp` | `climbing-tower/chf_3952.JPG` |
+| `zip-rider.webp` | `zip-line/chf_3432.JPG` |
+| `zip-rider-smile.webp` | `zip-line/chf_4027.JPG` |
+| `zip-tower-pines.webp` | `zip-line/18143_img_7045-copy.jpg` |
+| `zip-tower-evening.webp` | `zip-line/18144_img_7046-copy.jpg` |
+| `zip-tower-tall.webp` | `zip-line/18145_img_7050-copy.jpg` |
+| `playground-dome.webp` | `playground/img_6892-copy.jpg` |
+| `playground-slide.webp` | `playground/img_9492-2.JPG` |
+| `playground-field.webp` | `playground/img_0276.JPG` |
+| `arrival-gate.webp` | `camp-entrance/IMG_1127.jpeg` |
+| `arrival-sign.webp` | `highway-sign/IMG_1131.JPEG` |
+| `arrival-sign-wide.webp` | `highway-sign/IMG_1128.JPEG` |

@@ -25,8 +25,7 @@ questions:
   answer: Swimming is in the lifeguarded pool. Canoeing, kayaking and fishing are available on the lake. Wear a
     life jacket when paddling.
 - question: Is Wi-Fi available?
-  answer: Group leaders can use office Wi-Fi when needed. Download music and presentation materials before coming
-    to campus.
+  answer: Yes. Wi-Fi is available in all meeting spaces.
 - question: Can we bring an ATV or golf cart?
   answer: Leave ATVs, side-by-sides and golf carts at home. Talk with the office about getting guests between buildings
     by car.
@@ -40,6 +39,10 @@ questions:
     Leave inflatables and slip-and-slides at home.
 - question: Can guests bring pets?
   answer: Pets stay at home. Service animals are permitted.
+# TODO (Erin & Jeremy): service-animal policy. Replace the last sentence of the pets
+# answer above, or add the full policy as its own entry here:
+# - question: What is your service animal policy?
+#   answer:
 - question: Can we book a wedding, birthday or family reunion?
   answer: Those bookings are planned for the future as the lake houses and other facilities open. Contact the office
     for the latest availability.

@@ -37,3 +37,7 @@ pnpm-debug.log*
 
 # full-size Pitstop posts staged for the originals request (copies live in the Proudly Drive)
 /content-inbox/pitstop-originals-request/*.png
+
+# raw client photo staging (large originals live in the Proudly Drive)
+content-inbox/
+!.env.example

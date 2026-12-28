@@ -1,8 +1,10 @@
 ---
 import FixedPage from "../layouts/FixedPage.astro";
+import PlaceList from "../components/PlaceList.astro";
 import { frontmatter as copy, Content } from "../../pages/lodging-copy.md";
-
+import type { PlaceGroup } from "../components/PlaceList.astro";
 ---
 <FixedPage copy={copy}>
+  <div slot="feature">{copy.places.map((group: PlaceGroup) => <PlaceList {...group} />)}</div>
   <Content />
 </FixedPage>

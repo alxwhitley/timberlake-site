@@ -1,0 +1,28 @@
+---
+import { Image } from 'astro:assets';
+import Marked from './Marked.astro';
+import { campusImage, campusPhoto } from '../data/campus-photos';
+export interface Place { title: string; text: string; photos?: string[]; tall?: boolean; pending?: string }
+export interface PlaceGroup { title: string; id: string; items: Place[] }
+const { title, id, items } = Astro.props as PlaceGroup;
+---
+<section class="wrap slab places" id={id} aria-labelledby={id + '-title'}>
+  <h2 id={id + '-title'}><Marked text={title} /></h2>
+  {items.map(place => <article>
+    <div class="about"><h3>{place.title}</h3><p>{place.text}</p></div>
+    {place.photos?.length ? <ul class:list={['shots', { tall: place.tall }]} role="list">
+      {place.photos.map(key => <li><Image src={campusImage(key)} alt={campusPhoto(key).alt}
+        widths={[400, 640, 900, 1200].filter(w => w <= campusImage(key).width)}
+        sizes="(max-width: 44rem) 92vw, (max-width: 70rem) 46vw, 26rem" /></li>)}
+    </ul> : place.pending && <p class="pending">{place.pending}</p>}
+  </article>)}
+</section>
+<style>
+  article {margin-top: 1.75rem; padding-top: 1.5rem; border-top: 1px solid var(--line);}
+  .about p {margin-top: .5rem; max-width: 65ch;}
+  .shots {display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: clamp(.75rem, 1.4vw, 1.25rem); margin: 1.25rem 0 0; padding: 0; list-style: none;}
+  .shots :global(img) {width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius-photo);}
+  .tall {grid-template-columns: repeat(auto-fill, minmax(min(46%, 14rem), 1fr));}
+  .tall :global(img) {aspect-ratio: 2 / 3;}
+  .pending {margin-top: 1.25rem; display: grid; place-items: center; min-height: 10rem; max-width: 19rem; border: 1px dashed var(--line); border-radius: var(--radius-photo); font-size: var(--text-small);}
+</style>

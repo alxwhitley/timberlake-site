@@ -92,6 +92,7 @@ its own program. Timberlake hosts the camp. It doesn't run it.
 - `/about` — **Our Story.** Jeremy & Erin Burns, former youth leaders who bought the
   land in 2002. The small-church heart (Q14), the mission, faith framing
   (Ephesians 3:20–21), staff, board.
+- `/thank-you` — **Request received.** Shown after a quote request. Not in nav, not indexed.
 - `/contact` — **Contact & Tours.** Phone (primary), email, physical and mailing
   addresses, directions, contact form. Tours are booked here: request a day and time.
 

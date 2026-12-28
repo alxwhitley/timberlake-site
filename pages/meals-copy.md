@@ -7,6 +7,9 @@ heading: 'Meet us in the _dining hall_.'
 intro: Our kitchen team plans the menu, cooks on campus and serves your group in the dining hall. Build these three
   meal times into your schedule before you plan sessions and activities.
 photo: dining-hall-full
+actions:
+- label: Get a Quote
+  href: /rates
 timetable:
 - meal: Breakfast
   time: 8 am

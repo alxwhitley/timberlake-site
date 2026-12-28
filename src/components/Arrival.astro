@@ -1,0 +1,35 @@
+---
+import { Image } from 'astro:assets';
+import Marked from './Marked.astro';
+import ActionLink from './ActionLink.astro';
+import { campusImage, campusPhoto } from '../data/campus-photos';
+interface Props {
+  heading: string; intro: string; mapPending: string; mapLabel: string;
+  steps: { title: string; photos: string[] }[];
+  gate?: { lat: number; lng: number } | null;
+}
+const c = Astro.props;
+const g = c.gate;
+const map = g && `https://www.openstreetmap.org/export/embed.html?bbox=${g.lng - .015}%2C${g.lat - .01}%2C${g.lng + .015}%2C${g.lat + .01}&layer=mapnik&marker=${g.lat}%2C${g.lng}`;
+---
+<section class="wrap slab" id="arrival" aria-labelledby="arrival-title">
+  <h2 id="arrival-title"><Marked text={c.heading} /></h2><p class="intro">{c.intro}</p>
+  <ol role="list">{c.steps.map((step, i) => <li>
+    <h3>{i + 1}. {step.title}</h3>
+    <div class="shots">{step.photos.map(key => <Image src={campusImage(key)} alt={campusPhoto(key).alt}
+      widths={[400, 640, 900, 1200].filter(w => w <= campusImage(key).width)} sizes="(max-width: 44rem) 92vw, 26rem" />)}</div>
+  </li>)}</ol>
+  {g ? <>
+    <iframe src={map} title="Map marking the Timberlake front gate" loading="lazy"></iframe>
+    <ActionLink variant="arrow" href={`https://www.google.com/maps/dir/?api=1&destination=${g.lat}%2C${g.lng}`}>{c.mapLabel}</ActionLink>
+  </> : <p class="pending">{c.mapPending}</p>}
+</section>
+<style>
+  .intro {max-width: 65ch; margin-top: .85rem;}
+  ol {list-style: none; padding: 0; margin: 1.5rem 0 0; display: grid; gap: 1.75rem;}
+  h3 {margin-bottom: .75rem;}
+  .shots {display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: 1rem;}
+  .shots :global(img) {width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius-photo);}
+  iframe {display: block; width: 100%; height: 24rem; border: 1px solid var(--line); border-radius: var(--radius-photo); margin: 1.75rem 0 .5rem;}
+  .pending {margin-top: 1.75rem; display: grid; place-items: center; min-height: 10rem; border: 1px dashed var(--line); border-radius: var(--radius-photo); font-size: var(--text-small);}
+</style>

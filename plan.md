@@ -2,10 +2,20 @@
 
 ## Now
 
-- **Current Priority:** Client walkthrough and launch readiness.
-- **Next Action:** Review capacity, photo accuracy, missing cabin interiors and the current rental agreement with Erin and Jeremy. Connect the quote and contact forms to the office inbox before launch. Request a logo and larger lake photo when available.
+- **Current Priority:** Review the Dec 28 photo and quote-flow changes (local, not committed), then close Erin and Jeremy's open items; launch target third or fourth week of January.
+- **Next Action:** Alex reviews locally, then decides whether to commit and push to the preview. Ask Erin for a front-gate map pin, the quote inbox and Barracks photos.
 
 ## Recent
+
+### [Monday Dec 28, 2026 · 11:09 AM] — Code
+- **Did:** Placed Erin's categorized photos; split Lodging into bunk and hotel style; added the thank-you page, short quote form, front-gate section, Wi-Fi and hours copy (local only; build and 8 tests pass) (WORK).
+- **Decided:** No map pin until the front gate is confirmed; thank-you email runs through `api/quote.js` once Resend and `QUOTE_TO_EMAIL` are set, Web3Forms until then.
+- **Blocked:** Quote inbox, Resend sender, gate pin, Barracks photos, couple photo, meeting room names, Timber Treats name, service-animal policy.
+
+### [Tuesday Dec 15, 2026 · 1:58 PM] - Code
+- **Did:** Turned the Dec 11 walkthrough call into a follow-up email of nine client to-dos, edited with Alex, saved as a Gmail draft to Erin from alex@proudlysites.com (not sent); copy in `intake/2026-12-15-walkthrough-followup-email.md`.
+- **Decided:** Short quote request first, longer rental agreement after Timberlake confirms; next-business-day reply promise; launch target third or fourth week of January.
+- **Blocked:** Interior photos, meeting room list, new Timber Treats name, couple photo for About, deposit terms confirmation, and the main pricing contact.
 
 ### [December 11, 2026] — Preview
 - **Did:** Published the Day Events photo edge correction, full-frame homepage campus gallery, and quote date field fix (`0272d1a`). Verified the gallery and all three visit-type date controls on the preview.
@@ -29,9 +39,3 @@
   - Lake Houses are not ready: Jeremy has projects to finish, and the rental agreement paperwork and rate are not set. Do not list them as bookable or priced.
   - A baseline quote needs only head count and dates. If they already know they want hotel rooms or activities (swimming, ropes course, laser tag, etc.), those can be included in the quote.
 - **Next:** Build the quote form around head count plus dates, with optional hotel rooms and activities, an estimate at $75/person/night + $60/hotel room/night, a "call us for extra space" note, and wording that Timberlake confirms availability and the final price. The overnight price question from Nov 23 is now answered; sleeping capacity and contact delivery are still open.
-
-### [Tuesday Dec 1, 2026 · 5:00 PM] — Code
-- **Did:** New homepage H1 "Be with your group. We'll handle the rest." and a StoryBrand intro, the free time band now shows the high ropes photo with a bottom fade, and the lake and pavilion hero returned with a portrait phone crop. Red canoes moved to Field Trips, the gym to "The run of the campus" and the life-jacket canoes to Activities Lake. Commits `63da987`, `5625647`, `716f760`, `8e39616`, pushed and live (WORK).
-- **Decided:** Hero rule: the subject must stay whole on a full-height phone screen, so the hero needs a compact, centered subject (red canoes failed). The H1 is settled, no longer provisional.
-- **Blocked:** Dutton High-Res files and license, Our Story and the social share image still reuse the hero photo (left as is, Alex to decide).
-
